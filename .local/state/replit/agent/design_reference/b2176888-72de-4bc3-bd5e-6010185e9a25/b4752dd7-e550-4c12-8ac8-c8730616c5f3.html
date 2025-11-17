@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Builder AZ - Конструктор ПК</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563EB',
+                        secondary: '#10B981',
+                        accent: '#F59E0B',
+                        error: '#EF4444',
+                        surface: '#FFFFFF',
+                        muted: '#6B7280'
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .component-card { transition: all 0.3s ease; }
+        .component-card:hover { transform: translateY(-4px); box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
+        .compatibility-indicator { animation: pulse 2s infinite; }
+        .build-progress { background: linear-gradient(90deg, #10B981 var(--progress), #E5E7EB var(--progress)); }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- @COMPONENT: Header -->
+    <header class="bg-white shadow-sm border-b sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-4">
+                    <i class="fas fa-desktop text-primary text-2xl"></i>
+                    <h1 class="text-2xl font-bold text-gray-900">PC Builder AZ</h1>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button class="text-gray-600 hover:text-primary transition-colors">
+                        <i class="fas fa-save"></i> Сохранить сборку
+                    </button>
+                    <button class="text-gray-600 hover:text-primary transition-colors">
+                        <i class="fas fa-share-alt"></i> Поделиться
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- @END_COMPONENT: Header -->
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="grid grid-cols-1 xl:grid-cols-4 gap-8">
+            
+            <!-- @COMPONENT: ComponentSelection [Main content area] -->
+            <div class="xl:col-span-3 space-y-6">
+                
+                <!-- @COMPONENT: BuildProgress -->
+                <div class="bg-white rounded-xl shadow-sm p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 class="text-lg font-semibold text-gray-900">Прогресс сборки</h2>
+                        <span class="text-sm text-muted" data-bind="progress.percentage">6/8 компонентов</span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-2">
+                        <div class="bg-secondary h-2 rounded-full build-progress" style="--progress: 75%; width: 75%"></div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        <!-- @STATE: selectedComponents:object -->
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-secondary text-white">
+                            <i class="fas fa-microchip mr-1"></i> CPU
+                        </span>
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-secondary text-white">
+                            <i class="fas fa-memory mr-1"></i> RAM
+                        </span>
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-secondary text-white">
+                            <i class="fas fa-microchip mr-1"></i> GPU
+                        </span>
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-200 text-gray-600">
+                            <i class="fas fa-hdd mr-1"></i> Накопитель
+                        </span>
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-200 text-gray-600">
+                            <i class="fas fa-fan mr-1"></i> Кулер
+                        </span>
+                    </div>
+                </div>
+                <!-- @END_COMPONENT: BuildProgress -->
+
+                <!-- @COMPONENT: ComponentTabs -->
+                <div class="bg-white rounded-xl shadow-sm">
+                    <!-- Tab Navigation -->
+                    <div class="border-b border-gray-200">
+                        <nav class="flex space-x-8 px-6" aria-label="Tabs">
+                            <!-- @STATE: activeTab:string = 'cpu' -->
+                            <button data-tab="cpu" class="border-b-2 border-primary text-primary py-4 px-1 text-sm font-medium whitespace-nowrap">
+                                <i class="fas fa-microchip mr-2"></i>Процессор
+                            </button>
+                            <button data-tab="motherboard" class="border-b-2 border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 py-4 px-1 text-sm font-medium whitespace-nowrap">
+                                <i class="fas fa-memory mr-2"></i>Мат. плата
+                            </button>
+                            <button data-tab="gpu" class="border-b-2 border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 py-4 px-1 text-sm font-medium whitespace-nowrap">
+                                <i class="fas fa-desktop mr-2"></i>Видеокарта
+                            </button>
+                            <button data-tab="ram" class="border-b-2 border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 py-4 px-1 text-sm font-medium whitespace-nowrap">
+                                <i class="fas fa-memory mr-2"></i>RAM
+                            </button>
+                            <button data-tab="storage" class="border-b-2 border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 py-4 px-1 text-sm font-medium whitespace-nowrap">
+                                <i class="fas fa-hdd mr-2"></i>Накопители
+                            </button>
+                            <button data-tab="cooler" class="border-b-2 border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 py-4 px-1 text-sm font-medium whitespace-nowrap">
+                                <i class="fas fa-fan mr-2"></i>Кулер
+                            </button>
+                            <button data-tab="psu" class="border-b-2 border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 py-4 px-1 text-sm font-medium whitespace-nowrap">
+                                <i class="fas fa-plug mr-2"></i>БП
+                            </button>
+                            <button data-tab="case" class="border-b-2 border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 py-4 px-1 text-sm font-medium whitespace-nowrap">
+                                <i class="fas fa-cube mr-2"></i>Корпус
+                            </button>
+                        </nav>
+                    </div>
+
+                    <!-- Tab Content -->
+                    <div class="p-6">
+                        <!-- @COMPONENT: FilterPanel -->
+                        <div class="mb-6 bg-gray-50 rounded-lg p-4">
+                            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Производитель</label>
+                                    <select class="w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary">
+                                        <option value="">Все производители</option>
+                                        <option value="intel">Intel</option>
+                                        <option value="amd">AMD</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Цена от</label>
+                                    <input type="number" placeholder="0" class="w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Цена до</label>
+                                    <input type="number" placeholder="∞" class="w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary">
+                                </div>
+                                <div class="flex items-end">
+                                    <button class="w-full bg-primary text-white px-4 py-2 rounded-md hover:bg-blue-700 transition-colors">
+                                        <i class="fas fa-filter mr-2"></i>Применить
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- @END_COMPONENT: FilterPanel -->
+
+                        <!-- @COMPONENT: ComponentGrid -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6" data-mock="true">
+                            
+                            <!-- @MAP: components.map(component => ( -->
+                            <!-- CPU Component Card -->
+                            <div class="component-card bg-white border border-gray-200 rounded-xl p-6 cursor-pointer" data-event="click:selectComponent" data-implementation="Should add component to build and check compatibility">
+                                <div class="flex items-start justify-between mb-4">
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <!-- Modern CPU processor image -->
+                                            <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=100&h=100" alt="Intel Core i7-13700K" class="w-16 h-16 object-cover rounded-lg" data-mock-image="true">
+                                            <div>
+                                                <h3 class="font-semibold text-gray-900" data-bind="component.name">Intel Core i7-13700K</h3>
+                                                <p class="text-sm text-muted" data-bind="component.socket">LGA1700, 16 ядер</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="space-y-2 text-sm">
+                                            <div class="flex justify-between">
+                                                <span class="text-muted">Базовая частота:</span>
+                                                <span data-bind="component.base_freq">3.4 ГГц</span>
+                                            </div>
+                                            <div class="flex justify-between">
+                                                <span class="text-muted">Турбо частота:</span>
+                                                <span data-bind="component.boost_freq">5.4 ГГц</span>
+                                            </div>
+                                            <div class="flex justify-between">
+                                                <span class="text-muted">TDP:</span>
+                                                <span data-bind="component.tdp">125 Вт</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="text-right">
+                                        <div class="text-lg font-bold text-gray-900" data-bind="component.price_range">₼899 - ₼999</div>
+                                        <div class="flex items-center mt-1">
+                                            <span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-secondary text-white">
+                                                <i class="fas fa-check mr-1"></i>В наличии
+                                            </span>
+                                        </div>
+                                        <div class="mt-2">
+                                            <span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-primary text-white compatibility-indicator">
+                                                <i class="fas fa-check-circle mr-1"></i>Совместимо
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <button class="w-full bg-primary text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                                    <i class="fas fa-plus mr-2"></i>Выбрать
+                                </button>
+                            </div>
+
+                            <!-- GPU Component Card -->
+                            <div class="component-card bg-white border border-gray-200 rounded-xl p-6 cursor-pointer">
+                                <div class="flex items-start justify-between mb-4">
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <!-- Modern graphics card image -->
+                                            <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=100&h=100" alt="NVIDIA RTX 4070" class="w-16 h-16 object-cover rounded-lg" data-mock-image="true">
+                                            <div>
+                                                <h3 class="font-semibold text-gray-900">NVIDIA RTX 4070</h3>
+                                                <p class="text-sm text-muted">12GB GDDR6X</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="space-y-2 text-sm">
+                                            <div class="flex justify-between">
+                                                <span class="text-muted">Память:</span>
+                                                <span>12GB GDDR6X</span>
+                                            </div>
+                                            <div class="flex justify-between">
+                                                <span class="text-muted">Частота GPU:</span>
+                                                <span>2475 МГц</span>
+                                            </div>
+                                            <div class="flex justify-between">
+                                                <span class="text-muted">TDP:</span>
+                                                <span>200 Вт</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="text-right">
+                                        <div class="text-lg font-bold text-gray-900">₼1299 - ₼1499</div>
+                                        <div class="flex items-center mt-1">
+                                            <span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-secondary text-white">
+                                                <i class="fas fa-check mr-1"></i>В наличии
+                                            </span>
+                                        </div>
+                                        <div class="mt-2">
+                                            <span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-primary text-white">
+                                                <i class="fas fa-check-circle mr-1"></i>Совместимо
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <button class="w-full bg-primary text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                                    <i class="fas fa-plus mr-2"></i>Выбрать
+                                </button>
+                            </div>
+
+                            <!-- RAM Component Card -->
+                            <div class="component-card bg-white border border-gray-200 rounded-xl p-6 cursor-pointer">
+                                <div class="flex items-start justify-between mb-4">
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <!-- RAM memory modules image -->
+                                            <img src="https://images.unsplash.com/photo-1555617981-dac3880eac6e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=100&h=100" alt="Corsair DDR5-5600 32GB" class="w-16 h-16 object-cover rounded-lg" data-mock-image="true">
+                                            <div>
+                                                <h3 class="font-semibold text-gray-900">Corsair DDR5-5600 32GB</h3>
+                                                <p class="text-sm text-muted">2x16GB Kit</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="space-y-2 text-sm">
+                                            <div class="flex justify-between">
+                                                <span class="text-muted">Объем:</span>
+                                                <span>32GB (2x16GB)</span>
+                                            </div>
+                                            <div class="flex justify-between">
+                                                <span class="text-muted">Частота:</span>
+                                                <span>5600 МГц</span>
+                                            </div>
+                                            <div class="flex justify-between">
+                                                <span class="text-muted">Тайминги:</span>
+                                                <span>36-36-36-76</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="text-right">
+                                        <div class="text-lg font-bold text-gray-900">₼349 - ₼399</div>
+                                        <div class="flex items-center mt-1">
+                                            <span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-accent text-white">
+                                                <i class="fas fa-clock mr-1"></i>Под заказ
+                                            </span>
+                                        </div>
+                                        <div class="mt-2">
+                                            <span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-primary text-white">
+                                                <i class="fas fa-check-circle mr-1"></i>Совместимо
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <button class="w-full bg-primary text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                                    <i class="fas fa-plus mr-2"></i>Выбрать
+                                </button>
+                            </div>
+
+                            <!-- Storage Component Card -->
+                            <div class="component-card bg-white border border-gray-200 rounded-xl p-6 cursor-pointer">
+                                <div class="flex items-start justify-between mb-4">
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <!-- SSD storage drive image -->
+                                            <img src="https://pixabay.com/get/g480d5d0ed50d001ff117aaa8518288093171738819308ad20ba5b3f4def92b047ed848e1ef58bc48f59125795402eaffe83be916620c54507ea52879bb63a2d3_1280.jpg" alt="Samsung 980 PRO 1TB" class="w-16 h-16 object-cover rounded-lg" data-mock-image="true">
+                                            <div>
+                                                <h3 class="font-semibold text-gray-900">Samsung 980 PRO 1TB</h3>
+                                                <p class="text-sm text-muted">NVMe M.2 SSD</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="space-y-2 text-sm">
+                                            <div class="flex justify-between">
+                                                <span class="text-muted">Объем:</span>
+                                                <span>1TB</span>
+                                            </div>
+                                            <div class="flex justify-between">
+                                                <span class="text-muted">Интерфейс:</span>
+                                                <span>PCIe 4.0 x4</span>
+                                            </div>
+                                            <div class="flex justify-between">
+                                                <span class="text-muted">Скорость чтения:</span>
+                                                <span>7000 МБ/с</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="text-right">
+                                        <div class="text-lg font-bold text-gray-900">₼179 - ₼219</div>
+                                        <div class="flex items-center mt-1">
+                                            <span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-secondary text-white">
+                                                <i class="fas fa-check mr-1"></i>В наличии
+                                            </span>
+                                        </div>
+                                        <div class="mt-2">
+                                            <span class="inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-primary text-white">
+                                                <i class="fas fa-check-circle mr-1"></i>Совместимо
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <button class="w-full bg-primary text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                                    <i class="fas fa-plus mr-2"></i>Выбрать
+                                </button>
+                            </div>
+                            <!-- @END_MAP )) -->
+
+                        </div>
+                        <!-- @END_COMPONENT: ComponentGrid -->
+
+                        <!-- Pagination -->
+                        <div class="flex items-center justify-between mt-8">
+                            <div class="text-sm text-muted">
+                                Показано <span data-bind="pagination.showing">1-4</span> из <span data-bind="pagination.total">248</span> товаров
+                            </div>
+                            <div class="flex space-x-2">
+                                <button class="px-3 py-2 text-sm rounded-md border border-gray-300 bg-white text-gray-700 hover:bg-gray-50">Предыдущая</button>
+                                <button class="px-3 py-2 text-sm rounded-md border border-primary bg-primary text-white">1</button>
+                                <button class="px-3 py-2 text-sm rounded-md border border-gray-300 bg-white text-gray-700 hover:bg-gray-50">2</button>
+                                <button class="px-3 py-2 text-sm rounded-md border border-gray-300 bg-white text-gray-700 hover:bg-gray-50">3</button>
+                                <button class="px-3 py-2 text-sm rounded-md border border-gray-300 bg-white text-gray-700 hover:bg-gray-50">Следующая</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- @END_COMPONENT: ComponentTabs -->
+            </div>
+            <!-- @END_COMPONENT: ComponentSelection -->
+
+            <!-- @COMPONENT: BuildSummary [Sidebar] -->
+            <div class="xl:col-span-1">
+                <div class="sticky top-24 space-y-6">
+                    
+                    <!-- Current Build -->
+                    <div class="bg-white rounded-xl shadow-sm p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-lg font-semibold text-gray-900">Текущая сборка</h3>
+                            <button class="text-sm text-error hover:text-red-700" data-event="click:clearBuild" data-implementation="Should clear all selected components">
+                                <i class="fas fa-trash mr-1"></i>Очистить
+                            </button>
+                        </div>
+                        
+                        <div class="space-y-3" data-mock="true">
+                            <!-- @MAP: selectedComponents.map(component => ( -->
+                            <div class="flex items-center justify-between py-2 border-b border-gray-100 last:border-b-0">
+                                <div class="flex items-center space-x-3">
+                                    <i class="fas fa-microchip text-primary"></i>
+                                    <div>
+                                        <div class="text-sm font-medium" data-bind="component.name">Core i7-13700K</div>
+                                        <div class="text-xs text-muted" data-bind="component.price">₼949</div>
+                                    </div>
+                                </div>
+                                <button class="text-error hover:text-red-700" data-event="click:removeComponent">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="flex items-center justify-between py-2 border-b border-gray-100">
+                                <div class="flex items-center space-x-3">
+                                    <i class="fas fa-desktop text-primary"></i>
+                                    <div>
+                                        <div class="text-sm font-medium">RTX 4070</div>
+                                        <div class="text-xs text-muted">₼1399</div>
+                                    </div>
+                                </div>
+                                <button class="text-error hover:text-red-700">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="flex items-center justify-between py-2 border-b border-gray-100">
+                                <div class="flex items-center space-x-3">
+                                    <i class="fas fa-memory text-primary"></i>
+                                    <div>
+                                        <div class="text-sm font-medium">DDR5 32GB</div>
+                                        <div class="text-xs text-muted">₼379</div>
+                                    </div>
+                                </div>
+                                <button class="text-error hover:text-red-700">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            <!-- @END_MAP )) -->
+                        </div>
+                        
+                        <!-- Add missing components -->
+                        <div class="mt-4 space-y-2">
+                            <div class="flex items-center text-sm text-muted">
+                                <i class="fas fa-plus-circle mr-2 text-gray-400"></i>
+                                <span>Материнская плата</span>
+                            </div>
+                            <div class="flex items-center text-sm text-muted">
+                                <i class="fas fa-plus-circle mr-2 text-gray-400"></i>
+                                <span>Блок питания</span>
+                            </div>
+                            <div class="flex items-center text-sm text-muted">
+                                <i class="fas fa-plus-circle mr-2 text-gray-400"></i>
+                                <span>Корпус</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Power Consumption -->
+                    <div class="bg-white rounded-xl shadow-sm p-6">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-4">Энергопотребление</h3>
+                        
+                        <div class="space-y-3">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-muted">Текущее потребление:</span>
+                                <span class="font-medium" data-bind="powerConsumption.current">425 Вт</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-muted">Рекомендуемый БП:</span>
+                                <span class="font-medium text-accent" data-bind="powerConsumption.recommended">550 Вт</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 p-3 bg-gray-50 rounded-lg">
+                            <div class="text-xs text-muted mb-2">Разбивка по компонентам:</div>
+                            <div class="space-y-1 text-xs">
+                                <!-- @MAP: powerBreakdown.map(item => ( -->
+                                <div class="flex justify-between">
+                                    <span data-bind="item.component">CPU</span>
+                                    <span data-bind="item.power">125 Вт</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>GPU</span>
+                                    <span>200 Вт</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>RAM</span>
+                                    <span>16 Вт</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Прочее</span>
+                                    <span>84 Вт</span>
+                                </div>
+                                <!-- @END_MAP )) -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Compatibility Check -->
+                    <div class="bg-white rounded-xl shadow-sm p-6">
+                        <h3 class="text-lg font-semibold text-gray-900 mb-4">Совместимость</h3>
+                        
+                        <div class="space-y-3">
+                            <!-- @MAP: compatibilityChecks.map(check => ( -->
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-check-circle text-secondary"></i>
+                                <span class="text-sm" data-bind="check.message">CPU совместим с сокетом</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-check-circle text-secondary"></i>
+                                <span class="text-sm">RAM совместима с материнской платой</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-exclamation-triangle text-accent"></i>
+                                <span class="text-sm">Материнская плата не выбрана</span>
+                            </div>
+                            <!-- @END_MAP )) -->
+                        </div>
+                    </div>
+
+                    <!-- Total Cost -->
+                    <div class="bg-white rounded-xl shadow-sm p-6">
+                        <div class="text-center">
+                            <div class="text-sm text-muted mb-1">Итого</div>
+                            <div class="text-3xl font-bold text-primary" data-bind="build.totalCost">₼2727</div>
+                            <div class="text-xs text-muted mt-1">без учета доставки</div>
+                        </div>
+                        
+                        <div class="mt-4 space-y-2">
+                            <button class="w-full bg-secondary text-white py-3 rounded-lg font-medium hover:bg-green-700 transition-colors" data-event="click:saveBuild" data-implementation="Should save build configuration">
+                                <i class="fas fa-save mr-2"></i>Сохранить сборку
+                            </button>
+                            <button class="w-full border-2 border-primary text-primary py-3 rounded-lg font-medium hover:bg-primary hover:text-white transition-colors" data-event="click:exportBuild" data-implementation="Should export build as PDF or share link">
+                                <i class="fas fa-file-export mr-2"></i>Экспорт в PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- @END_COMPONENT: BuildSummary -->
+        </div>
+    </div>
+
+    <!-- @COMPONENT: ComponentDetailsModal [Hidden by default] -->
+    <div class="hidden fixed inset-0 z-50 overflow-y-auto" data-modal="component-details" data-state="hidden">
+        <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center">
+            <div class="fixed inset-0 bg-gray-500 bg-opacity-75 transition-opacity"></div>
+            
+            <div class="inline-block align-bottom bg-white rounded-lg px-4 pt-5 pb-4 text-left overflow-hidden shadow-xl transform transition-all sm:my-8 sm:align-middle sm:max-w-2xl sm:w-full sm:p-6">
+                <div class="flex items-start justify-between">
+                    <div class="flex items-center space-x-4">
+                        <!-- Component image placeholder -->
+                        <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=150&h=150" alt="Component details" class="w-20 h-20 object-cover rounded-lg" data-mock-image="true">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900" data-bind="modal.componentName">Intel Core i7-13700K</h3>
+                            <p class="text-muted" data-bind="modal.componentType">Процессор</p>
+                        </div>
+                    </div>
+                    <button class="text-gray-400 hover:text-gray-600" data-event="click:closeModal">
+                        <i class="fas fa-times text-xl"></i>
+                    </button>
+                </div>
+                
+                <div class="mt-6 grid grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-semibold text-gray-900 mb-3">Характеристики</h4>
+                        <div class="space-y-2 text-sm">
+                            <!-- @MAP: modal.specifications.map(spec => ( -->
+                            <div class="flex justify-between">
+                                <span class="text-muted" data-bind="spec.label">Сокет:</span>
+                                <span data-bind="spec.value">LGA1700</span>
+                            </div>
+                            <!-- @END_MAP )) -->
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold text-gray-900 mb-3">Цены по магазинам</h4>
+                        <div class="space-y-2 text-sm">
+                            <!-- @MAP: modal.priceComparison.map(store => ( -->
+                            <div class="flex justify-between">
+                                <span data-bind="store.name">Магазин A</span>
+                                <span class="font-medium" data-bind="store.price">₼949</span>
+                            </div>
+                            <!-- @END_MAP )) -->
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-6 flex justify-end space-x-3">
+                    <button class="px-4 py-2 border border-gray-300 rounded-md text-gray-700 hover:bg-gray-50" data-event="click:closeModal">Отмена</button>
+                    <button class="px-4 py-2 bg-primary text-white rounded-md hover:bg-blue-700" data-event="click:selectComponent">Выбрать</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- @END_COMPONENT: ComponentDetailsModal -->
+
+    <script>
+        // TODO: Implement business logic, API calls, and state management
+        
+        (function() {
+            // Component selection and filtering logic
+            let selectedComponents = {};
+            let currentFilters = {};
+            let activeTab = 'cpu';
+            
+            // Mock component data structure (to be replaced with API calls)
+            const mockComponents = {
+                cpu: [],
+                gpu: [],
+                ram: [],
+                motherboard: [],
+                storage: [],
+                cooler: [],
+                psu: [],
+                case: []
+            };
+            
+            // Tab switching functionality
+            function initTabs() {
+                const tabButtons = document.querySelectorAll('[data-tab]');
+                tabButtons.forEach(button => {
+                    button.addEventListener('click', function() {
+                        const tabId = this.dataset.tab;
+                        switchTab(tabId);
+                    });
+                });
+            }
+            
+            function switchTab(tabId) {
+                // Update active tab styling
+                document.querySelectorAll('[data-tab]').forEach(tab => {
+                    tab.classList.remove('border-primary', 'text-primary');
+                    tab.classList.add('border-transparent', 'text-gray-500');
+                });
+                
+                const activeTab = document.querySelector(`[data-tab="${tabId}"]`);
+                if (activeTab) {
+                    activeTab.classList.remove('border-transparent', 'text-gray-500');
+                    activeTab.classList.add('border-primary', 'text-primary');
+                }
+                
+                // TODO: Load components for selected tab
+                loadComponents(tabId);
+            }
+            
+            function loadComponents(componentType) {
+                // TODO: Fetch components from API based on type and filters
+                console.log(`Loading ${componentType} components`);
+                
+                // TODO: Apply compatibility filtering
+                // TODO: Apply price/manufacturer filters
+                // TODO: Update component grid
+            }
+            
+            // Component selection logic
+            function selectComponent(componentData) {
+                // TODO: Add component to selected build
+                // TODO: Check compatibility with existing components
+                // TODO: Update power consumption
+                // TODO: Update UI
+                console.log('Component selected:', componentData);
+            }
+            
+            // Compatibility checking (based on Python logic)
+            function checkCompatibility(newComponent, existingBuild) {
+                // TODO: Implement socket compatibility checking
+                // TODO: Implement form factor compatibility
+                // TODO: Implement RAM type compatibility  
+                // TODO: Implement power requirements
+                return {
+                    compatible: true,
+                    warnings: [],
+                    errors: []
+                };
+            }
+            
+            // Power consumption calculation
+            function calculatePowerConsumption(components) {
+                // TODO: Implement power calculation logic from Python PowerCalculator
+                return {
+                    total: 425,
+                    recommended: 550,
+                    breakdown: {
+                        cpu: 125,
+                        gpu: 200,
+                        ram: 16,
+                        other: 84
+                    }
+                };
+            }
+            
+            // Price aggregation
+            function aggregatePrices(componentId) {
+                // TODO: Fetch prices from multiple Azerbaijan stores
+                // TODO: Return min-max price range and availability
+                return {
+                    minPrice: 899,
+                    maxPrice: 999,
+                    availability: 'in_stock',
+                    stores: []
+                };
+            }
+            
+            // Initialize the application
+            document.addEventListener('DOMContentLoaded', function() {
+                initTabs();
+                loadComponents('cpu'); // Load initial tab
+                
+                // TODO: Initialize filters
+                // TODO: Initialize build state
+                // TODO: Set up event listeners
+            });
+            
+        })();
+    </script>
+
+</body>
+</html>

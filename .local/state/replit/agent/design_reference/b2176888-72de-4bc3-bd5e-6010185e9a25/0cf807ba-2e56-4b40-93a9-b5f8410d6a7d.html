@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Builder Azerbaijan - Конфигуратор ПК с актуальными ценами</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+                    },
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#10b981', 
+                        accent: '#f59e0b',
+                        danger: '#ef4444',
+                        'gray-50': '#f8fafc',
+                        'gray-900': '#1f2937'
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <i class="fas fa-microchip text-primary text-2xl"></i>
+                    <h1 class="text-2xl font-bold text-gray-900">PC Builder AZ</h1>
+                    <span class="bg-secondary text-white text-xs px-2 py-1 rounded-full">актуальные цены</span>
+                </div>
+                
+                <!-- @FUNCTIONALITY: Order button should generate WhatsApp message with selected components -->
+                <button id="orderButton" class="bg-secondary hover:bg-green-600 text-white px-6 py-3 rounded-lg font-semibold flex items-center space-x-2 transition-colors shadow-lg" data-event="click:handleOrder" data-implementation="Generate WhatsApp message with build details">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Оформить заказ</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container mx-auto px-4 py-6">
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
+            <!-- Main Content -->
+            <div class="lg:col-span-3 space-y-6">
+                <!-- Price Update Status -->
+                <div class="bg-white rounded-lg shadow-md p-4 border-l-4 border-accent">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-sync-alt text-accent"></i>
+                            <span class="text-sm text-gray-600">Последнее обновление цен:</span>
+                            <span class="text-sm font-semibold text-gray-900" data-bind="lastPriceUpdate">5 минут назад</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <div class="w-2 h-2 bg-secondary rounded-full animate-pulse"></div>
+                            <span class="text-xs text-gray-500">Автообновление каждые 30 мин</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CPU Section -->
+                <!-- @COMPONENT: ComponentSelector [type: CPU, components: cpuList] -->
+                <section class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 class="text-xl font-semibold text-gray-900 flex items-center space-x-3">
+                            <i class="fas fa-microchip text-primary"></i>
+                            <span>Процессоры (CPU)</span>
+                        </h2>
+                        <div class="flex items-center space-x-2">
+                            <button class="text-sm text-primary hover:text-blue-700" data-event="click:showFilters">
+                                <i class="fas fa-filter"></i> Фильтры
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Price Filters -->
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <button class="px-3 py-1 text-xs bg-gray-100 hover:bg-gray-200 rounded-full transition-colors">До 200₼</button>
+                        <button class="px-3 py-1 text-xs bg-gray-100 hover:bg-gray-200 rounded-full transition-colors">200₼ - 500₼</button>
+                        <button class="px-3 py-1 text-xs bg-gray-100 hover:bg-gray-200 rounded-full transition-colors">500₼ - 1000₼</button>
+                        <button class="px-3 py-1 text-xs bg-gray-100 hover:bg-gray-200 rounded-full transition-colors">1000₼+</button>
+                    </div>
+
+                    <!-- CPU Components Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- @MAP: cpuComponents.map(cpu => ( -->
+                        <div class="border border-gray-200 rounded-lg p-4 hover:border-primary hover:shadow-md transition-all cursor-pointer" data-component="cpu" data-bind="cpu.id" data-mock="true">
+                            <div class="flex justify-between items-start mb-3">
+                                <div class="flex-1">
+                                    <h3 class="font-medium text-gray-900 mb-1" data-bind="cpu.name">AMD Ryzen 7 5800X</h3>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                                        <span data-bind="cpu.socket">AM4</span>
+                                        <span>•</span>
+                                        <span data-bind="cpu.cores">8 ядер</span>
+                                        <span>•</span>
+                                        <span data-bind="cpu.tdp">105W TDP</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-lg font-bold text-primary" data-bind="cpu.priceRange">420₼ - 480₼</div>
+                                    <div class="flex items-center space-x-1 text-xs">
+                                        <div class="w-2 h-2 bg-secondary rounded-full" data-bind="cpu.stockIndicator"></div>
+                                        <span class="text-secondary" data-bind="cpu.stockStatus">В наличии</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-xs text-gray-400 flex items-center space-x-4">
+                                <span data-bind="cpu.storeCount">Найдено в 5 магазинах</span>
+                                <span data-bind="cpu.lastUpdate">обновлено 12 мин назад</span>
+                            </div>
+                        </div>
+
+                        <div class="border border-gray-200 rounded-lg p-4 hover:border-primary hover:shadow-md transition-all cursor-pointer" data-component="cpu" data-mock="true">
+                            <div class="flex justify-between items-start mb-3">
+                                <div class="flex-1">
+                                    <h3 class="font-medium text-gray-900 mb-1">Intel Core i5-12600K</h3>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                                        <span>LGA1700</span>
+                                        <span>•</span>
+                                        <span>10 ядер</span>
+                                        <span>•</span>
+                                        <span>125W TDP</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-lg font-bold text-primary">380₼ - 420₼</div>
+                                    <div class="flex items-center space-x-1 text-xs">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <span class="text-accent">Ограниченно</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-xs text-gray-400 flex items-center space-x-4">
+                                <span>Найдено в 3 магазинах</span>
+                                <span>обновлено 5 мин назад</span>
+                            </div>
+                        </div>
+
+                        <div class="border border-gray-200 rounded-lg p-4 hover:border-primary hover:shadow-md transition-all cursor-pointer" data-component="cpu" data-mock="true">
+                            <div class="flex justify-between items-start mb-3">
+                                <div class="flex-1">
+                                    <h3 class="font-medium text-gray-900 mb-1">AMD Ryzen 9 7900X</h3>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                                        <span>AM5</span>
+                                        <span>•</span>
+                                        <span>12 ядер</span>
+                                        <span>•</span>
+                                        <span>170W TDP</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-lg font-bold text-primary">680₼ - 750₼</div>
+                                    <div class="flex items-center space-x-1 text-xs">
+                                        <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                        <span class="text-secondary">В наличии</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-xs text-gray-400 flex items-center space-x-4">
+                                <span>Найдено в 4 магазинах</span>
+                                <span>обновлено 8 мин назад</span>
+                            </div>
+                        </div>
+                        <!-- @END_MAP )) -->
+                    </div>
+                </section>
+                <!-- @END_COMPONENT: ComponentSelector -->
+
+                <!-- GPU Section -->
+                <section class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 class="text-xl font-semibold text-gray-900 flex items-center space-x-3">
+                            <i class="fas fa-desktop text-primary"></i>
+                            <span>Видеокарты (GPU)</span>
+                        </h2>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <button class="px-3 py-1 text-xs bg-gray-100 hover:bg-gray-200 rounded-full transition-colors">До 300₼</button>
+                        <button class="px-3 py-1 text-xs bg-gray-100 hover:bg-gray-200 rounded-full transition-colors">300₼ - 800₼</button>
+                        <button class="px-3 py-1 text-xs bg-gray-100 hover:bg-gray-200 rounded-full transition-colors">800₼ - 1500₼</button>
+                        <button class="px-3 py-1 text-xs bg-gray-100 hover:bg-gray-200 rounded-full transition-colors">1500₼+</button>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="border border-gray-200 rounded-lg p-4 hover:border-primary hover:shadow-md transition-all cursor-pointer" data-component="gpu" data-mock="true">
+                            <div class="flex justify-between items-start mb-3">
+                                <div class="flex-1">
+                                    <h3 class="font-medium text-gray-900 mb-1">NVIDIA RTX 4070</h3>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                                        <span>12GB GDDR6X</span>
+                                        <span>•</span>
+                                        <span>200W TDP</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-lg font-bold text-primary">1200₼ - 1350₼</div>
+                                    <div class="flex items-center space-x-1 text-xs">
+                                        <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                        <span class="text-secondary">В наличии</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-xs text-gray-400 flex items-center space-x-4">
+                                <span>Найдено в 6 магазинах</span>
+                                <span>обновлено 3 мин назад</span>
+                            </div>
+                        </div>
+
+                        <div class="border border-gray-200 rounded-lg p-4 hover:border-primary hover:shadow-md transition-all cursor-pointer" data-component="gpu" data-mock="true">
+                            <div class="flex justify-between items-start mb-3">
+                                <div class="flex-1">
+                                    <h3 class="font-medium text-gray-900 mb-1">AMD RX 7800 XT</h3>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                                        <span>16GB GDDR6</span>
+                                        <span>•</span>
+                                        <span>263W TDP</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-lg font-bold text-primary">980₼ - 1080₼</div>
+                                    <div class="flex items-center space-x-1 text-xs">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <span class="text-accent">Ограниченно</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-xs text-gray-400 flex items-center space-x-4">
+                                <span>Найдено в 4 магазинах</span>
+                                <span>обновлено 15 мин назад</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Motherboard Section -->
+                <section class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 class="text-xl font-semibold text-gray-900 flex items-center space-x-3">
+                            <i class="fas fa-memory text-primary"></i>
+                            <span>Материнские платы</span>
+                        </h2>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="border border-gray-200 rounded-lg p-4 hover:border-primary hover:shadow-md transition-all cursor-pointer" data-component="motherboard" data-mock="true">
+                            <div class="flex justify-between items-start mb-3">
+                                <div class="flex-1">
+                                    <h3 class="font-medium text-gray-900 mb-1">ASUS ROG B550-F Gaming</h3>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                                        <span>AM4</span>
+                                        <span>•</span>
+                                        <span>ATX</span>
+                                        <span>•</span>
+                                        <span>DDR4</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-lg font-bold text-primary">280₼ - 320₼</div>
+                                    <div class="flex items-center space-x-1 text-xs">
+                                        <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                        <span class="text-secondary">В наличии</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-xs text-gray-400 flex items-center space-x-4">
+                                <span>Найдено в 3 магазинах</span>
+                                <span>обновлено 7 мин назад</span>
+                            </div>
+                        </div>
+
+                        <div class="border border-gray-200 rounded-lg p-4 hover:border-primary hover:shadow-md transition-all cursor-pointer" data-component="motherboard" data-mock="true">
+                            <div class="flex justify-between items-start mb-3">
+                                <div class="flex-1">
+                                    <h3 class="font-medium text-gray-900 mb-1">MSI Z690 Pro A</h3>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                                        <span>LGA1700</span>
+                                        <span>•</span>
+                                        <span>ATX</span>
+                                        <span>•</span>
+                                        <span>DDR5</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-lg font-bold text-primary">350₼ - 400₼</div>
+                                    <div class="flex items-center space-x-1 text-xs">
+                                        <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                        <span class="text-secondary">В наличии</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-xs text-gray-400 flex items-center space-x-4">
+                                <span>Найдено в 5 магазинах</span>
+                                <span>обновлено 2 мин назад</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- RAM Section -->
+                <section class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 class="text-xl font-semibold text-gray-900 flex items-center space-x-3">
+                            <i class="fas fa-microchip text-primary"></i>
+                            <span>Оперативная память (RAM)</span>
+                        </h2>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="border border-gray-200 rounded-lg p-4 hover:border-primary hover:shadow-md transition-all cursor-pointer" data-component="ram" data-mock="true">
+                            <div class="flex justify-between items-start mb-3">
+                                <div class="flex-1">
+                                    <h3 class="font-medium text-gray-900 mb-1">Corsair Vengeance LPX 16GB</h3>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                                        <span>DDR4-3200</span>
+                                        <span>•</span>
+                                        <span>2x8GB</span>
+                                        <span>•</span>
+                                        <span>CL16</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-lg font-bold text-primary">120₼ - 150₼</div>
+                                    <div class="flex items-center space-x-1 text-xs">
+                                        <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                        <span class="text-secondary">В наличии</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-xs text-gray-400 flex items-center space-x-4">
+                                <span>Найдено в 7 магазинах</span>
+                                <span>обновлено 4 мин назад</span>
+                            </div>
+                        </div>
+
+                        <div class="border border-gray-200 rounded-lg p-4 hover:border-primary hover:shadow-md transition-all cursor-pointer" data-component="ram" data-mock="true">
+                            <div class="flex justify-between items-start mb-3">
+                                <div class="flex-1">
+                                    <h3 class="font-medium text-gray-900 mb-1">G.Skill Trident Z5 32GB</h3>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                                        <span>DDR5-5600</span>
+                                        <span>•</span>
+                                        <span>2x16GB</span>
+                                        <span>•</span>
+                                        <span>CL36</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-lg font-bold text-primary">380₼ - 420₼</div>
+                                    <div class="flex items-center space-x-1 text-xs">
+                                        <div class="w-2 h-2 bg-accent rounded-full"></div>
+                                        <span class="text-accent">Ограниченно</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-xs text-gray-400 flex items-center space-x-4">
+                                <span>Найдено в 2 магазинах</span>
+                                <span>обновлено 18 мин назад</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Additional component sections (PSU, Storage, Case, Cooler) following same pattern -->
+                <!-- PSU Section -->
+                <section class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 class="text-xl font-semibold text-gray-900 flex items-center space-x-3">
+                            <i class="fas fa-plug text-primary"></i>
+                            <span>Блоки питания (PSU)</span>
+                        </h2>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="border border-gray-200 rounded-lg p-4 hover:border-primary hover:shadow-md transition-all cursor-pointer" data-component="psu" data-mock="true">
+                            <div class="flex justify-between items-start mb-3">
+                                <div class="flex-1">
+                                    <h3 class="font-medium text-gray-900 mb-1">Corsair RM750x 750W</h3>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                                        <span>80+ Gold</span>
+                                        <span>•</span>
+                                        <span>Модульный</span>
+                                        <span>•</span>
+                                        <span>ATX</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-lg font-bold text-primary">220₼ - 280₼</div>
+                                    <div class="flex items-center space-x-1 text-xs">
+                                        <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                        <span class="text-secondary">В наличии</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-xs text-gray-400 flex items-center space-x-4">
+                                <span>Найдено в 4 магазинах</span>
+                                <span>обновлено 6 мин назад</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Storage Section -->
+                <section class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 class="text-xl font-semibold text-gray-900 flex items-center space-x-3">
+                            <i class="fas fa-hdd text-primary"></i>
+                            <span>Накопители (Storage)</span>
+                        </h2>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="border border-gray-200 rounded-lg p-4 hover:border-primary hover:shadow-md transition-all cursor-pointer" data-component="storage" data-mock="true">
+                            <div class="flex justify-between items-start mb-3">
+                                <div class="flex-1">
+                                    <h3 class="font-medium text-gray-900 mb-1">Samsung 980 PRO 1TB</h3>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                                        <span>M.2 NVMe</span>
+                                        <span>•</span>
+                                        <span>7000 MB/s</span>
+                                        <span>•</span>
+                                        <span>PCIe 4.0</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-lg font-bold text-primary">180₼ - 220₼</div>
+                                    <div class="flex items-center space-x-1 text-xs">
+                                        <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                        <span class="text-secondary">В наличии</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-xs text-gray-400 flex items-center space-x-4">
+                                <span>Найдено в 5 магазинах</span>
+                                <span>обновлено 1 мин назад</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Case Section -->
+                <section class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 class="text-xl font-semibold text-gray-900 flex items-center space-x-3">
+                            <i class="fas fa-server text-primary"></i>
+                            <span>Корпуса (Case)</span>
+                        </h2>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="border border-gray-200 rounded-lg p-4 hover:border-primary hover:shadow-md transition-all cursor-pointer" data-component="case" data-mock="true">
+                            <div class="flex justify-between items-start mb-3">
+                                <div class="flex-1">
+                                    <h3 class="font-medium text-gray-900 mb-1">Fractal Design Define 7</h3>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                                        <span>Mid Tower</span>
+                                        <span>•</span>
+                                        <span>ATX</span>
+                                        <span>•</span>
+                                        <span>Темпер. стекло</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-lg font-bold text-primary">150₼ - 180₼</div>
+                                    <div class="flex items-center space-x-1 text-xs">
+                                        <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                        <span class="text-secondary">В наличии</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-xs text-gray-400 flex items-center space-x-4">
+                                <span>Найдено в 3 магазинах</span>
+                                <span>обновлено 9 мин назад</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Cooler Section -->
+                <section class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 class="text-xl font-semibold text-gray-900 flex items-center space-x-3">
+                            <i class="fas fa-fan text-primary"></i>
+                            <span>Охлаждение процессора</span>
+                        </h2>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="border border-gray-200 rounded-lg p-4 hover:border-primary hover:shadow-md transition-all cursor-pointer" data-component="cooler" data-mock="true">
+                            <div class="flex justify-between items-start mb-3">
+                                <div class="flex-1">
+                                    <h3 class="font-medium text-gray-900 mb-1">Noctua NH-D15</h3>
+                                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                                        <span>Воздушное</span>
+                                        <span>•</span>
+                                        <span>TDP 250W</span>
+                                        <span>•</span>
+                                        <span>AM4/LGA1700</span>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-lg font-bold text-primary">180₼ - 220₼</div>
+                                    <div class="flex items-center space-x-1 text-xs">
+                                        <div class="w-2 h-2 bg-secondary rounded-full"></div>
+                                        <span class="text-secondary">В наличии</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-xs text-gray-400 flex items-center space-x-4">
+                                <span>Найдено в 3 магазинах</span>
+                                <span>обновлено 11 мин назад</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Sidebar - Current Build -->
+            <!-- @COMPONENT: BuildSummary [selectedComponents: currentBuild] -->
+            <div class="lg:col-span-1">
+                <div class="bg-white rounded-lg shadow-md p-6 sticky top-24">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-4 flex items-center space-x-2">
+                        <i class="fas fa-cogs text-primary"></i>
+                        <span>Текущая сборка</span>
+                    </h3>
+
+                    <!-- @STATE: selectedComponents:object = {} -->
+                    <div class="space-y-3">
+                        <!-- CPU -->
+                        <div class="border-l-4 border-primary pl-3 py-2" data-build-component="cpu" data-mock="true">
+                            <div class="text-sm font-medium text-gray-700">Процессор</div>
+                            <div class="text-xs text-gray-900" data-bind="selectedCpu.name">AMD Ryzen 7 5800X</div>
+                            <div class="text-xs text-primary font-semibold" data-bind="selectedCpu.price">450₼</div>
+                        </div>
+
+                        <!-- GPU -->
+                        <div class="border-l-4 border-gray-300 pl-3 py-2" data-build-component="gpu">
+                            <div class="text-sm font-medium text-gray-400">Видеокарта</div>
+                            <div class="text-xs text-gray-400">Не выбрана</div>
+                        </div>
+
+                        <!-- Motherboard -->
+                        <div class="border-l-4 border-gray-300 pl-3 py-2" data-build-component="motherboard">
+                            <div class="text-sm font-medium text-gray-400">Материнская плата</div>
+                            <div class="text-xs text-gray-400">Не выбрана</div>
+                        </div>
+
+                        <!-- RAM -->
+                        <div class="border-l-4 border-primary pl-3 py-2" data-build-component="ram" data-mock="true">
+                            <div class="text-sm font-medium text-gray-700">RAM</div>
+                            <div class="text-xs text-gray-900" data-bind="selectedRam.name">Corsair Vengeance LPX 16GB</div>
+                            <div class="text-xs text-primary font-semibold" data-bind="selectedRam.price">135₼</div>
+                        </div>
+
+                        <!-- PSU -->
+                        <div class="border-l-4 border-gray-300 pl-3 py-2" data-build-component="psu">
+                            <div class="text-sm font-medium text-gray-400">Блок питания</div>
+                            <div class="text-xs text-gray-400">Не выбран</div>
+                        </div>
+
+                        <!-- Storage -->
+                        <div class="border-l-4 border-gray-300 pl-3 py-2" data-build-component="storage">
+                            <div class="text-sm font-medium text-gray-400">Накопитель</div>
+                            <div class="text-xs text-gray-400">Не выбран</div>
+                        </div>
+
+                        <!-- Case -->
+                        <div class="border-l-4 border-gray-300 pl-3 py-2" data-build-component="case">
+                            <div class="text-sm font-medium text-gray-400">Корпус</div>
+                            <div class="text-xs text-gray-400">Не выбран</div>
+                        </div>
+
+                        <!-- Cooler -->
+                        <div class="border-l-4 border-gray-300 pl-3 py-2" data-build-component="cooler">
+                            <div class="text-sm font-medium text-gray-400">Охлаждение</div>
+                            <div class="text-xs text-gray-400">Не выбрано</div>
+                        </div>
+                    </div>
+
+                    <!-- Compatibility Check -->
+                    <!-- @FUNCTIONALITY: Implement real-time compatibility checking based on selected components -->
+                    <div class="mt-4 p-3 bg-secondary bg-opacity-10 rounded-lg" data-compatibility-status="compatible" data-mock="true">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check-circle text-secondary"></i>
+                            <span class="text-sm font-medium text-secondary">Совместимость проверена</span>
+                        </div>
+                        <div class="text-xs text-gray-600 mt-1">Все компоненты совместимы</div>
+                    </div>
+
+                    <!-- Power Consumption -->
+                    <div class="mt-4 p-3 bg-gray-50 rounded-lg">
+                        <div class="text-sm font-medium text-gray-700 mb-2">Энергопотребление</div>
+                        <div class="text-xs text-gray-600">
+                            <div class="flex justify-between">
+                                <span>Расчетное:</span>
+                                <span data-bind="totalPower">~420W</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Рекомендуемый БП:</span>
+                                <span data-bind="recommendedPsu">650W+</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Total Price -->
+                    <div class="mt-4 pt-4 border-t border-gray-200">
+                        <div class="flex justify-between items-center">
+                            <span class="text-lg font-semibold text-gray-900">Итого:</span>
+                            <span class="text-2xl font-bold text-primary" data-bind="totalPrice">585₼</span>
+                        </div>
+                        <div class="text-xs text-gray-500 text-right mt-1">
+                            Выбрано 2 из 8 компонентов
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="mt-4 space-y-2">
+                        <button class="w-full bg-primary hover:bg-blue-700 text-white py-2 rounded-lg font-semibold transition-colors" data-event="click:exportBuild">
+                            Сохранить сборку
+                        </button>
+                        <button class="w-full border border-gray-300 hover:bg-gray-50 text-gray-700 py-2 rounded-lg font-semibold transition-colors" data-event="click:clearBuild">
+                            Очистить сборку
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- @END_COMPONENT: BuildSummary -->
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <i class="fas fa-microchip text-primary text-xl"></i>
+                        <h3 class="text-lg font-semibold">PC Builder AZ</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        Конфигуратор ПК с актуальными ценами из магазинов Азербайджана. 
+                        Подберите оптимальную конфигурацию для ваших задач.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-3">Источники цен</h4>
+                    <ul class="text-gray-400 text-sm space-y-1">
+                        <li>• tap.az (только магазины)</li>
+                        <li>• bakinity.biz</li>
+                        <li>• deltastore.az</li>
+                        <li>• kontakt.az</li>
+                        <li>• compstore.az</li>
+                        <li>• technostore.az</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-3">Контакты для заказа</h4>
+                    <div class="flex items-center space-x-2 text-secondary">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>+994 70 287 77 97</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mt-2">
+                        Обновление цен каждые 30 минут
+                    </p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-6 text-center">
+                <p class="text-gray-400 text-sm">
+                    © 2025 PC Builder AZ. Все права защищены.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            // TODO: Implement business logic, API calls, or state management
+            
+            // Mock data for demonstration
+            const mockData = {
+                selectedComponents: {},
+                totalPrice: 0,
+                compatibility: true,
+                powerConsumption: 0
+            };
+
+            // Component selection handling
+            document.addEventListener('click', function(e) {
+                if (e.target.closest('[data-component]')) {
+                    const componentCard = e.target.closest('[data-component]');
+                    const componentType = componentCard.dataset.component;
+                    
+                    // Remove previous selections for this component type
+                    document.querySelectorAll(`[data-component="${componentType}"]`).forEach(card => {
+                        card.classList.remove('border-primary', 'bg-primary', 'bg-opacity-5');
+                        card.classList.add('border-gray-200');
+                    });
+                    
+                    // Mark this component as selected
+                    componentCard.classList.remove('border-gray-200');
+                    componentCard.classList.add('border-primary', 'bg-primary', 'bg-opacity-5');
+                    
+                    // Update sidebar
+                    updateBuildSummary(componentType, componentCard);
+                }
+            });
+
+            function updateBuildSummary(componentType, componentCard) {
+                const buildComponent = document.querySelector(`[data-build-component="${componentType}"]`);
+                if (buildComponent) {
+                    const name = componentCard.querySelector('h3').textContent;
+                    const price = componentCard.querySelector('.text-primary').textContent;
+                    
+                    buildComponent.className = 'border-l-4 border-primary pl-3 py-2';
+                    buildComponent.innerHTML = `
+                        <div class="text-sm font-medium text-gray-700">${getComponentDisplayName(componentType)}</div>
+                        <div class="text-xs text-gray-900">${name}</div>
+                        <div class="text-xs text-primary font-semibold">${price}</div>
+                    `;
+                    
+                    // TODO: Update total price calculation
+                    updateTotalPrice();
+                }
+            }
+
+            function getComponentDisplayName(type) {
+                const names = {
+                    cpu: 'Процессор',
+                    gpu: 'Видеокарта', 
+                    motherboard: 'Материнская плата',
+                    ram: 'RAM',
+                    psu: 'Блок питания',
+                    storage: 'Накопитель',
+                    case: 'Корпус',
+                    cooler: 'Охлаждение'
+                };
+                return names[type] || type;
+            }
+
+            function updateTotalPrice() {
+                // TODO: Calculate actual total from selected components
+                const totalElement = document.querySelector('[data-bind="totalPrice"]');
+                if (totalElement) {
+                    // Mock calculation
+                    totalElement.textContent = (Math.random() * 1000 + 500).toFixed(0) + '₼';
+                }
+            }
+
+            // Order button functionality
+            document.getElementById('orderButton').addEventListener('click', function() {
+                // TODO: Generate WhatsApp message with build details
+                const whatsappNumber = '+994702877797';
+                const message = 'Здравствуйте! Хочу заказать сборку ПК:\n\n' +
+                             'Процессор: AMD Ryzen 7 5800X - 450₼\n' +
+                             'RAM: Corsair Vengeance LPX 16GB - 135₼\n\n' +
+                             'Итого: 585₼\n\n' +
+                             'Прошу уточнить детали заказа.';
+                
+                const whatsappUrl = `https://wa.me/${whatsappNumber.replace('+', '')}?text=${encodeURIComponent(message)}`;
+                window.open(whatsappUrl, '_blank');
+            });
+
+            // Price filter functionality
+            document.querySelectorAll('.px-3').forEach(filter => {
+                filter.addEventListener('click', function() {
+                    // Remove active state from all filters
+                    this.parentElement.querySelectorAll('.px-3').forEach(f => {
+                        f.classList.remove('bg-primary', 'text-white');
+                        f.classList.add('bg-gray-100', 'hover:bg-gray-200');
+                    });
+                    
+                    // Add active state to clicked filter
+                    this.classList.remove('bg-gray-100', 'hover:bg-gray-200');
+                    this.classList.add('bg-primary', 'text-white');
+                    
+                    // TODO: Implement actual filtering logic
+                });
+            });
+
+            // Clear build functionality
+            document.addEventListener('click', function(e) {
+                if (e.target.matches('[data-event*="clearBuild"]')) {
+                    // Reset all selections
+                    document.querySelectorAll('[data-component]').forEach(card => {
+                        card.classList.remove('border-primary', 'bg-primary', 'bg-opacity-5');
+                        card.classList.add('border-gray-200');
+                    });
+                    
+                    // Reset sidebar
+                    document.querySelectorAll('[data-build-component]').forEach(component => {
+                        const type = component.dataset.buildComponent;
+                        component.className = 'border-l-4 border-gray-300 pl-3 py-2';
+                        component.innerHTML = `
+                            <div class="text-sm font-medium text-gray-400">${getComponentDisplayName(type)}</div>
+                            <div class="text-xs text-gray-400">Не выбрана</div>
+                        `;
+                    });
+                    
+                    document.querySelector('[data-bind="totalPrice"]').textContent = '0₼';
+                }
+            });
+
+            // Simulate price updates
+            setInterval(() => {
+                const lastUpdateElement = document.querySelector('[data-bind="lastPriceUpdate"]');
+                if (lastUpdateElement) {
+                    lastUpdateElement.textContent = 'только что';
+                    setTimeout(() => {
+                        lastUpdateElement.textContent = '1 минуту назад';
+                    }, 5000);
+                }
+            }, 30000); // 30 seconds for demo, should be 30 minutes in production
+
+        })();
+    </script>
+</body>
+</html>

@@ -1,30 +1,29 @@
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { Router, Route } from 'wouter';
-import { Toaster } from '@/components/ui/toaster';
-import HomePage from '@/pages/HomePage';
-import ComponentPage from '@/pages/ComponentPage';
-import BuildPage from '@/pages/BuildPage';
-import NotFound from '@/pages/not-found';
+import { Route, Switch } from "wouter";
+import { Header } from "./components/Header";
+import { HomePage } from "./components/HomePage";
+import { BuilderPage } from "./components/BuilderPage";
+import { AIBuilderPage } from "./components/AIBuilderPage";
+import { ComponentListPage } from "./components/ComponentListPage";
+import { SharePage } from "./components/SharePage";
 
-const queryClient = new QueryClient({
-  defaultOptions: {
-    queries: {
-      staleTime: 5 * 60 * 1000, // 5 minutes
-      retry: 1,
-    },
-  },
-});
-
-export default function App() {
+function App() {
   return (
-    <QueryClientProvider client={queryClient}>
-      <Router>
-        <Route path="/" component={HomePage} />
-        <Route path="/components/:type" component={ComponentPage} />
-        <Route path="/build" component={BuildPage} />
-        <Route component={NotFound} />
-      </Router>
-      <Toaster />
-    </QueryClientProvider>
-  );
+    <div className="bg-background min-h-screen">
+      <Header />
+      <main className="py-8">
+        <Switch>
+          <Route path="/" component={HomePage} />
+          <Route path="/builder" component={BuilderPage} />
+          <Route path="/ai-picker" component={AIBuilderPage} />
+          <Route path="/components/:type" component={ComponentListPage} />
+          <Route path="/build/:id" component={SharePage} />
+          <Route>
+            <div className="text-center p-10 text-white text-2xl">404: Страница не найдена</div>
+          </Route>
+        </Switch>
+      </main>
+    </div>
+  )
 }
+
+export default App;

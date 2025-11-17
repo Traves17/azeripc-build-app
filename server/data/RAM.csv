@@ -1,0 +1,259 @@
+model,brand,type,volume_gb,xmp_frequency_mhz,cl,radiator,memory_chips,tier,price_range,rgb_lighting,warranty_years,voltage,timings,modules
+Crucial CT8G4DFRA32A,Crucial,DDR4,8,3200,22,no,Micron,budget,30-50,1.2V,22-22-22-52,1x8GB,no,no
+Kingston FURY Beast Black,Kingston,DDR4,8,3200,16,yes,Hynix,budget,40-60,1.35V,16-18-18-36,1x8GB,no,no
+Patriot Viper Elite II,Patriot,DDR4,16,3200,18,yes,N/A,budget,60-80,1.35V,18-20-20-40,2x8GB,no,no
+G.Skill Ripjaws V,G.Skill,DDR4,16,3200,16,yes,Samsung,budget,70-90,1.35V,16-18-18-38,2x8GB,no,no
+ADATA XPG GAMMIX D10,ADATA,DDR4,16,3200,16,yes,Hynix,budget,65-85,1.35V,16-18-18-38,2x8GB,no,no
+Crucial Ballistix,Crucial,DDR4,16,3200,16,yes,Micron E-die,mid-range,80-110,1.35V,16-18-18-36,2x8GB,no,no
+Corsair Vengeance LPX,Corsair,DDR4,16,3600,18,yes,Hynix,mid-range,90-120,1.35V,18-22-22-42,2x8GB,no,no
+Kingston FURY Renegade,Kingston,DDR4,16,3600,16,yes,Hynix,mid-range,100-130,1.35V,16-20-20-39,2x8GB,no,no
+Team Group T-Force Vulcan Z,Team,DDR4,32,3600,18,yes,N/A,mid-range,150-200,1.35V,18-22-22-42,2x16GB,no,no
+G.Skill Ripjaws V,G.Skill,DDR4,32,3600,16,yes,Samsung,mid-range,180-230,1.35V,16-19-19-39,2x16GB,no,no
+Corsair Vengeance RGB PRO,Corsair,DDR4,16,3600,18,yes,Samsung,high-end,120-160,1.35V,18-22-22-42,2x8GB,no,yes
+G.Skill Trident Z RGB,G.Skill,DDR4,16,3600,16,yes,Samsung B-die,high-end,140-180,1.35V,16-16-16-36,2x8GB,no,yes
+Patriot Viper Steel,Patriot,DDR4,16,4400,19,yes,Samsung B-die,high-end,200-250,1.45V,19-19-19-39,2x8GB,no,no
+G.Skill Trident Z Royal,G.Skill,DDR4,32,4000,18,yes,Samsung B-die,high-end,300-400,1.35V,18-18-18-38,2x16GB,no,yes
+Corsair Dominator Platinum RGB,Corsair,DDR4,32,3600,16,yes,Samsung B-die,high-end,350-450,1.35V,16-18-18-36,2x16GB,no,yes
+ADATA Premier,ADATA,DDR5,16,5200,46,no,Samsung,budget,80-120,1.1V,46-45-45-90,2x8GB,no,no
+Crucial Pro,Crucial,DDR5,16,5600,46,yes,Micron,budget,90-130,1.1V,46-45-45-90,2x8GB,no,no
+Kingston FURY Beast Black,Kingston,DDR5,16,5200,40,yes,Micron,budget,100-140,1.25V,40-40-40-77,2x8GB,no,no
+Patriot Signature Line,Patriot,DDR5,32,5200,42,no,N/A,budget,180-230,1.1V,42-42-42-84,2x16GB,no,no
+Corsair Vengeance DDR5,Corsair,DDR5,32,5200,40,yes,Samsung,budget,200-250,1.25V,40-40-40-77,2x16GB,no,no
+G.Skill Ripjaws S5,G.Skill,DDR5,32,5600,36,yes,Hynix M-die,mid-range,220-280,1.25V,36-36-36-76,2x16GB,no,no
+Kingston FURY Beast Black RGB,Kingston,DDR5,32,6000,36,yes,Hynix,mid-range,250-320,1.35V,36-38-38-80,2x16GB,no,yes
+ADATA XPG Lancer Blade,ADATA,DDR5,32,6000,30,yes,Hynix A-die,mid-range,280-350,1.35V,30-36-36-76,2x16GB,no,yes
+Corsair Vengeance RGB DDR5,Corsair,DDR5,32,6000,30,yes,Samsung,mid-range,300-380,1.35V,30-36-36-76,2x16GB,no,yes
+Team Group T-Force Delta RGB,Team,DDR5,32,6400,40,yes,Hynix,mid-range,320-400,1.4V,40-40-40-84,2x16GB,no,yes
+G.Skill Trident Z5 RGB,G.Skill,DDR5,32,6400,32,yes,Hynix A-die,high-end,400-500,1.4V,32-39-39-102,2x16GB,no,yes
+Kingston FURY Renegade RGB,Kingston,DDR5,32,7200,38,yes,Hynix A-die,high-end,450-600,1.45V,38-45-45-90,2x16GB,no,yes
+Corsair Dominator Platinum RGB,Corsair,DDR5,64,6600,32,yes,Hynix,high-end,800-1000,1.4V,32-38-38-84,2x32GB,no,yes
+Patriot Viper Xtreme 5,Patriot,DDR5,32,8000,38,yes,Hynix A-die,high-end,600-800,1.5V,38-48-48-84,2x16GB,no,yes
+G.Skill Trident Z5 Royal Elite,G.Skill,DDR5,64,7200,36,yes,Hynix A-die,high-end,1000-1300,1.45V,36-44-44-90,2x32GB,no,yes
+Corsair Vengeance LPX Black,Corsair,DDR4,8,2666,16,no,Samsung,budget,35-55,1.2V,16-18-18-35,1x8GB,no,no
+Kingston ValueRAM,Kingston,DDR4,8,2666,19,no,N/A,budget,25-40,1.2V,19-19-19-43,1x8GB,no,no
+Crucial Ballistix Sport LT,Crucial,DDR4,8,2400,16,no,Micron,budget,30-45,1.2V,16-16-16-39,1x8GB,no,no
+Team Group Elite,Team,DDR4,8,2666,19,no,N/A,budget,25-40,1.2V,19-19-19-43,1x8GB,no,no
+ADATA Premier Series,ADATA,DDR4,16,2666,19,no,N/A,budget,50-70,1.2V,19-19-19-43,2x8GB,no,no
+Patriot Signature Line,Patriot,DDR4,16,2666,19,no,N/A,budget,45-65,1.2V,19-19-19-43,2x8GB,no,no
+G.Skill Value Series,G.Skill,DDR4,16,2133,15,no,N/A,budget,40-60,1.2V,15-15-15-35,2x8GB,no,no
+Corsair ValueSelect,Corsair,DDR4,16,2133,15,no,N/A,budget,40-60,1.2V,15-15-15-35,2x8GB,no,no
+Kingston HyperX FURY,Kingston,DDR4,8,2400,15,no,Hynix,budget,35-50,1.2V,15-15-15-35,1x8GB,no,no
+Crucial Ballistix MAX,Crucial,DDR4,16,4000,18,yes,Micron B-die,mid-range,140-180,1.35V,18-19-19-39,2x8GB,no,no
+Team Group T-Force Dark Za,Team,DDR4,16,3600,18,yes,N/A,mid-range,85-115,1.35V,18-20-20-40,2x8GB,no,no
+ADATA XPG SPECTRIX D60G,ADATA,DDR4,16,3200,16,yes,Hynix,mid-range,90-120,1.35V,16-18-18-38,2x8GB,no,yes
+Corsair Vengeance RGB RT,Corsair,DDR4,32,3200,16,yes,Samsung,mid-range,160-210,1.35V,16-18-18-36,2x16GB,no,yes
+Kingston FURY Beast RGB,Kingston,DDR4,32,3200,16,yes,Hynix,mid-range,170-220,1.35V,16-18-18-36,2x16GB,no,yes
+Team Group T-Force Night Hawk RGB,Team,DDR4,32,3200,14,yes,Samsung B-die,mid-range,200-260,1.35V,14-14-14-34,2x16GB,no,yes
+G.Skill Flare X,G.Skill,DDR4,32,3200,14,yes,Samsung B-die,mid-range,220-280,1.35V,14-14-14-34,2x16GB,no,no
+Patriot Viper 4 Blackout,Patriot,DDR4,32,3000,15,yes,Samsung,mid-range,150-200,1.35V,15-17-17-35,2x16GB,no,no
+ADATA XPG GAMMIX D30,ADATA,DDR4,32,3000,16,yes,Hynix,budget,140-180,1.35V,16-18-18-38,2x16GB,no,no
+Corsair Vengeance LPX White,Corsair,DDR4,32,3000,15,yes,Samsung,mid-range,160-210,1.35V,15-17-17-35,2x16GB,no,no
+G.Skill Aegis,G.Skill,DDR4,16,3000,16,no,Hynix,budget,60-80,1.35V,16-18-18-38,2x8GB,no,no
+Team Group Elite Plus,Team,DDR4,16,2666,19,no,N/A,budget,50-70,1.2V,19-19-19-43,2x8GB,no,no
+Kingston HyperX Predator,Kingston,DDR4,16,4000,19,yes,Hynix A-die,high-end,180-230,1.35V,19-19-19-39,2x8GB,no,no
+G.Skill Trident Z Neo,G.Skill,DDR4,16,3600,16,yes,Samsung B-die,high-end,150-200,1.35V,16-16-16-36,2x8GB,no,yes
+Corsair Dominator Platinum,Corsair,DDR4,16,3200,14,yes,Samsung B-die,high-end,200-250,1.35V,14-14-14-34,2x8GB,no,no
+ADATA XPG SPECTRIX D80,ADATA,DDR4,32,3600,17,yes,Hynix A-die,high-end,250-320,1.35V,17-18-18-38,2x16GB,no,yes
+Team Group T-Force XTREEM ARGB,Team,DDR4,32,4000,18,yes,Samsung B-die,high-end,300-400,1.35V,18-18-18-38,2x16GB,no,yes
+Patriot Viper Steel RGB,Patriot,DDR4,32,4400,19,yes,Samsung B-die,high-end,350-450,1.45V,19-19-19-39,2x16GB,no,yes
+G.Skill Trident Z RGB DC,G.Skill,DDR4,64,3600,18,yes,Samsung B-die,high-end,600-800,1.35V,18-18-18-38,2x32GB,no,yes
+Corsair Dominator Titanium,Corsair,DDR4,64,3600,18,yes,Samsung B-die,high-end,700-900,1.35V,18-18-18-38,2x32GB,no,no
+Kingston FURY Impact,Kingston,DDR4,32,2666,15,no,Micron,budget,120-160,1.2V,15-17-17-35,2x16GB,no,no
+Crucial SO-DIMM,Crucial,DDR4,16,3200,22,no,Micron,budget,70-100,1.2V,22-22-22-52,2x8GB,no,no
+G.Skill Ripjaws SO-DIMM,G.Skill,DDR4,32,2666,18,no,Samsung,budget,140-180,1.2V,18-18-18-43,2x16GB,no,no
+Corsair Vengeance SO-DIMM,Corsair,DDR4,32,2400,16,no,Samsung,budget,130-170,1.2V,16-16-16-39,2x16GB,no,no
+Team Group SO-DIMM Elite,Team,DDR4,16,2133,15,no,N/A,budget,60-90,1.2V,15-15-15-35,2x8GB,no,no
+Crucial Ballistix SO-DIMM,Crucial,DDR4,32,3200,22,no,Micron,mid-range,160-210,1.2V,22-22-22-52,2x16GB,no,no
+Kingston ValueRAM DDR5,Kingston,DDR5,8,4800,40,no,N/A,budget,60-90,1.1V,40-39-39-77,1x8GB,no,no
+Team Group Elite DDR5,Team,DDR5,16,4800,40,no,N/A,budget,90-130,1.1V,40-39-39-77,2x8GB,no,no
+Crucial UDIMM DDR5,Crucial,DDR5,32,4800,40,no,Micron,budget,200-260,1.1V,40-39-39-77,2x16GB,no,no
+ADATA Premier DDR5,ADATA,DDR5,32,4800,40,no,Samsung,budget,190-250,1.1V,40-39-39-77,2x16GB,no,no
+Corsair Vengeance LPX DDR5,Corsair,DDR5,16,5200,40,yes,Samsung,budget,110-150,1.25V,40-40-40-77,2x8GB,no,no
+G.Skill Value DDR5,G.Skill,DDR5,32,4800,40,no,N/A,budget,180-240,1.1V,40-39-39-77,2x16GB,no,no
+Kingston FURY Beast DDR5,Kingston,DDR5,64,5200,40,yes,Micron,mid-range,400-520,1.25V,40-40-40-77,2x32GB,no,no
+Team Group T-Create Expert DDR5,Team,DDR5,64,5600,40,yes,Hynix,mid-range,450-580,1.25V,40-40-40-83,2x32GB,no,no
+ADATA XPG CASTER DDR5,ADATA,DDR5,32,5200,38,yes,Hynix,mid-range,240-310,1.25V,38-38-38-84,2x16GB,no,no
+Corsair Vengeance DDR5 White,Corsair,DDR5,32,5600,36,yes,Samsung,mid-range,260-330,1.25V,36-36-36-76,2x16GB,no,no
+G.Skill Ripjaws S5 Black,G.Skill,DDR5,64,5600,36,yes,Hynix M-die,mid-range,480-620,1.25V,36-36-36-76,2x32GB,no,no
+Patriot Viper Venom DDR5,Patriot,DDR5,32,5600,36,yes,Hynix,mid-range,250-320,1.25V,36-36-36-76,2x16GB,no,no
+Kingston FURY Beast DDR5 White,Kingston,DDR5,32,6000,40,yes,Micron,mid-range,280-360,1.35V,40-40-40-80,2x16GB,no,no
+Team Group T-Force Vulcan DDR5,Team,DDR5,32,6000,40,yes,Hynix,mid-range,270-350,1.35V,40-40-40-80,2x16GB,no,no
+ADATA XPG Lancer DDR5,ADATA,DDR5,32,6000,30,yes,Hynix A-die,mid-range,320-410,1.35V,30-36-36-76,2x16GB,no,no
+Corsair Vengeance RGB DDR5 White,Corsair,DDR5,64,6000,36,yes,Samsung,high-end,600-780,1.35V,36-36-36-76,2x32GB,no,yes
+G.Skill Trident Z5 Neo DDR5,G.Skill,DDR5,32,6000,30,yes,Hynix A-die,high-end,380-480,1.35V,30-36-36-76,2x16GB,no,yes
+Kingston FURY Renegade DDR5,Kingston,DDR5,64,6400,32,yes,Hynix A-die,high-end,650-850,1.4V,32-39-39-80,2x32GB,no,no
+Patriot Viper Xtreme 5 RGB,Patriot,DDR5,64,7200,34,yes,Hynix A-die,high-end,800-1050,1.45V,34-45-45-115,2x32GB,no,yes
+ADATA XPG LANCER RGB DDR5,ADATA,DDR5,32,7200,34,yes,Hynix A-die,high-end,500-650,1.45V,34-45-45-115,2x16GB,no,yes
+Corsair Dominator Titanium RGB DDR5,Corsair,DDR5,64,7200,34,yes,Hynix A-die,high-end,900-1200,1.45V,34-45-45-115,2x32GB,no,yes
+G.Skill Trident Z5 Royal Neo,G.Skill,DDR5,64,8000,38,yes,Hynix A-die,high-end,1100-1500,1.5V,38-48-48-125,2x32GB,no,yes
+Kingston FURY Renegade Silver DDR5,Kingston,DDR5,32,8000,38,yes,Hynix A-die,high-end,700-900,1.5V,38-48-48-125,2x16GB,no,no
+Corsair Vengeance LPX 3600,Corsair,DDR4,16,3600,16,yes,Samsung,mid-range,95-125,1.35V,16-18-18-36,2x8GB,no,no
+G.Skill Ripjaws V 3600,G.Skill,DDR4,16,3600,16,yes,Samsung,mid-range,90-120,1.35V,16-18-18-38,2x8GB,no,no
+Kingston FURY Beast 3600,Kingston,DDR4,16,3600,18,yes,Hynix,mid-range,85-115,1.35V,18-22-22-42,2x8GB,no,no
+Team Group T-Force Vulcan Z 3600,Team,DDR4,32,3600,18,yes,Hynix,mid-range,150-200,1.35V,18-22-22-42,2x16GB,no,no
+ADATA XPG GAMMIX D10 3600,ADATA,DDR4,16,3600,18,yes,Hynix,mid-range,90-120,1.35V,18-22-22-42,2x8GB,no,no
+Patriot Viper Elite II 3600,Patriot,DDR4,16,3600,20,yes,N/A,mid-range,80-110,1.35V,20-24-24-47,2x8GB,no,no
+Crucial Ballistix 3600,Crucial,DDR4,32,3600,16,yes,Micron E-die,mid-range,180-230,1.35V,16-18-18-38,2x16GB,no,no
+Corsair Vengeance RGB PRO 3733,Corsair,DDR4,16,3733,17,yes,Samsung,high-end,130-170,1.35V,17-19-19-39,2x8GB,no,yes
+G.Skill Trident Z RGB 3733,G.Skill,DDR4,16,3733,17,yes,Samsung B-die,high-end,150-190,1.35V,17-17-17-37,2x8GB,no,yes
+Kingston FURY Renegade 3733,Kingston,DDR4,16,3733,17,yes,Hynix A-die,high-end,140-180,1.35V,17-19-19-39,2x8GB,no,no
+Team Group T-Force Dark Pro 3733,Team,DDR4,32,3733,17,yes,Samsung B-die,high-end,280-360,1.35V,17-17-17-37,2x16GB,no,no
+ADATA XPG SPECTRIX D50 3733,ADATA,DDR4,32,3733,17,yes,Hynix A-die,high-end,270-350,1.35V,17-19-19-39,2x16GB,no,yes
+Corsair Dominator Platinum 3866,Corsair,DDR4,16,3866,18,yes,Samsung B-die,high-end,200-260,1.35V,18-18-18-36,2x8GB,no,no
+G.Skill Trident Z Neo 3866,G.Skill,DDR4,16,3866,18,yes,Samsung B-die,high-end,170-220,1.35V,18-18-18-38,2x8GB,no,yes
+Kingston FURY Predator 3866,Kingston,DDR4,32,3866,18,yes,Hynix A-die,high-end,320-420,1.35V,18-19-19-39,2x16GB,no,no
+Patriot Viper Steel 3866,Patriot,DDR4,32,3866,18,yes,Samsung B-die,high-end,300-390,1.35V,18-18-18-36,2x16GB,no,no
+Team Group T-Force XTREEM ARGB 3866,Team,DDR4,32,3866,18,yes,Samsung B-die,high-end,350-450,1.35V,18-18-18-38,2x16GB,no,yes
+G.Skill Ripjaws V 4000,G.Skill,DDR4,16,4000,18,yes,Samsung B-die,high-end,160-210,1.35V,18-18-18-38,2x8GB,no,no
+Corsair Vengeance LPX 4000,Corsair,DDR4,16,4000,18,yes,Samsung B-die,high-end,170-220,1.35V,18-18-18-36,2x8GB,no,no
+Kingston FURY Beast 4000,Kingston,DDR4,32,4000,19,yes,Hynix A-die,high-end,300-390,1.35V,19-19-19-39,2x16GB,no,no
+ADATA XPG GAMMIX D45 4000,ADATA,DDR4,32,4000,18,yes,Hynix A-die,high-end,280-360,1.35V,18-19-19-39,2x16GB,no,no
+Team Group T-Force Dark Za 4000,Team,DDR4,32,4000,18,yes,Samsung B-die,high-end,320-420,1.35V,18-18-18-38,2x16GB,no,no
+Corsair Dominator Platinum RGB 4133,Corsair,DDR4,16,4133,19,yes,Samsung B-die,high-end,220-280,1.35V,19-19-19-39,2x8GB,no,yes
+G.Skill Trident Z Royal 4133,G.Skill,DDR4,32,4133,19,yes,Samsung B-die,high-end,400-520,1.35V,19-19-19-39,2x16GB,no,yes
+Kingston FURY Renegade 4133,Kingston,DDR4,32,4133,19,yes,Hynix A-die,high-end,380-490,1.35V,19-19-19-39,2x16GB,no,no
+Patriot Viper Steel RGB 4133,Patriot,DDR4,32,4133,19,yes,Samsung B-die,high-end,420-550,1.35V,19-19-19-39,2x16GB,no,yes
+Team Group T-Force Night Hawk RGB 4133,Team,DDR4,64,4133,19,yes,Samsung B-die,high-end,800-1000,1.35V,19-19-19-39,2x32GB,no,yes
+G.Skill Trident Z Neo 4266,G.Skill,DDR4,16,4266,19,yes,Samsung B-die,high-end,200-260,1.35V,19-19-19-39,2x8GB,no,yes
+Corsair Vengeance RGB PRO 4266,Corsair,DDR4,32,4266,19,yes,Samsung B-die,high-end,450-580,1.35V,19-19-19-39,2x16GB,no,yes
+Kingston FURY Predator RGB 4266,Kingston,DDR4,32,4266,19,yes,Hynix A-die,high-end,430-560,1.35V,19-19-19-39,2x16GB,no,yes
+ADATA XPG SPECTRIX D60G 4266,ADATA,DDR4,32,4266,19,yes,Hynix A-die,high-end,420-550,1.35V,19-19-19-39,2x16GB,no,yes
+Team Group T-Force Delta RGB 4266,Team,DDR4,64,4266,19,yes,Samsung B-die,high-end,850-1100,1.35V,19-19-19-39,2x32GB,no,yes
+G.Skill Ripjaws V 4400,G.Skill,DDR4,16,4400,19,yes,Samsung B-die,high-end,220-280,1.45V,19-19-19-39,2x8GB,no,no
+Corsair Dominator Titanium 4400,Corsair,DDR4,32,4400,19,yes,Samsung B-die,high-end,500-650,1.45V,19-19-19-39,2x16GB,no,no
+Kingston FURY Beast RGB 4400,Kingston,DDR4,32,4400,19,yes,Hynix A-die,high-end,480-620,1.45V,19-19-19-39,2x16GB,no,yes
+Patriot Viper Steel 4400,Patriot,DDR4,64,4400,19,yes,Samsung B-die,high-end,900-1200,1.45V,19-19-19-39,2x32GB,no,no
+Samsung M378A1G44AB0-CWE,Samsung,DDR4,8,3200,22,no,Samsung,budget,40-60,1.2V,22-22-22-52,1x8GB,no,no
+Micron MTA8ATF1G64AZ-3G2J1,Micron,DDR4,8,3200,22,no,Micron,budget,35-55,1.2V,22-22-22-52,1x8GB,no,no
+SK Hynix HMA81GU6AFR8N-UH,SK Hynix,DDR4,8,2400,17,no,Hynix,budget,30-50,1.2V,17-17-17-39,1x8GB,no,no
+Samsung M378A2K43CB1-CTD,Samsung,DDR4,16,2666,19,no,Samsung,budget,70-100,1.2V,19-19-19-43,1x16GB,no,no
+Micron MTA16ATF2G64AZ-3G2E1,Micron,DDR4,16,3200,22,no,Micron,budget,80-120,1.2V,22-22-22-52,1x16GB,no,no
+Corsair Vengeance LPX 64GB,Corsair,DDR4,64,3200,16,yes,Samsung,mid-range,300-400,1.35V,16-18-18-36,2x32GB,no,no
+G.Skill Ripjaws V 64GB,G.Skill,DDR4,64,3200,16,yes,Samsung,mid-range,280-380,1.35V,16-18-18-38,2x32GB,no,no
+Kingston FURY Beast 64GB,Kingston,DDR4,64,3200,16,yes,Hynix,mid-range,320-420,1.35V,16-18-18-36,2x32GB,no,no
+Team Group T-Force Vulcan Z 64GB,Team,DDR4,64,3200,18,yes,N/A,mid-range,250-350,1.35V,18-22-22-42,2x32GB,no,no
+ADATA XPG GAMMIX D10 64GB,ADATA,DDR4,64,3200,16,yes,Hynix,mid-range,270-370,1.35V,16-18-18-38,2x32GB,no,no
+Crucial Ballistix 64GB,Crucial,DDR4,64,3200,16,yes,Micron E-die,mid-range,290-390,1.35V,16-18-18-36,2x32GB,no,no
+Patriot Viper Elite II 64GB,Patriot,DDR4,64,3200,18,yes,N/A,mid-range,240-340,1.35V,18-20-20-40,2x32GB,no,no
+HyperX Predator 16GB,Kingston,DDR4,16,3600,17,yes,Hynix A-die,mid-range,120-160,1.35V,17-19-19-39,2x8GB,no,no
+Corsair Vengeance RGB Pro SL 16GB,Corsair,DDR4,16,3600,18,yes,Samsung,mid-range,130-170,1.35V,18-22-22-42,2x8GB,no,yes
+G.Skill Trident Z Neo 16GB,G.Skill,DDR4,16,3600,16,yes,Samsung B-die,high-end,140-180,1.35V,16-16-16-36,2x8GB,no,yes
+Team Group T-Force Dark Pro 16GB,Team,DDR4,16,3600,17,yes,Samsung B-die,high-end,150-190,1.35V,17-17-17-37,2x8GB,no,no
+ADATA XPG SPECTRIX D50 16GB,ADATA,DDR4,16,3600,17,yes,Hynix A-die,mid-range,120-160,1.35V,17-19-19-39,2x8GB,no,yes
+Patriot Viper 4 Steel 16GB,Patriot,DDR4,16,3600,17,yes,Samsung,mid-range,110-150,1.35V,17-19-19-39,2x8GB,no,no
+Crucial Ballistix Sport AT 16GB,Crucial,DDR4,16,3000,16,yes,Micron,budget,80-120,1.35V,16-18-18-38,2x8GB,no,no
+Kingston HyperX Fury RGB 16GB,Kingston,DDR4,16,3200,16,yes,Hynix,budget,90-130,1.35V,16-18-18-36,2x8GB,no,yes
+Team Group T-Force Delta RGB 16GB,Team,DDR4,16,3200,16,yes,N/A,budget,85-125,1.35V,16-18-18-38,2x8GB,no,yes
+ADATA XPG GAMMIX D30 16GB,ADATA,DDR4,16,3000,16,yes,Hynix,budget,70-110,1.35V,16-18-18-38,2x8GB,no,no
+Patriot Signature Premium 16GB,Patriot,DDR4,16,2666,19,no,N/A,budget,60-100,1.2V,19-19-19-43,2x8GB,no,no
+Corsair ValueSelect 16GB,Corsair,DDR4,16,2133,15,no,N/A,budget,50-90,1.2V,15-15-15-35,2x8GB,no,no
+G.Skill NT Series 16GB,G.Skill,DDR4,16,2400,17,no,N/A,budget,55-95,1.2V,17-17-17-39,2x8GB,no,no
+Kingston ValueRAM 16GB,Kingston,DDR4,16,2400,17,no,N/A,budget,50-90,1.2V,17-17-17-39,2x8GB,no,no
+Team Group Elite 16GB,Team,DDR4,16,2133,15,no,N/A,budget,45-85,1.2V,15-15-15-35,2x8GB,no,no
+ADATA Premier 16GB,ADATA,DDR4,16,2400,17,no,N/A,budget,50-90,1.2V,17-17-17-39,2x8GB,no,no
+Crucial CT2K8G4DFS824A,Crucial,DDR4,16,2400,17,no,Micron,budget,55-95,1.2V,17-17-17-39,2x8GB,no,no
+Samsung M378A1K43CB2-CRC,Samsung,DDR4,8,2400,17,no,Samsung,budget,35-55,1.2V,17-17-17-39,1x8GB,no,no
+SK Hynix HMA81GU6CJR8N-VK,SK Hynix,DDR4,8,2666,19,no,Hynix,budget,30-50,1.2V,19-19-19-43,1x8GB,no,no
+Micron MTA8ATF1G64AZ-2G6E1,Micron,DDR4,8,2666,19,no,Micron,budget,30-50,1.2V,19-19-19-43,1x8GB,no,no
+Kingston KVR26N19S8/8,Kingston,DDR4,8,2666,19,no,N/A,budget,25-45,1.2V,19-19-19-43,1x8GB,no,no
+Team Group TED48G2666C1901,Team,DDR4,8,2666,19,no,N/A,budget,25-45,1.2V,19-19-19-43,1x8GB,no,no
+ADATA AD4U266638G19-SGN,ADATA,DDR4,8,2666,19,no,N/A,budget,25-45,1.2V,19-19-19-43,1x8GB,no,no
+Corsair CMV8GX4M1A2666C18,Corsair,DDR4,8,2666,18,no,N/A,budget,30-50,1.2V,18-18-18-43,1x8GB,no,no
+G.Skill F4-2666C19S-8GNT,G.Skill,DDR4,8,2666,19,no,N/A,budget,25-45,1.2V,19-19-19-43,1x8GB,no,no
+Patriot PSD48G26662,Patriot,DDR4,8,2666,19,no,N/A,budget,25-45,1.2V,19-19-19-43,1x8GB,no,no
+Crucial CT8G4DFRA266,Crucial,DDR4,8,2666,19,no,Micron,budget,30-50,1.2V,19-19-19-43,1x8GB,no,no
+Samsung M378A1K43DB2-CVF,Samsung,DDR4,8,2933,21,no,Samsung,budget,35-55,1.2V,21-21-21-47,1x8GB,no,no
+SK Hynix HMA81GU6DJR8N-XN,SK Hynix,DDR4,8,3200,22,no,Hynix,budget,35-55,1.2V,22-22-22-52,1x8GB,no,no
+G.Skill Flare X for AMD 16GB,G.Skill,DDR4,16,3200,14,yes,Samsung B-die,mid-range,120-160,1.35V,14-14-14-34,2x8GB,no,no
+Corsair Vengeance LPX for AMD 16GB,Corsair,DDR4,16,3200,16,yes,Samsung,mid-range,90-130,1.35V,16-18-18-36,2x8GB,no,no
+Team Group T-Force Dark for AMD 16GB,Team,DDR4,16,3200,16,yes,Samsung,mid-range,100-140,1.35V,16-18-18-36,2x8GB,no,no
+G.Skill Ripjaws V for AMD 16GB,G.Skill,DDR4,16,3200,16,yes,Samsung,mid-range,85-125,1.35V,16-18-18-38,2x8GB,no,no
+Kingston FURY Beast for AMD 16GB,Kingston,DDR4,16,3200,16,yes,Hynix,budget,80-120,1.35V,16-18-18-36,2x8GB,no,no
+ADATA XPG GAMMIX D10 for AMD 16GB,ADATA,DDR4,16,3200,16,yes,Hynix,budget,75-115,1.35V,16-18-18-38,2x8GB,no,no
+Patriot Viper Elite II for AMD 16GB,Patriot,DDR4,16,3200,18,yes,N/A,budget,70-110,1.35V,18-20-20-40,2x8GB,no,no
+Team Group T-Force Vulcan Z for AMD 16GB,Team,DDR4,16,3200,18,yes,N/A,budget,65-105,1.35V,18-22-22-42,2x8GB,no,no
+Crucial Ballistix for AMD 16GB,Crucial,DDR4,16,3200,16,yes,Micron E-die,mid-range,90-130,1.35V,16-18-18-36,2x8GB,no,no
+Corsair Vengeance RGB PRO for AMD 16GB,Corsair,DDR4,16,3200,16,yes,Samsung,mid-range,120-160,1.35V,16-18-18-36,2x8GB,no,yes
+G.Skill Trident Z RGB for AMD 16GB,G.Skill,DDR4,16,3200,16,yes,Samsung B-die,high-end,140-180,1.35V,16-16-16-36,2x8GB,no,yes
+Team Group T-Force Night Hawk RGB for AMD 16GB,Team,DDR4,16,3200,14,yes,Samsung B-die,high-end,160-200,1.35V,14-14-14-34,2x8GB,no,yes
+Silicon Power XPOWER Zenith,Silicon Power,DDR4,16,3200,16,yes,N/A,budget,65-85,no,lifetime,1.35V,16-18-18-38,2x8GB
+OLOy Blade RGB,OLOy,DDR4,16,3200,16,yes,N/A,budget,75-95,yes,lifetime,1.35V,16-20-20-38,2x8GB
+Mushkin Redline,Mushkin,DDR4,16,3600,18,yes,N/A,mid-range,80-100,no,lifetime,1.35V,18-22-22-42,2x8GB
+GeIL EVO SPEAR,GeIL,DDR4,16,3200,16,yes,N/A,budget,65-85,no,lifetime,1.35V,16-18-18-36,2x8GB
+Klevv BOLT X,Klevv,DDR4,16,3200,16,yes,Hynix,budget,70-90,no,lifetime,1.35V,16-18-18-38,2x8GB
+Netac Shadow,Netac,DDR4,16,3200,16,yes,N/A,budget,60-80,no,lifetime,1.35V,16-20-20-40,2x8GB
+V-Color Skywalker Plus,V-Color,DDR4,16,3200,16,yes,N/A,budget,60-80,no,lifetime,1.35V,16-18-18-38,2x8GB
+Neo Forza FAYE,Neo Forza,DDR4,32,3600,18,yes,N/A,mid-range,140-180,no,lifetime,1.35V,18-22-22-42,2x16GB
+Lexar Hades RGB,Lexar,DDR4,16,3600,18,yes,N/A,mid-range,90-120,yes,lifetime,1.35V,18-22-22-42,2x8GB
+PNY XLR8 Gaming EPIC-X RGB,PNY,DDR4,16,3200,16,yes,N/A,budget,75-100,yes,lifetime,1.35V,16-18-18-36,2x8GB
+SK Hynix HMAA4GU6AJR8N-XN,SK Hynix,DDR4,32,3200,22,no,Hynix,budget,120-150,no,1,1.2V,22-22-22-52,1x32GB
+Crucial Ballistix MAX RGB,Crucial,DDR4,32,5100,19,yes,Micron,high-end,800-1000,yes,lifetime,1.5V,19-26-26-48,2x16GB
+Patriot Viper 4 Blackout,Patriot,DDR4,64,3600,18,yes,N/A,high-end,270-340,no,lifetime,1.35V,18-22-22-42,2x32GB
+Team Group T-CREATE CLASSIC,Team,DDR4,64,3200,22,yes,N/A,mid-range,240-300,no,lifetime,1.35V,22-22-22-52,2x32GB
+ADATA XPG SPECTRIX D50,ADATA,DDR4,32,4133,19,yes,Hynix,high-end,200-260,yes,lifetime,1.4V,19-23-23-46,2x16GB
+Silicon Power XPOWER Turbine RGB,Silicon Power,DDR4,32,3600,18,yes,N/A,mid-range,150-190,yes,lifetime,1.35V,18-22-22-42,2x16GB
+OLOy WarHawk RGB,OLOy,DDR4,32,4000,18,yes,N/A,mid-range,180-230,yes,lifetime,1.4V,18-22-22-42,2x16GB
+Mushkin Redline Lumina,Mushkin,DDR4,32,3200,16,yes,N/A,mid-range,140-180,yes,lifetime,1.35V,16-18-18-38,2x16GB
+GeIL ORION RGB,GeIL,DDR4,32,3600,18,yes,N/A,mid-range,160-200,yes,lifetime,1.35V,18-22-22-42,2x16GB
+Klevv CRAS II RGB,Klevv,DDR4,32,3200,16,yes,Hynix,mid-range,170-210,yes,lifetime,1.35V,16-18-18-38,2x16GB
+Kingston FURY Impact,Kingston,DDR4,64,3200,20,no,N/A,mid-range,250-320,no,lifetime,1.2V,20-22-22,2x32GB
+Crucial SODIMM,Crucial,DDR4,64,3200,22,no,Micron,mid-range,240-300,no,lifetime,1.2V,22-22-22,2x32GB
+G.Skill Ripjaws SO-DIMM,G.Skill,DDR4,64,3200,18,no,Samsung,mid-range,280-350,no,lifetime,1.35V,18-18-18-43,2x32GB
+Corsair Vengeance SO-DIMM,Corsair,DDR4,64,2666,18,no,N/A,mid-range,260-330,no,lifetime,1.2V,18-19-19-39,2x32GB
+Samsung M471A4G43MB1-CTD,Samsung,DDR4,32,2666,19,no,Samsung,mid-range,120-150,no,1,1.2V,19-19-19-43,1x32GB
+Team Group T-Force Vulcan,Team,DDR5,32,5600,36,yes,Hynix,mid-range,200-250,no,lifetime,1.2V,36-36-36-76,2x16GB
+ADATA XPG Lancer,ADATA,DDR5,32,5200,38,yes,Hynix,mid-range,210-260,no,lifetime,1.25V,38-38-38-76,2x16GB
+Silicon Power XPOWER Zenith,Silicon Power,DDR5,32,5600,40,yes,N/A,mid-range,190-240,no,lifetime,1.25V,40-40-40-77,2x16GB
+OLOy Blade,OLOy,DDR5,32,6000,32,yes,Hynix,mid-range,230-290,no,lifetime,1.35V,32-38-38-80,2x16GB
+Mushkin Redline,Mushkin,DDR5,32,6000,36,yes,N/A,mid-range,210-270,no,lifetime,1.35V,36-36-36-76,2x16GB
+GeIL Polaris,GeIL,DDR5,32,5200,42,yes,N/A,budget,200-250,no,lifetime,1.25V,42-42-42-84,2x16GB
+Klevv CRAS V RGB,Klevv,DDR5,32,6000,30,yes,Hynix A-die,mid-range,240-300,yes,lifetime,1.35V,30-36-36-76,2x16GB
+Netac Z-RGB,Netac,DDR5,32,6200,32,yes,Hynix A-die,mid-range,230-290,yes,lifetime,1.35V,32-36-36-76,2x16GB
+V-Color Manta XPrism,V-Color,DDR5,32,6600,32,yes,Hynix A-die,high-end,280-350,yes,lifetime,1.4V,32-39-39-102,2x16GB
+Neo Forza TRINITY RGB,Neo Forza,DDR5,32,6400,32,yes,Hynix A-die,mid-range,260-320,yes,lifetime,1.4V,32-38-38-96,2x16GB
+Lexar ARES RGB,Lexar,DDR5,32,6400,32,yes,Hynix A-die,mid-range,270-340,yes,lifetime,1.4V,32-38-38-76,2x16GB
+PNY XLR8 Gaming MAKO,PNY,DDR5,32,6000,36,yes,N/A,mid-range,220-280,no,lifetime,1.3V,36-38-38-76,2x16GB
+G.Skill Ripjaws S5,G.Skill,DDR5,64,5200,36,yes,Hynix,mid-range,400-480,no,lifetime,1.2V,36-36-36-83,2x32GB
+Corsair Vengeance,Corsair,DDR5,64,5600,40,yes,Samsung,mid-range,420-500,no,lifetime,1.25V,40-40-40-77,2x32GB
+Kingston FURY Beast,Kingston,DDR5,64,6000,36,yes,Hynix,high-end,450-550,no,lifetime,1.35V,36-38-38,2x32GB
+Crucial Pro,Crucial,DDR5,64,5600,46,yes,Micron,mid-range,400-480,no,limited_lifetime,1.1V,46-45-45,2x32GB
+Patriot Viper Venom,Patriot,DDR5,64,6200,40,yes,N/A,high-end,430-520,no,lifetime,1.35V,40-40-40-76,2x32GB
+Team Group T-CREATE EXPERT,Team,DDR5,64,6000,34,yes,Hynix,mid-range,440-530,no,lifetime,1.35V,34-44-44-84,2x32GB
+G.Skill Trident Z5,G.Skill,DDR5,64,6800,34,yes,Hynix A-die,high-end,550-650,yes,lifetime,1.4V,34-45-45-108,2x32GB
+Corsair Dominator Platinum RGB,Corsair,DDR5,96,6600,32,yes,Hynix,high-end,1000-1300,yes,lifetime,1.4V,32-39-39-76,2x48GB
+ADATA XPG Lancer Blade RGB,ADATA,DDR5,48,6400,32,yes,Hynix A-die,mid-range,400-500,yes,lifetime,1.4V,32-39-39-89,2x24GB
+Kingston FURY Renegade,Kingston,DDR5,48,7200,38,yes,Hynix,high-end,450-550,no,lifetime,1.4V,38-44-44,2x24GB
+V-Color Manta XFinity,V-Color,DDR5,48,8200,38,yes,Hynix A-die,high-end,500-600,yes,lifetime,1.45V,38-50-50-130,2x24GB
+Patriot Viper Xtreme 5,Patriot,DDR5,48,8200,38,yes,Hynix,high-end,520-620,yes,lifetime,1.45V,38-48-48-84,2x24GB
+Kingston FURY Impact,Kingston,DDR5,64,5600,40,no,N/A,high-end,300-400,no,lifetime,1.1V,40-40-40,2x32GB
+Crucial SODIMM,Crucial,DDR5,48,5600,46,no,Micron,mid-range,200-280,no,lifetime,1.1V,46-46-46,2x24GB
+Samsung M425R4GA3BB0-CQK,Samsung,DDR5,32,4800,40,no,Samsung,mid-range,140-180,no,1,1.1V,40-40-40,1x32GB
+G.Skill Ripjaws SO-DIMM,G.Skill,DDR5,64,5200,38,no,N/A,high-end,320-420,no,lifetime,1.1V,38-38-38-83,2x32GB
+Thermaltake TOUGHRAM RGB,Thermaltake,DDR4,16,3600,18,yes,Hynix,mid-range,110-140,1.35V,18-19-19-39,2x8GB,no,yes
+Gigabyte AORUS RGB Memory,Gigabyte,DDR4,16,3600,18,yes,Samsung B-die,high-end,130-170,1.35V,18-19-19-39,2x8GB,no,yes
+Lexar THOR,Lexar,DDR4,16,3200,16,yes,N/A,budget,60-80,1.35V,16-18-18-38,2x8GB,no,no
+Mushkin Enhanced STEALTH,Mushkin,DDR4,32,3200,16,yes,N/A,mid-range,130-160,1.35V,16-18-18-38,2x16GB,no,no
+PNY XLR8 Gaming,PNY,DDR4,16,3200,16,yes,N/A,budget,70-90,1.35V,16-18-18-36,2x8GB,no,no
+Asgard LOKI W2,Asgard,DDR4,16,3200,16,yes,N/A,budget,70-90,1.35V,16-18-18-38,2x8GB,no,yes
+ZADAK SPARK RGB,ZADAK,DDR4,16,3600,18,yes,Hynix,mid-range,100-130,1.35V,18-22-22-42,2x8GB,no,yes
+GeIL SUPER LUCE RGB SYNC,GeIL,DDR4,16,3200,16,yes,N/A,mid-range,85-110,1.35V,16-18-18-36,2x8GB,no,yes
+Antec KATANA,Antec,DDR4,16,3600,18,yes,N/A,mid-range,110-140,1.35V,18-20-20-44,2x8GB,no,yes
+Thermaltake H-ONE,Thermaltake,DDR4,16,3200,16,yes,N/A,budget,75-95,1.35V,16-18-18-36,2x8GB,no,no
+Goodram IRDM PRO,Goodram,DDR4,16,3600,18,yes,N/A,mid-range,90-110,1.35V,18-22-22-42,2x8GB,no,no
+Viper Gaming VPN100,Patriot,DDR4,16,4133,19,yes,Samsung B-die,high-end,180-230,1.4V,19-21-21-41,2x8GB,no,no
+G.Skill Sniper X,G.Skill,DDR4,16,3600,19,yes,N/A,mid-range,95-120,1.35V,19-20-20-40,2x8GB,no,no
+Corsair Vengeance,Corsair,DDR5,48,5600,40,yes,Samsung,mid-range,380-450,1.25V,40-40-40-77,2x24GB,no,no
+G.Skill Ripjaws S5,G.Skill,DDR5,48,6400,32,yes,Hynix,mid-range,400-480,1.4V,32-39-39-102,2x24GB,no,no
+Team Group T-Force Vulcan ECO,Team,DDR5,32,6000,38,yes,N/A,mid-range,250-310,1.25V,38-38-38-78,2x16GB,no,no
+Lexar ARES,Lexar,DDR5,32,5200,38,yes,N/A,mid-range,230-280,1.25V,38-38-38-70,2x16GB,no,no
+Mushkin Redline Ascent,Mushkin,DDR5,32,6400,32,yes,Hynix,mid-range,250-310,1.4V,32-38-38-96,2x16GB,no,yes
+ZADAK TWIST,ZADAK,DDR5,32,5600,36,yes,Hynix,mid-range,240-290,1.25V,36-36-36-96,2x16GB,no,no
+GeIL EVO V,GeIL,DDR5,32,6000,32,yes,Hynix,mid-range,260-320,1.35V,32-36-36-76,2x16GB,no,yes
+V-Color Manta XSky RGB,V-Color,DDR5,32,6200,30,yes,Hynix A-die,mid-range,270-330,1.4V,30-38-38-96,2x16GB,no,yes
+Thermaltake TOUGHRAM XG RGB,Thermaltake,DDR5,32,6000,36,yes,Hynix,mid-range,280-340,1.3V,36-38-38-76,2x16GB,no,yes
+Asgard FREY,Asgard,DDR5,32,6800,34,yes,Hynix A-die,high-end,300-370,1.4V,34-45-45-108,2x16GB,no,yes
+Gigabyte AORUS RGB,Gigabyte,DDR5,32,6000,40,yes,Hynix,mid-range,260-320,1.35V,40-40-40-76,2x16GB,no,yes
+Klevv FIT V,Klevv,DDR5,32,6000,30,yes,Hynix A-die,mid-range,250-310,1.35V,30-36-36-76,2x16GB,no,no
+PNY XLR8 Gaming MAKO EPIC-X RGB,PNY,DDR5,32,6400,32,yes,Hynix,mid-range,280-340,1.4V,32-40-40-82,2x16GB,no,yes
+Silicon Power XPOWER Zenith RGB,Silicon Power,DDR5,32,6000,30,yes,Hynix A-die,mid-range,260-320,1.35V,30-40-40-80,2x16GB,no,yes
+Netac Hurricane,Netac,DDR5,32,5600,36,yes,N/A,mid-range,230-280,1.25V,36-36-36-76,2x16GB,no,no

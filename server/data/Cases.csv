@@ -1,0 +1,178 @@
+model,brand,form_factor,max_gpu_length_mm,max_cpu_cooler_height_mm,liquid_cooling_support,front_fans,top_fans,rear_fans,side_panel,tier,features,price_range,weight_kg,psu_form_factor,drive_bays,front_io,cable_management,dust_filters
+Thermaltake Versa H15,Thermaltake,Micro-ATX,310,155,120mm AIO,120mm x2,None,120mm x1,Solid,budget,,30-50,4.5,ATX,2x 3.5" + 2x 2.5",USB 2.0 x2,Basic,Front
+Cooler Master MasterBox Q300L,Cooler Master,Mini-ITX,360,158,120mm AIO,120mm x2,None,120mm x1,Acrylic,budget,Compact Design,40-60,3.2,SFX,2x 2.5",USB 3.0 x2,Basic,Front
+Fractal Design Core 1000,Fractal Design,Micro-ATX,350,170,None,80mm x2,None,80mm x1,Solid,budget,,45-65,4.8,ATX,2x 3.5" + 2x 2.5",USB 2.0 x2,Basic,None
+DEXP DC-101M,DEXP,Micro-ATX,320,155,None,120mm x1,None,120mm x1,Solid,budget,,25-40,4.2,ATX,2x 3.5" + 1x 2.5",USB 2.0 x2,Basic,None
+Zalman ZM-T4,Zalman,Mini-ITX,310,155,120mm AIO,120mm x2,None,120mm x1,Tempered Glass,budget,,35-55,3.8,SFX,1x 3.5" + 2x 2.5",USB 3.0 x2,Basic,Front
+Aerocool CS-103,Aerocool,Micro-ATX,320,160,120mm AIO,120mm x2,None,120mm x1,Solid,budget,,30-50,4.1,ATX,2x 3.5" + 2x 2.5",USB 2.0 x2,Basic,Front
+DEXP DC-201B,DEXP,ATX,380,165,240mm AIO,120mm x3,120mm x2,120mm x1,Solid,budget,,35-55,6.2,ATX,3x 3.5" + 2x 2.5",USB 2.0 x2,Basic,Front
+Thermaltake Versa H21,Thermaltake,ATX,310,155,240mm AIO,120mm x2,120mm x2,120mm x1,Solid,budget,,40-60,5.8,ATX,3x 3.5" + 3x 2.5",USB 3.0 x2,Basic,Front
+Cooler Master MasterBox MB311L,Cooler Master,Micro-ATX,350,160,240mm AIO,120mm x2,None,120mm x1,Tempered Glass,budget,,50-70,4.6,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2,Good,Front
+Fractal Design Core 2300,Fractal Design,ATX,380,170,240mm AIO,140mm x2,None,120mm x1,Solid,budget,,60-80,7.5,ATX,3x 3.5" + 2x 2.5",USB 3.0 x2,Good,Front + PSU
+Zalman ZM-T7,Zalman,ATX,360,170,240mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,budget,,55-75,6.8,ATX,2x 3.5" + 3x 2.5",USB 3.0 x2,Good,Front
+Aerocool PGS-V,Aerocool,ATX,370,165,240mm AIO,120mm x3,120mm x2,120mm x1,Solid,budget,,45-65,6.5,ATX,3x 3.5" + 2x 2.5",USB 3.0 x2,Basic,Front
+DeepCool MATREXX 30,DeepCool,Micro-ATX,320,155,120mm AIO,120mm x2,None,120mm x1,Tempered Glass,budget,,40-60,4.3,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2,Good,Front
+SilverStone SG13,SilverStone,Mini-ITX,267,61,120mm AIO,120mm x1,None,None,Solid,budget,Ultra Compact,50-70,2.7,SFX,1x 2.5",USB 3.0 x2,Limited,None
+Fractal Design Node 202,Fractal Design,Mini-ITX,310,56,None,120mm x2,None,None,Solid,budget,HTPC Style,80-110,2.2,SFX,1x 2.5",USB 3.0 x2,Limited,Bottom
+Cooler Master Elite 130,Cooler Master,Mini-ITX,343,65,120mm AIO,120mm x1,None,80mm x1,Solid,budget,,45-65,3.1,ATX,1x 3.5" + 1x 2.5",USB 3.0 x2,Basic,Front
+Thermaltake Core V1,Thermaltake,Mini-ITX,285,140,240mm AIO,200mm x2,None,120mm x1,Tempered Glass,mid-range,Cube Design,60-90,4.8,SFX,2x 3.5" + 2x 2.5",USB 3.0 x2,Good,Top + Front
+Silverstone RVZ03,SilverStone,Mini-ITX,330,83,120mm AIO,120mm x2,None,None,Solid,mid-range,Console Style,90-130,3.9,SFX,1x 2.5",USB 3.0 x2,Good,Bottom
+Fractal Design Node 304,Fractal Design,Mini-ITX,310,165,None,92mm x2,None,92mm x1,Solid,mid-range,,70-100,4.2,ATX,6x 3.5",USB 3.0 x2,Good,Front
+InWin A1,InWin,Mini-ITX,320,160,120mm AIO,120mm x2,None,120mm x1,Tempered Glass,high-end,Wireless Charger,150-200,5.6,SFX,2x 2.5",USB 3.0 x2 + USB-C,Excellent,Front
+Cooler Master NR200,Cooler Master,Mini-ITX,330,155,240mm AIO,120mm x2,120mm x2,120mm x1,Tempered Glass,mid-range,Vertical GPU,80-120,5.1,SFX,2x 2.5",USB 3.0 x2,Excellent,Top + Bottom
+NZXT H1,NZXT,Mini-ITX,325,165,140mm AIO,140mm x1,None,None,Tempered Glass,high-end,Built-in AIO,300-400,8.2,SFX,1x 2.5",USB 3.0 x2,Good,None
+Lian Li TU150,Lian Li,Mini-ITX,320,160,120mm AIO,120mm x2,None,120mm x1,Tempered Glass,high-end,Handle Design,120-160,5.7,SFX,2x 2.5",USB 3.0 x2,Good,Bottom
+Thermaltake Core P1,Thermaltake,Mini-ITX,310,185,360mm AIO,120mm x3,120mm x3,None,Open Frame,high-end,Wall Mountable,100-140,3.2,SFX,2x 2.5",USB 3.0 x2,None,None
+Fractal Design Era ITX,Fractal Design,Mini-ITX,310,145,120mm AIO,140mm x1,None,None,Fabric,high-end,Premium Materials,150-200,4.1,SFX,2x 2.5",USB 3.0 x2 + USB-C,Good,Bottom
+Corsair 200R,Corsair,ATX,430,160,240mm AIO,120mm x2,None,120mm x1,Solid,budget,,60-80,6.8,ATX,3x 3.5" + 6x 2.5",USB 3.0 x2,Good,Front
+Fractal Design Core 3000,Fractal Design,ATX,430,170,240mm AIO,140mm x2,140mm x1,120mm x1,Solid,budget,,70-90,8.2,ATX,6x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + PSU
+Cooler Master HAF 912,Cooler Master,ATX,420,180,240mm AIO,200mm x1,None,120mm x1,Solid,budget,,50-70,7.5,ATX,4x 3.5" + 1x 2.5",USB 3.0 x2,Basic,Front
+Thermaltake Versa N27,Thermaltake,ATX,350,160,240mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,budget,,55-75,6.2,ATX,3x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front
+Zalman Z9 Neo,Zalman,ATX,380,165,240mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,budget,,50-70,6.8,ATX,3x 3.5" + 3x 2.5",USB 3.0 x2,Good,Front
+DeepCool MATREXX 50,DeepCool,ATX,370,165,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,budget,,60-80,7.1,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+Aerocool Cylon,Aerocool,ATX,355,160,240mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,budget,RGB Lighting,50-70,6.5,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2,Good,Front
+DEXP DC-301G,DEXP,ATX,420,175,240mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,budget,,45-65,7.2,ATX,3x 3.5" + 2x 2.5",USB 3.0 x2,Basic,Front
+Cooler Master MasterBox MB520,Cooler Master,ATX,410,165,360mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,mid-range,RGB Fans,70-100,8.1,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+Fractal Design Define 7,Fractal Design,ATX,440,185,420mm AIO,140mm x3,140mm x3,140mm x1,Solid,mid-range,Sound Dampening,120-160,12.5,ATX,6x 3.5" + 2x 2.5",USB 3.0 x2 + USB-C,Excellent,All Sides
+NZXT H510,NZXT,ATX,381,165,280mm AIO,140mm x2,None,120mm x1,Tempered Glass,mid-range,Clean Design,80-110,6.8,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2 + USB-C,Excellent,Front
+be quiet! Pure Base 500,be quiet!,ATX,435,190,280mm AIO,140mm x3,None,120mm x1,Tempered Glass,mid-range,Silent Optimized,90-130,9.2,ATX,6x 3.5" + 4x 2.5",USB 3.0 x2,Excellent,All Sides
+Phanteks Eclipse P300,Phanteks,ATX,400,160,360mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,mid-range,,70-100,6.9,ATX,2x 3.5" + 3x 2.5",USB 3.0 x2,Good,Front + Top
+Corsair 4000D,Corsair,ATX,420,170,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,mid-range,,90-130,8.6,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Excellent,Front + Top
+Thermaltake Level 20 MT,Thermaltake,ATX,410,180,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,mid-range,,100-140,9.8,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+Cooler Master MasterCase H500,Cooler Master,ATX,410,190,360mm AIO,200mm x2,140mm x2,120mm x1,Tempered Glass,mid-range,Large Fans,110-150,10.2,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+Fractal Design Meshify C,Fractal Design,ATX,440,170,280mm AIO,120mm x2,None,120mm x1,Tempered Glass,mid-range,Mesh Front,90-130,7.8,ATX,3x 3.5" + 2x 2.5",USB 3.0 x2,Excellent,Front + PSU
+Lian Li LANCOOL II,Lian Li,ATX,384,176,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,mid-range,,100-140,9.5,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Excellent,Front + Top + Bottom
+SilverStone RL06,SilverStone,ATX,350,180,240mm AIO,120mm x2,None,120mm x1,Tempered Glass,mid-range,,80-120,7.2,ATX,4x 3.5" + 3x 2.5",USB 3.0 x2,Good,Front
+Antec NX410,Antec,ATX,380,165,280mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,mid-range,ARGB Lighting,70-100,7.8,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+MSI MPG GUNGNIR 110R,MSI,ATX,400,165,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,mid-range,Gaming Design,90-130,8.9,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Good,Front + Top
+ASUS TUF Gaming GT301,ASUS,ATX,390,160,280mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,mid-range,Military Style,80-120,7.6,ATX,1x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+Gigabyte C200 Glass,Gigabyte,ATX,380,170,280mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,mid-range,,75-105,7.9,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2,Good,Front
+NZXT H710,NZXT,ATX,413,185,360mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,Premium Build,120-170,11.8,ATX,6x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Excellent,Front + Top
+Corsair 5000D,Corsair,ATX,420,170,420mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,high-end,,140-190,13.2,ATX,4x 3.5" + 6x 2.5",USB 3.0 x2 + USB-C,Excellent,Front + Top
+be quiet! Dark Base 700,be quiet!,ATX,461,190,420mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,Premium Silent,150-200,14.8,ATX,6x 3.5" + 4x 2.5",USB 3.0 x2,Excellent,All Sides
+Fractal Design Define 7 XL,Fractal Design,E-ATX,440,185,420mm AIO,140mm x3,140mm x3,140mm x1,Solid,high-end,E-ATX Support,180-240,16.5,ATX,11x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Excellent,All Sides
+Phanteks Enthoo Pro,Phanteks,E-ATX,450,200,420mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,,130-180,12.7,ATX,8x 3.5" + 3x 2.5",USB 3.0 x2,Excellent,Front + Top
+Thermaltake Level 20 XT,Thermaltake,E-ATX,450,200,420mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,,200-280,15.6,ATX,3x 3.5" + 6x 2.5",USB 3.0 x2 + USB-C,Good,Front + Top
+Cooler Master Cosmos C700P,Cooler Master,E-ATX,460,200,420mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,Curved Glass,250-350,18.9,ATX,4x 3.5" + 8x 2.5",USB 3.0 x2 + USB-C,Excellent,Front + Top
+Lian Li PC-O11 Dynamic,Lian Li,ATX,420,155,360mm AIO,120mm x3,120mm x3,None,Tempered Glass,high-end,Dual Chamber,120-170,8.9,ATX,2x 2.5",USB 3.0 x2 + USB-C,Excellent,Bottom
+SilverStone Raven RV02,SilverStone,ATX,330,158,240mm AIO,180mm x3,None,120mm x1,Solid,high-end,Rotated Layout,150-200,11.2,ATX,6x 3.5" + 6x 2.5",USB 3.0 x2,Good,Bottom
+InWin 909,InWin,E-ATX,400,170,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,high-end,Premium Aluminum,300-400,12.8,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front
+Corsair Obsidian 1000D,Corsair,E-ATX,480,180,420mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,Dual System,500-700,27.2,ATX,5x 3.5" + 6x 2.5",USB 3.0 x2 + USB-C,Excellent,Front + Top
+Thermaltake Core P3,Thermaltake,ATX,500,400,420mm AIO,120mm x3,120mm x3,None,Open Frame,high-end,Wall Mount,150-220,8.5,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,None,None
+Antec Torque,Antec,ATX,350,170,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,high-end,Unique Design,200-280,12.1,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2,Good,Front
+Raijintek Thetis,Raijintek,E-ATX,440,170,360mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,,180-250,14.3,ATX,8x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+Cooler Master MasterCase SL600M,Cooler Master,ATX,412,163,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,high-end,Unique Airflow,200-280,11.8,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+Fractal Design Vector RS,Fractal Design,ATX,440,170,360mm AIO,140mm x3,140mm x3,140mm x1,Solid,high-end,Professional,160-220,12.1,ATX,6x 3.5" + 2x 2.5",USB 3.0 x2,Excellent,All Sides
+NZXT H1 Elite,NZXT,Mini-ITX,325,165,140mm AIO,140mm x1,None,None,Tempered Glass,high-end,Built-in PSU+AIO,350-450,9.8,SFX,1x 2.5",USB 3.0 x2 + USB-C,Good,None
+Lian Li PC-O11 Air Mini,Lian Li,Mini-ITX,320,165,280mm AIO,120mm x3,120mm x2,None,Tempered Glass,high-end,Compact O11,130-180,6.7,SFX,2x 2.5",USB 3.0 x2 + USB-C,Excellent,Bottom
+Corsair Crystal 280X,Corsair,Micro-ATX,350,150,240mm AIO,120mm x2,120mm x2,None,Tempered Glass,high-end,Dual Chamber,120-170,7.8,SFX,2x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front
+be quiet! Silent Base 802,be quiet!,ATX,435,190,420mm AIO,140mm x3,140mm x3,140mm x1,Solid,high-end,Ultimate Silent,180-250,15.2,ATX,6x 3.5" + 6x 2.5",USB 3.0 x2 + USB-C,Excellent,All Sides
+Phanteks Enthoo Evolv X,Phanteks,E-ATX,435,200,420mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,Dual System Ready,220-300,16.1,ATX,4x 3.5" + 6x 2.5",USB 3.0 x2 + USB-C,Excellent,Front + Top
+Thermaltake Level 20 RS,Thermaltake,ATX,400,180,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,high-end,RGB Ecosystem,180-250,11.9,ATX,2x 3.5" + 6x 2.5",USB 3.0 x2,Good,Front + Top
+Cooler Master MasterFrame 700,Cooler Master,ATX,500,400,420mm AIO,120mm x6,120mm x6,None,Open Frame,high-end,Modular Design,300-450,12.5,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,None,None
+Lian Li PC-V2120,Lian Li,E-ATX,450,220,420mm AIO,120mm x4,120mm x4,120mm x2,Solid,high-end,Server Style,400-600,28.4,ATX,12x 3.5",USB 3.0 x2,Good,Front
+InWin H-Frame 2.0,InWin,ATX,400,300,420mm AIO,120mm x6,120mm x6,None,Open Frame,high-end,Motorcycle Design,800-1200,15.8,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2,None,None
+SilverStone Fortress FT05,SilverStone,ATX,330,190,240mm AIO,180mm x3,None,120mm x1,Solid,high-end,Rotated Mobo,200-300,13.7,ATX,5x 3.5" + 3x 2.5",USB 3.0 x2,Good,Bottom
+Antec P120 Crystal,Antec,E-ATX,450,200,360mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,,160-220,14.6,ATX,8x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+Raijintek Paean,Raijintek,E-ATX,450,200,420mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,Premium Build,250-350,17.2,ATX,8x 3.5" + 6x 2.5",USB 3.0 x2,Good,Front + Top
+Cooler Master HAF X,Cooler Master,E-ATX,500,230,420mm AIO,230mm x1,200mm x2,140mm x1,Solid,high-end,Extreme Cooling,150-220,18.5,ATX,9x 3.5" + 1x 2.5",USB 3.0 x2,Basic,Front
+Fractal Design Define S2 Vision,Fractal Design,ATX,440,185,420mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,RGB Integration,180-250,13.8,ATX,8x 3.5" + 2x 2.5",USB 3.0 x2 + USB-C,Excellent,All Sides
+NZXT Phantom 630,NZXT,E-ATX,400,200,360mm AIO,140mm x3,140mm x3,140mm x1,Solid,high-end,Windowed,120-180,12.3,ATX,5x 3.5" + 6x 2.5",USB 3.0 x2,Good,Front + Top
+Lian Li PC-A76,Lian Li,E-ATX,450,210,360mm AIO,120mm x3,120mm x3,120mm x2,Solid,high-end,Full Aluminum,300-450,16.8,ATX,7x 3.5" + 2x 2.5",USB 3.0 x2,Good,Front
+Corsair Graphite 760T,Corsair,E-ATX,450,200,360mm AIO,140mm x3,140mm x3,140mm x1,Windowed,high-end,Arctic White,180-250,14.1,ATX,3x 3.5" + 6x 2.5",USB 3.0 x2,Good,Front + Top
+Thermaltake Core W200,Thermaltake,E-ATX,650,500,420mm AIO,200mm x4,200mm x4,None,Open Frame,high-end,Extreme Modding,500-800,25.6,ATX,4x 3.5" + 8x 2.5",USB 3.0 x2,None,None
+be quiet! Dark Base Pro 901,be quiet!,E-ATX,461,190,420mm AIO,140mm x3,140mm x3,140mm x1,Solid,high-end,Inverted Layout,200-280,17.9,ATX,11x 3.5" + 4x 2.5",USB 3.0 x2,Excellent,All Sides
+Phanteks Enthoo Primo,Phanteks,E-ATX,450,230,420mm AIO,140mm x4,140mm x4,140mm x2,Windowed,high-end,Dual System,180-260,18.7,ATX,13x 3.5" + 3x 2.5",USB 3.0 x2,Excellent,Front + Top
+Cooler Master Stacker 832,Cooler Master,E-ATX,450,200,360mm AIO,120mm x4,120mm x4,120mm x2,Solid,high-end,Modular Stack,150-220,16.3,ATX,8x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front
+InWin D-Frame 2.0,InWin,E-ATX,400,350,420mm AIO,120mm x6,120mm x6,None,Open Frame,high-end,Tube Frame,1000-1500,18.2,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,None,None
+SilverStone TJ07,SilverStone,E-ATX,330,210,240mm AIO,120mm x3,None,120mm x2,Windowed,high-end,Classic Design,200-300,15.4,ATX,6x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front
+Antec Twelve Hundred,Antec,E-ATX,430,200,360mm AIO,120mm x4,120mm x4,120mm x2,Windowed,high-end,Gaming Legend,120-180,13.8,ATX,6x 3.5" + 3x 2.5",USB 3.0 x2,Good,Front + Top
+Raijintek Asterion Plus,Raijintek,ATX,400,170,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,mid-range,,100-140,9.1,ATX,3x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+Cooler Master MasterBox TD500L,Cooler Master,ATX,410,165,360mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,mid-range,Polygon Mesh,70-100,7.8,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+Fractal Design Focus G,Fractal Design,ATX,380,170,240mm AIO,120mm x2,None,120mm x1,Windowed,budget,,60-80,6.9,ATX,3x 3.5" + 2x 2.5",USB 3.0 x2,Good,Front
+NZXT Source 340,NZXT,ATX,364,161,280mm AIO,120mm x2,None,120mm x1,Windowed,budget,,55-75,6.2,ATX,2x 3.5" + 3x 2.5",USB 3.0 x2,Good,Front
+Lian Li LANCOOL 205,Lian Li,ATX,370,160,240mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,budget,,65-85,7.3,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Bottom
+Corsair Carbide 175R,Corsair,ATX,370,160,240mm AIO,120mm x3,None,120mm x1,Tempered Glass,budget,RGB Ready,60-80,6.8,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2,Good,Front
+be quiet! Pure Base 600,be quiet!,ATX,435,190,280mm AIO,140mm x3,None,120mm x1,Windowed,mid-range,Silent Wings,90-130,8.9,ATX,6x 3.5" + 3x 2.5",USB 3.0 x2,Good,All Sides
+Phanteks Eclipse P400,Phanteks,ATX,400,160,360mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,mid-range,,75-105,7.1,ATX,2x 3.5" + 3x 2.5",USB 3.0 x2,Good,Front + Top
+Thermaltake View 71 TG,Thermaltake,E-ATX,450,200,420mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,4-Sided Glass,200-280,16.7,ATX,3x 3.5" + 6x 2.5",USB 3.0 x2,Good,Front + Top
+Cooler Master H500P,Cooler Master,ATX,410,190,360mm AIO,200mm x2,140mm x2,120mm x1,Tempered Glass,high-end,Mesh Design,130-180,10.8,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+Fractal Design Meshify S2,Fractal Design,ATX,440,185,360mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,Angular Mesh,140-190,12.2,ATX,8x 3.5" + 2x 2.5",USB 3.0 x2 + USB-C,Excellent,Front + PSU
+NZXT H700,NZXT,ATX,413,185,360mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,CAM Integration,130-180,10.1,ATX,6x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Excellent,Front + Top
+Lian Li PC-O11DX,Lian Li,ATX,420,155,420mm AIO,120mm x3,120mm x3,None,Tempered Glass,high-end,Distro Plate Ready,150-220,9.6,ATX,2x 2.5",USB 3.0 x2 + USB-C,Excellent,Bottom
+Corsair iCUE 465X,Corsair,ATX,370,160,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,high-end,RGB Everything,120-170,8.7,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+be quiet! Silent Base 601,be quiet!,ATX,435,190,280mm AIO,140mm x3,None,120mm x1,Tempered Glass,mid-range,Pure Wings 2,110-150,10.5,ATX,6x 3.5" + 3x 2.5",USB 3.0 x2,Excellent,All Sides
+Phanteks Eclipse P600S,Phanteks,E-ATX,435,200,420mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,Silent Mode,160-220,13.9,ATX,4x 3.5" + 6x 2.5",USB 3.0 x2 + USB-C,Excellent,Front + Top
+Thermaltake Core P5,Thermaltake,ATX,500,400,420mm AIO,120mm x3,120mm x3,None,Open Frame,high-end,Wall/Table Mount,180-260,9.8,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,None,None
+Cooler Master MasterCase MC500M,Cooler Master,ATX,412,190,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,high-end,FreeForm Modular,140-200,11.3,ATX,2x 3.5" + 6x 2.5",USB 3.0 x2,Good,Front + Top
+InWin 303,InWin,ATX,350,160,240mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,mid-range,Clean Aesthetics,100-140,7.9,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2,Good,Front
+SilverStone Primera PM01,SilverStone,ATX,350,155,240mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,mid-range,Compact ATX,90-130,7.1,ATX,4x 3.5" + 3x 2.5",USB 3.0 x2,Good,Front
+Antec DF700 Flux,Antec,ATX,400,170,360mm AIO,120mm x5,120mm x3,120mm x1,Tempered Glass,high-end,High Airflow,120-170,9.8,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Good,Front + Top
+Raijintek Ponos,Raijintek,ATX,380,170,280mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,mid-range,,85-115,8.2,ATX,3x 3.5" + 3x 2.5",USB 3.0 x2,Good,Front + Top
+Cooler Master Silencio S600,Cooler Master,ATX,411,180,240mm AIO,120mm x2,None,120mm x1,Solid,mid-range,Sound Dampening,90-130,9.1,ATX,4x 3.5" + 2x 2.5",USB 3.0 x2,Good,All Sides
+Fractal Design Arc Midi R2,Fractal Design,ATX,380,170,240mm AIO,140mm x2,140mm x1,120mm x1,Solid,mid-range,,80-120,8.4,ATX,8x 3.5" + 3x 2.5",USB 3.0 x2,Good,Front + PSU
+Corsair 4000D,Corsair,ATX,387,171,360mm AIO,120mm x3,120mm x3,120mm x1,Solid,mid-range,Modern Design,90-130,8.2,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Good,Front + Top
+Corsair 4000X,Corsair,ATX,387,171,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,mid-range,RGB Fans,110-150,8.2,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Good,Front + Top
+Fractal Design Define 7,Fractal Design,E-ATX,475,240,420mm AIO,140mm x3,140mm x3,140mm x1,Solid,high-end,Modular Interior,140-190,16.8,ATX,14x 3.5" + 2x 2.5",USB 3.0 x2 + USB-C,Excellent,All Sides
+Fractal Design Define 7 XL,Fractal Design,E-ATX,543,272,420mm AIO,140mm x6,140mm x3,140mm x1,Solid,high-end,Ultra Spacious,180-240,22.1,ATX,18x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Excellent,All Sides
+NZXT H510 Elite,NZXT,ATX,381,165,280mm AIO,140mm x2,140mm x2,120mm x1,Tempered Glass,mid-range,CAM RGB,100-140,7.2,ATX,1x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Good,Front + Top
+NZXT H710,NZXT,E-ATX,413,230,360mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,Large ATX,150-200,12.8,ATX,6x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Excellent,Front + Top
+Cooler Master MasterBox NR600,Cooler Master,ATX,395,170,280mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,mid-range,Fine Mesh,80-120,7.3,ATX,3x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+Cooler Master MasterBox NR400,Cooler Master,Micro-ATX,380,150,240mm AIO,120mm x2,120mm x1,120mm x1,Tempered Glass,budget,Compact Design,60-90,5.8,Micro-ATX,2x 3.5" + 2x 2.5",USB 3.0 x2,Good,Front
+be quiet! Pure Base 500DX,be quiet!,ATX,400,162,280mm AIO,140mm x3,None,120mm x1,Tempered Glass,mid-range,Pure Wings 2,90-130,7.9,ATX,6x 3.5" + 3x 2.5",USB 3.0 x2,Excellent,All Sides
+Phanteks Eclipse P300A,Phanteks,ATX,380,160,280mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,budget,High Airflow,70-100,6.1,ATX,2x 3.5" + 3x 2.5",USB 3.0 x2,Good,Front + Top
+Phanteks Eclipse P400A,Phanteks,ATX,400,162,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,mid-range,High Airflow,85-115,7.4,ATX,2x 3.5" + 3x 2.5",USB 3.0 x2,Good,Front + Top
+Lian Li LANCOOL II Mesh,Lian Li,ATX,378,229,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,mid-range,Mesh Front,110-150,9.8,ATX,3x 3.5" + 6x 2.5",USB 3.0 x2 + USB-C,Good,Front + Top
+Lian Li PC-O11 Air Mini,Lian Li,Micro-ATX,310,207,280mm AIO,120mm x7,120mm x3,None,Tempered Glass,high-end,Compact O11,140-190,7.1,Micro-ATX,0x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Good,Bottom + Side
+SilverStone SG13,SilverStone,Mini-ITX,181,181,120mm AIO,120mm x1,None,None,Solid,budget,Ultra Compact,50-80,2.8,Mini-ITX,1x 3.5" OR 2x 2.5",USB 3.0 x2,Basic,Front
+SilverStone SG14,SilverStone,Mini-ITX,190,190,140mm AIO,140mm x1,None,None,Tempered Glass,budget,Cube Design,60-90,3.2,Mini-ITX,1x 3.5" + 1x 2.5",USB 3.0 x2,Basic,Front
+Cooler Master Elite 130,Cooler Master,Mini-ITX,208,180,120mm AIO,120mm x1,None,None,Solid,budget,Basic ITX,40-70,2.9,Mini-ITX,1x 3.5" + 1x 2.5",USB 3.0 x2,Basic,Front
+Fractal Design Node 202,Fractal Design,Mini-ITX,377,82,None,120mm x2,None,None,Solid,mid-range,HTPC Style,80-120,2.6,Mini-ITX,0x 3.5" + 1x 2.5",USB 3.0 x2,Good,None
+NZXT H1 Elite,NZXT,Mini-ITX,187,435,140mm AIO,140mm x1,None,None,Tempered Glass,high-end,AIO Included,350-450,12.8,Mini-ITX,0x 3.5" + 1x 2.5",USB 3.0 x2 + USB-C,Good,Top
+Lian Li A4-H2O,Lian Li,Mini-ITX,200,312,240mm AIO,120mm x2,None,None,Tempered Glass,high-end,Vertical ITX,200-280,4.7,Mini-ITX,0x 3.5" + 2x 2.5",USB 3.0 x2 + USB-C,Good,Side
+Dan Cases A4-SFX,Dan Cases,Mini-ITX,112,200,None,92mm x2,None,None,Solid,high-end,Ultra Compact,250-350,2.2,Mini-ITX,0x 3.5" + 1x 2.5",USB 3.0 x2,Basic,None
+Louqe Ghost S1,Louqe,Mini-ITX,140,322,240mm AIO,120mm x2,None,None,Solid,high-end,Swedish Design,400-600,2.7,Mini-ITX,0x 3.5" + 1x 2.5",USB 3.0 x2,Good,Top
+FormD T1,FormD,Mini-ITX,132,210,240mm AIO,120mm x2,None,None,Solid,high-end,Sandwich Layout,300-450,3.3,Mini-ITX,0x 3.5" + 2x 2.5",USB 3.0 x2,Basic,Side
+SSUPD Meshlicious,SSUPD,Mini-ITX,130,280,280mm AIO,140mm x2,None,None,Mesh,high-end,Vertical Mesh,150-220,4.1,Mini-ITX,0x 3.5" + 3x 2.5",USB 3.0 x2 + USB-C,Good,Side
+Cooler Master MasterBox Q300L,Cooler Master,Mini-ITX,387,386,240mm AIO,120mm x2,120mm x1,120mm x1,Tempered Glass,budget,Cube Design,50-80,6.8,Mini-ITX,2x 3.5" + 2x 2.5",USB 3.0 x2,Basic,All Sides
+Thermaltake Core V1,Thermaltake,Mini-ITX,260,274,200mm AIO,200mm x1,None,None,Solid,budget,Cube ITX,60-90,3.9,Mini-ITX,1x 3.5" + 2x 2.5",USB 3.0 x2,Basic,Front
+InWin A1,InWin,Mini-ITX,175,347,None,None,None,None,Tempered Glass,high-end,Qi Wireless,200-300,7.2,Mini-ITX,0x 3.5" + 2x 2.5",USB 3.0 x2,Good,None
+SilverStone RVZ03,SilverStone,Mini-ITX,382,87,120mm AIO,120mm x2,None,None,Solid,mid-range,Console Style,100-140,3.7,Mini-ITX,0x 3.5" + 2x 2.5",USB 3.0 x2,Good,Side
+Fractal Design Core 500,Fractal Design,Mini-ITX,250,208,240mm AIO,140mm x1,None,None,Solid,budget,Compact Design,60-90,4.2,Mini-ITX,1x 3.5" + 2x 2.5",USB 3.0 x2,Good,Front
+Cougar MX330,Cougar,ATX,350,155,240mm AIO,120mm x2,120mm x2,120mm x1,Tempered Glass,budget,Good Value,45-65,5.7,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2,Good,Front + Top + PSU
+Antec DP501,Antec,ATX,360,165,360mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,mid-range,ARGB strip,70-90,7.8,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front + Top
+Montech X3 Mesh,Montech,ATX,305,160,240mm AIO,140mm x3,120mm x2,120mm x1,Tempered Glass,budget,6 pre-installed fans,60-80,6.1,ATX,2x 3.5" + 2x 2.5",USB 3.0 x1 + USB 2.0 x2,Basic,Front + Top
+Gamers Nexus Gamdias Talos E3,Gamdias,ATX,300,160,240mm AIO,120mm x2,120mm x2,120mm x1,Tempered Glass,budget,Perforated front,50-70,5.9,ATX,2x 3.5" + 1x 2.5",USB 3.0 x1 + USB 2.0 x2,Basic,Top
+Xigmatek Aqua,Xigmatek,ATX,330,160,240mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,budget,RGB Fans,55-75,6.5,ATX,2x 3.5" + 1x 2.5",USB 3.0 x1,Basic,Top
+Lian Li LANCOOL 216,Lian Li,ATX,392,180,360mm AIO,160mm x2,140mm x2,140mm x1,Tempered Glass,mid-range,Excellent Airflow,100-130,10.8,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Excellent,Front + Bottom
+Fractal Design Pop Air,Fractal Design,ATX,405,170,280mm AIO,120mm x2,120mm x2,120mm x1,Tempered Glass,mid-range,Color options,80-100,7.2,ATX,2x 3.5"/2.5" + 2x 2.5",USB 3.0 x2,Good,Front + PSU
+be quiet! Shadow Base 800 FX,be quiet!,E-ATX,430,180,420mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,high-end,Light Wings fans,180-230,13.5,ATX,3x 3.5" + 5x 2.5",USB 3.1 Gen2 Type-C,Excellent,Front + Bottom
+Corsair 7000D AIRFLOW,Corsair,E-ATX,450,190,480mm AIO,140mm x4,140mm x3,140mm x1,Tempered Glass,high-end,Massive Interior,220-280,18.7,ATX,6x 3.5" + 4x 2.5",USB 3.0 x4 + USB-C,Excellent,Front + Top + Side
+Hyte Y60,Hyte,ATX,375,160,360mm AIO,120mm x2,140mm x3,120mm x1,Tempered Glass,high-end,Panoramic View,180-220,9.6,ATX,2x 3.5" or 4x 2.5",USB 3.0 x2 + USB-C,Excellent,Top + Bottom + Side
+Phanteks NV7,Phanteks,E-ATX,450,185,360mm AIO,120mm x4,120mm x3,120mm x2,Tempered Glass,high-end,Showcase Design,200-250,16.9,ATX,2x 3.5" + 6x 2.5",USB 3.0 x2 + USB-C,Excellent,Bottom + Rear
+DeepCool CH560 Digital,DeepCool,ATX,380,175,360mm AIO,140mm x3,140mm x2,120mm x1,Tempered Glass,mid-range,Status Display Screen,110-140,8.5,ATX,2x 3.5" + 2x 2.5",USB 3.0 x1 + USB-C,Good,Front + Top + PSU
+ASUS ProArt PA602,ASUS,E-ATX,450,190,420mm AIO,200mm x2,140mm x3,140mm x1,Tempered Glass,high-end,Creator Focused,200-260,15.8,ATX,4x 3.5" + 4x 2.5",USB 3.2 Gen2x2 Type-C,Excellent,Front + Bottom
+Montech AIR 903 MAX,Montech,ATX,400,180,360mm AIO,140mm x3,140mm x3,140mm x1,Tempered Glass,budget,High Airflow,70-90,8.1,ATX,2x 3.5" + 5x 2.5",USB 3.0 x2 + USB-C,Good,Front + Top
+Jonsbo D30,Jonsbo,Micro-ATX,355,168,240mm AIO,140mm x2,140mm x1,140mm x1,Tempered Glass,mid-range,Compact mATX,80-110,5.2,ATX,1x 3.5" + 3x 2.5",USB 3.0 x1 + USB-C,Good,Top + Bottom
+SAMA IM01,SAMA,Micro-ATX,335,155,240mm AIO,120mm x2,120mm x2,80mm x2,Solid,budget,NR200 Alternative,60-80,4.8,SFX,3x 3.5" or 5x 2.5",USB 3.0 x2,Good,All Sides
+G.Skill Z5i,G.Skill,Mini-ITX,330,168,280mm AIO,140mm x2,None,140mm x1,Tempered Glass,high-end,Curved Glass,180-230,6.5,SFX,1x 2.5",USB 3.0 x2 + USB-C,Good,Bottom
+Thermaltake The Tower 200,Thermaltake,Mini-ITX,325,200,280mm AIO,140mm x1,140mm x1,140mm x1,Tempered Glass,mid-range,Vertical Showcase,120-150,7.7,SFX,2x 3.5" or 2x 2.5",USB 3.0 x2 + USB-C,Good,Bottom
+Cougar Conquer 2,Cougar,E-ATX,400,150,360mm AIO,120mm x3,None,None,Tempered Glass,high-end,Unique Open-Frame,300-400,18.5,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2 + USB-C,Good,None
+Antec Cannon,Antec,E-ATX,385,150,360mm AIO,120mm x3,120mm x3,120mm x3,Open Frame,high-end,Extreme Open-Frame,400-500,10.2,ATX,1x 3.5" + 2x 2.5",USB 3.0 x2 + USB-C,None,None
+InWin 309,InWin,ATX,350,160,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,high-end,Front Panel LED Matrix,200-280,13.6,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2 + USB-C,Excellent,Top + Bottom
+Raijintek ENYO,Raijintek,E-ATX,350,180,480mm AIO,140mm x4,140mm x4,None,Open Frame,high-end,Open-Air Modding,300-400,21.5,ATX,4x 2.5",USB 3.0 x2,None,None
+Chieftec Stallion 3,Chieftec,E-ATX,430,160,360mm AIO,120mm x4,120mm x3,120mm x1,Tempered Glass,mid-range,4 ARGB Fans,130-170,11.2,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Good,Front + Top
+AZZA Pyramid 804,AZZA,ATX,300,95,360mm AIO,120mm x3,120mm x1,None,Tempered Glass,high-end,Pyramid Shape,280-350,14.1,ATX,1x 3.5" + 2x 2.5",USB 3.0 x2 + USB-C,Good,None
+BitFenix Prodigy M 2022,BitFenix,Micro-ATX,339,179,280mm AIO,120mm x2,120mm x2,120mm x1,Tempered Glass,mid-range,Handles,90-120,6.5,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2 + USB-C,Good,All sides
+Streacom DA2 V2,Streacom,Mini-ITX,330,145,280mm AIO,140mm x2,None,92mm x1,Solid,high-end,Minimalist Aluminum,200-260,3.9,SFX,3x 3.5" or 6x 2.5",USB-C x1,Good,None
+HYTE Y40,HYTE,ATX,422,183,360mm AIO,120mm x2,140mm x3,120mm x1,Tempered Glass,mid-range,Panoramic View,130-160,8.9,ATX,1x 3.5" or 2x 2.5",USB 3.0 x2 + USB-C,Excellent,Top + Bottom + Side
+Fractal Design Torrent,Fractal Design,E-ATX,423,188,420mm AIO,180mm x2,None,None,Tempered Glass,high-end,Extreme Airflow,180-230,11.1,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2 + USB-C,Excellent,Front + PSU
+Lian Li O11 Vision,Lian Li,ATX,455,167,360mm AIO,120mm x3,120mm x3,120mm x2,Tempered Glass,high-end,3-Sided Glass,140-180,11.5,ATX,2x 2.5",USB 3.0 x2 + USB-C,Excellent,Bottom + Rear
+Cooler Master TD500 Mesh V2,Cooler Master,ATX,410,165,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,mid-range,Polygonal Mesh,100-130,7.9,ATX,2x 3.5" + 3x 2.5",USB 3.2 Gen 1 x2 + USB-C,Good,Front + Top
+NZXT H6 Flow,NZXT,ATX,365,163,360mm AIO,120mm x3,140mm x2,120mm x1,Tempered Glass,mid-range,Dual-chamber,100-130,9.4,ATX,1x 3.5" + 2x 2.5",USB 3.2 Gen 1 x2 + USB-C,Excellent,Front + Top + Bottom
+Kolink Observatory HF,Kolink,ATX,330,160,280mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,budget,6 RGB Fans,60-80,6.2,ATX,2x 3.5" + 2x 2.5",USB 3.0 x1 + USB 2.0 x2,Basic,Top + PSU
+Sharkoon REV200,Sharkoon,ATX,323,165,360mm AIO,120mm x3,None,120mm x2,Tempered Glass,mid-range,Rotated Motherboard,80-110,9.0,ATX,2x 3.5" + 4x 2.5",USB 3.0 x2,Good,Front
+Abkoncore H550 SYNC,Abkoncore,ATX,350,160,360mm AIO,120mm x3,120mm x2,120mm x1,Tempered Glass,mid-range,RGB Fans,70-100,7.5,ATX,2x 3.5" + 3x 2.5",USB 3.0 x2,Good,Front + Top
+GameMax F15M,GameMax,ATX,330,170,280mm AIO,120mm x2,120mm x2,120mm x1,Tempered Glass,budget,Mesh Front,50-70,5.5,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2,Basic,Top
+Zalman Z10 PLUS,Zalman,ATX,395,173,360mm AIO,120mm x3,140mm x2,120mm x1,Tempered Glass,mid-range,4 ARGB Fans,80-110,8.1,ATX,2x 3.5" + 2x 2.5",USB 3.0 x2 + USB-C,Good,Front + Top + Bottom
+1stPlayer AR-7,1stPlayer,E-ATX,400,165,360mm AIO,120mm x3,120mm x3,120mm x1,Tempered Glass,mid-range,4 ARGB Fans,90-120,9.5,ATX,2x 3.5" + 3x 2.5",USB 3.0 x2 + USB-C,Good,Front + Top

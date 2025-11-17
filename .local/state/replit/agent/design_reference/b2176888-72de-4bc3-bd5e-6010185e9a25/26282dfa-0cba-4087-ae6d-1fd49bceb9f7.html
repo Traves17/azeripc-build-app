@@ -1,0 +1,955 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Builder Azerbaijan - Сборка компьютеров</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    'pc-blue': '#2563eb',
+                    'pc-gray': '#64748b',
+                    'pc-green': '#10b981'
+                }
+            }
+        }
+    };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <!-- @COMPONENT: Header -->
+    <header class="bg-white shadow-sm border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <i class="fas fa-microchip text-2xl text-pc-blue mr-3"></i>
+                    <h1 class="text-xl font-bold text-slate-900">PC Builder Azerbaijan</h1>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <span class="text-sm text-slate-600">Обновление цен каждые 15 минут</span>
+                    <div class="w-2 h-2 bg-pc-green rounded-full animate-pulse"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- @END_COMPONENT: Header -->
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+            
+            <!-- @COMPONENT: ComponentsGrid [components grid layout] -->
+            <div class="lg:col-span-3 space-y-8">
+                
+                <!-- @COMPONENT: ProcessorsSection -->
+                <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                            <i class="fas fa-microchip text-pc-blue mr-3"></i>
+                            Процессоры (CPU)
+                        </h2>
+                        <span class="text-sm text-slate-500">8 товаров</span>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Intel i5-12600K -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="cpu" data-price="250">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900" data-bind="component.name">Intel Core i5-12600K</h3>
+                                <span class="text-pc-green font-semibold text-sm">250₼ - 360₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Сокет: LGA1700</div>
+                                <div>Ядра: 10 (6P+4E)</div>
+                                <div>Частота: 3.7-4.9 ГГц</div>
+                                <div>TDP: 125W</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- AMD Ryzen 5 7600X -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="cpu" data-price="280">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">AMD Ryzen 5 7600X</h3>
+                                <span class="text-pc-green font-semibold text-sm">280₼ - 380₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Сокет: AM5</div>
+                                <div>Ядра: 6/12</div>
+                                <div>Частота: 4.7-5.3 ГГц</div>
+                                <div>TDP: 105W</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- Intel i7-13700K -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="cpu" data-price="420">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">Intel Core i7-13700K</h3>
+                                <span class="text-pc-green font-semibold text-sm">420₼ - 550₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Сокет: LGA1700</div>
+                                <div>Ядра: 16 (8P+8E)</div>
+                                <div>Частота: 3.4-5.4 ГГц</div>
+                                <div>TDP: 125W</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- AMD Ryzen 7 7700X -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="cpu" data-price="350">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">AMD Ryzen 7 7700X</h3>
+                                <span class="text-pc-green font-semibold text-sm">350₼ - 480₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Сокет: AM5</div>
+                                <div>Ядра: 8/16</div>
+                                <div>Частота: 4.5-5.4 ГГц</div>
+                                <div>TDP: 105W</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded">Ограниченно</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- @END_COMPONENT: ProcessorsSection -->
+
+                <!-- @COMPONENT: CoolersSection -->
+                <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                            <i class="fas fa-fan text-pc-blue mr-3"></i>
+                            Охлаждение процессора
+                        </h2>
+                        <span class="text-sm text-slate-500">6 товаров</span>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Noctua NH-U12S -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="cooler" data-price="85">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">Noctua NH-U12S</h3>
+                                <span class="text-pc-green font-semibold text-sm">85₼ - 120₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Тип: Башенный кулер</div>
+                                <div>Сокеты: LGA1700, AM5, AM4</div>
+                                <div>TDP: до 165W</div>
+                                <div>Вентилятор: 120мм</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- Arctic Liquid Freezer II 240 -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="cooler" data-price="140">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">Arctic Liquid Freezer II 240</h3>
+                                <span class="text-pc-green font-semibold text-sm">140₼ - 190₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Тип: СВО</div>
+                                <div>Радиатор: 240мм</div>
+                                <div>TDP: до 250W</div>
+                                <div>Совместимость: Universal</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- be quiet! Dark Rock 4 -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="cooler" data-price="75">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">be quiet! Dark Rock 4</h3>
+                                <span class="text-pc-green font-semibold text-sm">75₼ - 105₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Тип: Башенный кулер</div>
+                                <div>Сокеты: LGA1700, AM5, AM4</div>
+                                <div>TDP: до 200W</div>
+                                <div>Уровень шума: до 21.4 dB</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- @END_COMPONENT: CoolersSection -->
+
+                <!-- @COMPONENT: MotherboardsSection -->
+                <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                            <i class="fas fa-memory text-pc-blue mr-3"></i>
+                            Материнские платы
+                        </h2>
+                        <span class="text-sm text-slate-500">12 товаров</span>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- ASUS PRIME B760M-A -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="motherboard" data-price="120">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">ASUS PRIME B760M-A</h3>
+                                <span class="text-pc-green font-semibold text-sm">120₼ - 160₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Сокет: LGA1700</div>
+                                <div>Чипсет: B760</div>
+                                <div>Форм-фактор: mATX</div>
+                                <div>Память: DDR5, до 128GB</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- MSI B650M PRO-A WIFI -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="motherboard" data-price="140">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">MSI B650M PRO-A WIFI</h3>
+                                <span class="text-pc-green font-semibold text-sm">140₼ - 185₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Сокет: AM5</div>
+                                <div>Чипсет: B650</div>
+                                <div>Форм-фактор: mATX</div>
+                                <div>Wi-Fi 6E, Bluetooth 5.3</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- ASUS ROG STRIX Z790-E -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="motherboard" data-price="380">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">ASUS ROG STRIX Z790-E</h3>
+                                <span class="text-pc-green font-semibold text-sm">380₼ - 480₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Сокет: LGA1700</div>
+                                <div>Чипсет: Z790</div>
+                                <div>Форм-фактор: ATX</div>
+                                <div>Wi-Fi 6E, RGB подсветка</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded">Ограниченно</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- @END_COMPONENT: MotherboardsSection -->
+
+                <!-- @COMPONENT: GraphicsCardsSection -->
+                <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                            <i class="fas fa-display text-pc-blue mr-3"></i>
+                            Видеокарты (GPU)
+                        </h2>
+                        <span class="text-sm text-slate-500">15 товаров</span>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- RTX 4060Ti 16GB -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="gpu" data-price="1095">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">RTX 4060Ti 16GB</h3>
+                                <span class="text-pc-green font-semibold text-sm">1095₼ - 1149₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Память: 16GB GDDR6</div>
+                                <div>Шина: 128-bit</div>
+                                <div>TDP: 165W</div>
+                                <div>Ray Tracing, DLSS 3</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- RTX 4070 SUPER -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="gpu" data-price="1250">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">RTX 4070 SUPER</h3>
+                                <span class="text-pc-green font-semibold text-sm">1250₼ - 1380₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Память: 12GB GDDR6X</div>
+                                <div>Шина: 192-bit</div>
+                                <div>TDP: 220W</div>
+                                <div>Ray Tracing, DLSS 3</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- RX 7700 XT -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="gpu" data-price="980">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">AMD RX 7700 XT</h3>
+                                <span class="text-pc-green font-semibold text-sm">980₼ - 1120₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Память: 12GB GDDR6</div>
+                                <div>Шина: 192-bit</div>
+                                <div>TDP: 245W</div>
+                                <div>FSR 3, Ray Tracing</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- RTX 4080 SUPER -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="gpu" data-price="1850">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">RTX 4080 SUPER</h3>
+                                <span class="text-pc-green font-semibold text-sm">1850₼ - 2100₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Память: 16GB GDDR6X</div>
+                                <div>Шина: 256-bit</div>
+                                <div>TDP: 320W</div>
+                                <div>4K Gaming, DLSS 3</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded">Ограниченно</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- @END_COMPONENT: GraphicsCardsSection -->
+
+                <!-- @COMPONENT: RAMSection -->
+                <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                            <i class="fas fa-microchip text-pc-blue mr-3"></i>
+                            Оперативная память (RAM)
+                        </h2>
+                        <span class="text-sm text-slate-500">18 товаров</span>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Corsair Vengeance LPX 16GB DDR4 -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="ram" data-price="85">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">Corsair Vengeance LPX 16GB DDR4</h3>
+                                <span class="text-pc-green font-semibold text-sm">85₼ - 115₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Объем: 16GB (2x8GB)</div>
+                                <div>Тип: DDR4-3200</div>
+                                <div>Тайминги: CL16</div>
+                                <div>Напряжение: 1.35V</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- G.Skill Trident Z5 32GB DDR5 -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="ram" data-price="210">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">G.Skill Trident Z5 32GB DDR5</h3>
+                                <span class="text-pc-green font-semibold text-sm">210₼ - 280₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Объем: 32GB (2x16GB)</div>
+                                <div>Тип: DDR5-6000</div>
+                                <div>Тайминги: CL36</div>
+                                <div>RGB подсветка</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- Kingston FURY Beast 16GB DDR5 -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="ram" data-price="120">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">Kingston FURY Beast 16GB DDR5</h3>
+                                <span class="text-pc-green font-semibold text-sm">120₼ - 155₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Объем: 16GB (2x8GB)</div>
+                                <div>Тип: DDR5-5600</div>
+                                <div>Тайминги: CL40</div>
+                                <div>EXPO совместимость</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- @END_COMPONENT: RAMSection -->
+
+                <!-- @COMPONENT: PowerSupplySection -->
+                <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                            <i class="fas fa-plug text-pc-blue mr-3"></i>
+                            Блоки питания (PSU)
+                        </h2>
+                        <span class="text-sm text-slate-500">10 товаров</span>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Corsair RM750e -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="psu" data-price="140">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">Corsair RM750e</h3>
+                                <span class="text-pc-green font-semibold text-sm">140₼ - 180₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Мощность: 750W</div>
+                                <div>Сертификат: 80+ Gold</div>
+                                <div>Модульный</div>
+                                <div>ATX 3.0, PCIe 5.0</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- EVGA SuperNOVA 850 G7 -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="psu" data-price="180">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">EVGA SuperNOVA 850 G7</h3>
+                                <span class="text-pc-green font-semibold text-sm">180₼ - 230₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Мощность: 850W</div>
+                                <div>Сертификат: 80+ Gold</div>
+                                <div>Полностью модульный</div>
+                                <div>10 лет гарантии</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- be quiet! Straight Power 11 650W -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="psu" data-price="110">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">be quiet! Straight Power 11 650W</h3>
+                                <span class="text-pc-green font-semibold text-sm">110₼ - 150₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Мощность: 650W</div>
+                                <div>Сертификат: 80+ Gold</div>
+                                <div>Модульный</div>
+                                <div>Тихая работа</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- @END_COMPONENT: PowerSupplySection -->
+
+                <!-- @COMPONENT: CasesSection -->
+                <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                            <i class="fas fa-box text-pc-blue mr-3"></i>
+                            Корпуса (Case)
+                        </h2>
+                        <span class="text-sm text-slate-500">8 товаров</span>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Fractal Design Define 7 -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="case" data-price="160">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">Fractal Design Define 7</h3>
+                                <span class="text-pc-green font-semibold text-sm">160₼ - 210₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Тип: Mid Tower</div>
+                                <div>Форм-фактор: ATX, mATX</div>
+                                <div>Материал: Сталь, стекло</div>
+                                <div>Звукоизоляция</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- NZXT H5 Flow -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="case" data-price="120">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">NZXT H5 Flow</h3>
+                                <span class="text-pc-green font-semibold text-sm">120₼ - 165₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Тип: Mid Tower</div>
+                                <div>Форм-фактор: ATX, mATX</div>
+                                <div>RGB подсветка</div>
+                                <div>Отличный воздушный поток</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- Cooler Master MasterBox Q300L -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="case" data-price="65">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">Cooler Master MasterBox Q300L</h3>
+                                <span class="text-pc-green font-semibold text-sm">65₼ - 90₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Тип: Mini Tower</div>
+                                <div>Форм-фактор: mATX, Mini-ITX</div>
+                                <div>Компактный размер</div>
+                                <div>Магнитный пылевой фильтр</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- @END_COMPONENT: CasesSection -->
+
+                <!-- @COMPONENT: StorageSection -->
+                <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                            <i class="fas fa-hdd text-pc-blue mr-3"></i>
+                            Накопители (Storage)
+                        </h2>
+                        <span class="text-sm text-slate-500">14 товаров</span>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Samsung 980 PRO 1TB -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="storage" data-price="140">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">Samsung 980 PRO 1TB</h3>
+                                <span class="text-pc-green font-semibold text-sm">140₼ - 180₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Тип: NVMe M.2 SSD</div>
+                                <div>Объем: 1TB</div>
+                                <div>Скорость: до 7000 MB/s</div>
+                                <div>PCIe 4.0</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- WD Blue SN580 500GB -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="storage" data-price="55">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">WD Blue SN580 500GB</h3>
+                                <span class="text-pc-green font-semibold text-sm">55₼ - 75₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Тип: NVMe M.2 SSD</div>
+                                <div>Объем: 500GB</div>
+                                <div>Скорость: до 4150 MB/s</div>
+                                <div>PCIe 4.0</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- Seagate Barracuda 2TB HDD -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="storage" data-price="85">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">Seagate Barracuda 2TB HDD</h3>
+                                <span class="text-pc-green font-semibold text-sm">85₼ - 110₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Тип: HDD 3.5"</div>
+                                <div>Объем: 2TB</div>
+                                <div>Скорость: 7200 RPM</div>
+                                <div>SATA 6Gb/s</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+
+                        <!-- Crucial MX5 1TB SSD -->
+                        <div class="border border-slate-200 rounded-lg p-4 hover:border-pc-blue transition-colors cursor-pointer" data-component="storage" data-price="95">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="font-medium text-slate-900">Crucial MX5 1TB SSD</h3>
+                                <span class="text-pc-green font-semibold text-sm">95₼ - 125₼</span>
+                            </div>
+                            <div class="space-y-1 text-sm text-slate-600">
+                                <div>Тип: SATA SSD 2.5"</div>
+                                <div>Объем: 1TB</div>
+                                <div>Скорость: до 540 MB/s</div>
+                                <div>3D NAND</div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded">В наличии</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- @END_COMPONENT: StorageSection -->
+
+            </div>
+            <!-- @END_COMPONENT: ComponentsGrid -->
+
+            <!-- @COMPONENT: BuildSidebar [build configuration and power calculator] -->
+            <div class="lg:col-span-1">
+                <div class="sticky top-8 space-y-6">
+                    
+                    <!-- @COMPONENT: CurrentBuild -->
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="text-lg font-semibold text-slate-900 mb-4 flex items-center">
+                            <i class="fas fa-list text-pc-blue mr-2"></i>
+                            Ваша сборка
+                        </h3>
+                        
+                        <div class="space-y-3" id="selected-components">
+                            <!-- @STATE: selectedComponents:object = {} -->
+                            <div class="text-sm text-slate-500 text-center py-8">
+                                Выберите компоненты для сборки
+                            </div>
+                        </div>
+                        
+                        <!-- Total Price -->
+                        <div class="border-t border-slate-200 pt-4 mt-4">
+                            <div class="flex justify-between items-center">
+                                <span class="font-medium text-slate-900">Итого:</span>
+                                <span class="text-xl font-bold text-pc-blue" data-bind="totalPrice">0₼</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- @END_COMPONENT: CurrentBuild -->
+
+                    <!-- @COMPONENT: PowerCalculator -->
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                        <h3 class="text-lg font-semibold text-slate-900 mb-4 flex items-center">
+                            <i class="fas fa-bolt text-pc-blue mr-2"></i>
+                            Калькулятор мощности
+                        </h3>
+                        
+                        <div class="space-y-3">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Процессор:</span>
+                                <span data-bind="power.cpu">0W</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Видеокарта:</span>
+                                <span data-bind="power.gpu">0W</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Оперативная память:</span>
+                                <span data-bind="power.ram">0W</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Материнская плата:</span>
+                                <span data-bind="power.motherboard">30W</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Накопители:</span>
+                                <span data-bind="power.storage">10W</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Кулер:</span>
+                                <span data-bind="power.cooler">0W</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Прочее:</span>
+                                <span>20W</span>
+                            </div>
+                        </div>
+                        
+                        <div class="border-t border-slate-200 pt-3 mt-3">
+                            <div class="flex justify-between items-center">
+                                <span class="font-medium text-slate-900">Общее потребление:</span>
+                                <span class="font-bold text-pc-blue" data-bind="power.total">60W</span>
+                            </div>
+                            <div class="flex justify-between items-center mt-2">
+                                <span class="font-medium text-slate-900">Рекомендуемый БП:</span>
+                                <span class="font-bold text-pc-green" data-bind="power.recommended">160W</span>
+                            </div>
+                        </div>
+                        
+                        <!-- PSU Compatibility Warning -->
+                        <div class="mt-4 p-3 bg-yellow-50 border border-yellow-200 rounded-lg hidden" id="psu-warning">
+                            <div class="flex items-start">
+                                <i class="fas fa-exclamation-triangle text-yellow-600 mr-2 mt-0.5"></i>
+                                <div class="text-sm text-yellow-800">
+                                    <p class="font-medium">Предупреждение о БП</p>
+                                    <p>Выбранный блок питания может не хватить для данной конфигурации</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- @END_COMPONENT: PowerCalculator -->
+
+                    <!-- @COMPONENT: OrderButton -->
+                    <button class="w-full bg-pc-green hover:bg-green-600 text-white font-medium py-3 px-4 rounded-lg transition-colors flex items-center justify-center" data-event="click:handleWhatsAppOrder">
+                        <i class="fab fa-whatsapp mr-2 text-lg"></i>
+                        Оформить заказ
+                    </button>
+                    <!-- @END_COMPONENT: OrderButton -->
+
+                    <!-- @COMPONENT: CompatibilityWarnings -->
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6" id="compatibility-section" style="display: none;">
+                        <h3 class="text-lg font-semibold text-slate-900 mb-4 flex items-center">
+                            <i class="fas fa-exclamation-circle text-orange-500 mr-2"></i>
+                            Проверка совместимости
+                        </h3>
+                        <div id="compatibility-warnings" class="space-y-2">
+                            <!-- @FUNCTIONALITY: Display compatibility warnings between selected components -->
+                        </div>
+                    </div>
+                    <!-- @END_COMPONENT: CompatibilityWarnings -->
+
+                </div>
+            </div>
+            <!-- @END_COMPONENT: BuildSidebar -->
+
+        </div>
+    </main>
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-white border-t border-slate-200 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="text-center">
+                <p class="text-slate-600">&copy; 2025 PC Builder Azerbaijan. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+    // TODO: Implement business logic, API calls, or state management
+    (function() {
+        let selectedComponents = {};
+        let totalPrice = 0;
+        let powerConsumption = {
+            cpu: 0,
+            gpu: 0,
+            ram: 0,
+            motherboard: 30,
+            storage: 10,
+            cooler: 0,
+            total: 60,
+            recommended: 160
+        };
+
+        // Component selection functionality
+        document.querySelectorAll('[data-component]').forEach(component => {
+            component.addEventListener('click', function() {
+                const componentType = this.dataset.component;
+                const componentPrice = parseInt(this.dataset.price);
+                const componentName = this.querySelector('h3').textContent;
+                
+                // Remove previous selection of same type
+                document.querySelectorAll(`[data-component="${componentType}"]`).forEach(el => {
+                    el.classList.remove('border-pc-blue', 'bg-blue-50');
+                });
+                
+                // Add selection styling
+                this.classList.add('border-pc-blue', 'bg-blue-50');
+                
+                // Update selected components
+                selectedComponents[componentType] = {
+                    name: componentName,
+                    price: componentPrice,
+                    element: this
+                };
+                
+                updateBuildSummary();
+                updatePowerCalculation(componentType, this);
+            });
+        });
+
+        function updateBuildSummary() {
+            const container = document.getElementById('selected-components');
+            const totalPriceElement = document.querySelector('[data-bind="totalPrice"]');
+            
+            if (Object.keys(selectedComponents).length === 0) {
+                container.innerHTML = '<div class="text-sm text-slate-500 text-center py-8">Выберите компоненты для сборки</div>';
+                totalPrice = 0;
+            } else {
+                let html = '';
+                totalPrice = 0;
+                
+                for (const [type, component] of Object.entries(selectedComponents)) {
+                    const typeNames = {
+                        'cpu': 'Процессор',
+                        'cooler': 'Кулер',
+                        'motherboard': 'Мат. плата',
+                        'gpu': 'Видеокарта',
+                        'ram': 'ОЗУ',
+                        'psu': 'БП',
+                        'case': 'Корпус',
+                        'storage': 'Накопитель'
+                    };
+                    
+                    html += `
+                        <div class="flex justify-between items-start text-sm">
+                            <div>
+                                <div class="font-medium text-slate-900">${typeNames[type]}</div>
+                                <div class="text-slate-600 text-xs">${component.name}</div>
+                            </div>
+                            <div class="text-pc-green font-medium">${component.price}₼</div>
+                        </div>
+                    `;
+                    totalPrice += component.price;
+                }
+                
+                container.innerHTML = html;
+            }
+            
+            totalPriceElement.textContent = `${totalPrice}₼`;
+        }
+
+        function updatePowerCalculation(componentType, element) {
+            // Extract power specifications from component data
+            const specs = element.querySelectorAll('.text-slate-600 div');
+            
+            switch(componentType) {
+                case 'cpu':
+                    specs.forEach(spec => {
+                        if (spec.textContent.includes('TDP:')) {
+                            const tdp = parseInt(spec.textContent.match(/\d+/)[0]);
+                            powerConsumption.cpu = tdp;
+                        }
+                    });
+                    break;
+                    
+                case 'gpu':
+                    specs.forEach(spec => {
+                        if (spec.textContent.includes('TDP:')) {
+                            const tdp = parseInt(spec.textContent.match(/\d+/)[0]);
+                            powerConsumption.gpu = tdp;
+                        }
+                    });
+                    break;
+                    
+                case 'ram':
+                    specs.forEach(spec => {
+                        if (spec.textContent.includes('Объем:')) {
+                            const gb = parseInt(spec.textContent.match(/\d+/)[0]);
+                            powerConsumption.ram = gb * 0.5; // 0.5W per GB
+                        }
+                    });
+                    break;
+                    
+                case 'cooler':
+                    powerConsumption.cooler = 10; // Base cooler power
+                    break;
+            }
+            
+            // Calculate total power
+            powerConsumption.total = powerConsumption.cpu + powerConsumption.gpu + 
+                                   powerConsumption.ram + powerConsumption.motherboard + 
+                                   powerConsumption.storage + powerConsumption.cooler + 20; // +20W for other components
+            
+            powerConsumption.recommended = powerConsumption.total + 100; // +100W safety margin
+            
+            // Update power display
+            document.querySelector('[data-bind="power.cpu"]').textContent = `${powerConsumption.cpu}W`;
+            document.querySelector('[data-bind="power.gpu"]').textContent = `${powerConsumption.gpu}W`;
+            document.querySelector('[data-bind="power.ram"]').textContent = `${powerConsumption.ram}W`;
+            document.querySelector('[data-bind="power.cooler"]').textContent = `${powerConsumption.cooler}W`;
+            document.querySelector('[data-bind="power.total"]').textContent = `${powerConsumption.total}W`;
+            document.querySelector('[data-bind="power.recommended"]').textContent = `${powerConsumption.recommended}W`;
+            
+            // Check PSU compatibility
+            checkPSUCompatibility();
+        }
+
+        function checkPSUCompatibility() {
+            const selectedPSU = selectedComponents.psu;
+            const warningElement = document.getElementById('psu-warning');
+            
+            if (selectedPSU) {
+                const psuSpecs = selectedPSU.element.querySelectorAll('.text-slate-600 div');
+                let psuWattage = 0;
+                
+                psuSpecs.forEach(spec => {
+                    if (spec.textContent.includes('Мощность:')) {
+                        psuWattage = parseInt(spec.textContent.match(/\d+/)[0]);
+                    }
+                });
+                
+                if (psuWattage < powerConsumption.recommended) {
+                    warningElement.classList.remove('hidden');
+                } else {
+                    warningElement.classList.add('hidden');
+                }
+            } else {
+                warningElement.classList.add('hidden');
+            }
+        }
+
+        // WhatsApp order functionality
+        document.querySelector('[data-event="click:handleWhatsAppOrder"]').addEventListener('click', function() {
+            if (Object.keys(selectedComponents).length === 0) {
+                alert('Пожалуйста, выберите компоненты для заказа');
+                return;
+            }
+            
+            let message = 'Здравствуйте! Хочу заказать следующую сборку ПК:\n\n';
+            
+            for (const [type, component] of Object.entries(selectedComponents)) {
+                const typeNames = {
+                    'cpu': 'Процессор',
+                    'cooler': 'Кулер',
+                    'motherboard': 'Материнская плата',
+                    'gpu': 'Видеокарта',
+                    'ram': 'ОЗУ',
+                    'psu': 'Блок питания',
+                    'case': 'Корпус',
+                    'storage': 'Накопитель'
+                };
+                
+                message += `${typeNames[type]}: ${component.name} - ${component.price}₼\n`;
+            }
+            
+            message += `\nОбщая стоимость: ${totalPrice}₼`;
+            message += `\nПотребление: ${powerConsumption.total}W`;
+            message += `\nРекомендуемый БП: ${powerConsumption.recommended}W`;
+            
+            const whatsappUrl = `https://wa.me/994702877797?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        });
+
+        // Price update simulation (every 15 minutes)
+        setInterval(() => {
+            console.log('Обновление цен...');
+            // TODO: Implement real price fetching from APIs
+        }, 15 * 60 * 1000);
+
+    })();
+    </script>
+</body>
+</html>

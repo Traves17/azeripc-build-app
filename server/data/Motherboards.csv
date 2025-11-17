@@ -1,0 +1,174 @@
+model,socket,ram_type,chipset,form_factor,max_ram_freq,tier,features,wifi,bluetooth,ethernet,usb_ports,expansion_slots,audio_codec,warranty_years
+MSI H410M-A PRO,LGA1200,DDR4,H410,Micro-ATX,2933,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+ASUS PRIME H410M-E,LGA1200,DDR4,H410,Micro-ATX,2933,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC887,3
+Gigabyte H410M S2H V2,LGA1200,DDR4,H410,Micro-ATX,2933,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC887,3
+ASRock H410M-HDV/M.2,LGA1200,DDR4,H410,Micro-ATX,2933,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+Biostar H410MH,LGA1200,DDR4,H410,Micro-ATX,2933,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC887,2
+Colorful CVN B460M GAMING PRO V20,LGA1200,DDR4,B460,Micro-ATX,2933,mid-range,Gaming Design;RGB,no,no,Gigabit,6,1x PCIe x16,Realtek ALC892,3
+MSI MAG B460 TOMAHAWK,LGA1200,DDR4,B460,ATX,2933,mid-range,Gaming Design,no,no,2.5 Gigabit,7,2x PCIe x16,Realtek ALC1200,3
+ASUS TUF GAMING H470-PRO (WI-FI),LGA1200,DDR4,H470,ATX,2933,mid-range,WiFi 6;Military Grade,yes,yes,Gigabit,8,2x PCIe x16,Realtek ALC S1200A,3
+Gigabyte H470M DS3H,LGA1200,DDR4,H470,Micro-ATX,2933,budget,,no,no,Gigabit,6,2x PCIe x16,Realtek ALC887,3
+ASUS PRIME H510M-K,LGA1200,DDR4,H510,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC887,3
+Gigabyte H510M H,LGA1200,DDR4,H510,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+MSI H510M PRO-E,LGA1200,DDR4,H510,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+ASRock H510M-HVS R2.0,LGA1200,DDR4,H510,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+ASUS TUF GAMING B560M-PLUS WIFI,LGA1200,DDR4,B560,Micro-ATX,5000,mid-range,WiFi 6;Military Grade,yes,yes,2.5 Gigabit,9,1x PCIe x16,Realtek ALC897,3
+Gigabyte B560M AORUS PRO AX,LGA1200,DDR4,B560,Micro-ATX,5333,mid-range,WiFi 6;AORUS,yes,yes,2.5 Gigabit,9,2x PCIe x16,Realtek ALC1200,3
+MSI MAG B560 TOMAHAWK WIFI,LGA1200,DDR4,B560,ATX,5066,mid-range,WiFi 6E;Gaming Design,yes,yes,2.5 Gigabit,9,2x PCIe x16,Realtek ALC4080,3
+ASRock B560 Steel Legend,LGA1200,DDR4,B560,ATX,4800,mid-range,RGB;Premium Design,no,no,2.5 Gigabit,8,2x PCIe x16,Realtek ALC897,3
+ASUS ROG STRIX Z490-E GAMING,LGA1200,DDR4,Z490,ATX,4800,high-end,WiFi 6;2.5G LAN;ROG,yes,yes,2.5 Gigabit,9,3x PCIe x16,SupremeFX S1220A,3
+Gigabyte Z490 AORUS MASTER,LGA1200,DDR4,Z490,ATX,5000,high-end,WiFi 6;10G LAN;AORUS,yes,yes,10 Gigabit,10,3x PCIe x16,ESS SABRE9118,3
+MSI MPG Z490 GAMING CARBON WIFI,LGA1200,DDR4,Z490,ATX,4800,high-end,WiFi 6;RGB;Carbon,yes,yes,2.5 Gigabit,7,3x PCIe x16,Realtek ALC1220,3
+ASRock Z490 Taichi,LGA1200,DDR4,Z490,ATX,4666,high-end,WiFi 6;Premium Design,yes,yes,2.5 Gigabit,8,3x PCIe x16,Realtek ALC1220,3
+EVGA Z490 DARK K|NGP|N,LGA1200,DDR4,Z490,E-ATX,5000,high-end,Extreme OC,no,no,10G & 2.5G,11,3x PCIe x16,Realtek ALC1220,3
+ASUS ROG MAXIMUS XIII EXTREME GLACIAL,LGA1200,DDR4,Z590,E-ATX,5333,high-end,Waterblock;ROG;AI,yes,yes,10G & 2.5G,10,2x PCIe x16,SupremeFX ALC4082,3
+Gigabyte Z590 AORUS XTREME,LGA1200,DDR4,Z590,E-ATX,5400,high-end,WiFi 6E;10G LAN;AORUS,yes,yes,10G & 2.5G,10,3x PCIe x16,ESS SABRE9018K2M,3
+MSI MEG Z590 GODLIKE,LGA1200,DDR4,Z590,E-ATX,5600,high-end,WiFi 6E;10G LAN;MEG,yes,yes,10G & 2.5G,12,3x PCIe x16,Realtek ALC4082,3
+ASRock Z590 OC Formula,LGA1200,DDR4,Z590,E-ATX,6000,high-end,Extreme OC;12 Layers PCB,no,no,10G & 2.5G,10,3x PCIe x16,Realtek ALC1220,3
+NZXT N7 Z590,LGA1200,DDR4,Z590,ATX,4600,high-end,WiFi 6E;Minimalist Design,yes,yes,2.5 Gigabit,10,2x PCIe x16,Realtek ALC1220,3
+Biostar RACING Z590GTA,LGA1200,DDR4,Z590,ATX,5000,mid-range,RGB;Gaming,no,no,2.5 Gigabit,8,2x PCIe x16,Realtek ALC1220,2
+ASUS PRIME B460M-A,LGA1200,DDR4,B460,Micro-ATX,2933,mid-range,,no,no,Gigabit,6,2x PCIe x16,Realtek ALC887,3
+Gigabyte B460M DS3H AC,LGA1200,DDR4,B460,Micro-ATX,2933,mid-range,WiFi 5;Bluetooth 4.2,yes,yes,Gigabit,6,2x PCIe x16,Realtek ALC887,3
+MSI B460M PRO-VDH WIFI,LGA1200,DDR4,B460,Micro-ATX,2933,mid-range,WiFi 5,yes,yes,Gigabit,6,1x PCIe x16,Realtek ALC892,3
+ASRock H470M-HDV/M.2,LGA1200,DDR4,H470,Micro-ATX,2933,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+Colorful CVN H510M GAMING FROZEN,LGA1200,DDR4,H510,Micro-ATX,3200,budget,White PCB,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+Maxsun MS-H510M,LGA1200,DDR4,H510,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,2
+ASUS PRIME B560-PLUS,LGA1200,DDR4,B560,ATX,5000,mid-range,,no,no,Gigabit,8,2x PCIe x16,Realtek ALC897,3
+Gigabyte B560 HD3,LGA1200,DDR4,B560,ATX,5333,mid-range,,no,no,Gigabit,6,2x PCIe x16,Realtek ALC897,3
+MSI B560M PRO-E,LGA1200,DDR4,B560,Micro-ATX,4800,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+MSI PRO H610M-G DDR4,LGA1700,DDR4,H610,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+ASUS PRIME H610M-A D4,LGA1700,DDR4,H610,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+Gigabyte H610M K DDR4,LGA1700,DDR4,H610,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+ASRock H610M-HVS/M.2 R2.0,LGA1700,DDR4,H610,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+Biostar H610MH D5,LGA1700,DDR5,H610,Micro-ATX,5600,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,2
+ASRock B660M PG Riptide,LGA1700,DDR4,B660,Micro-ATX,5333,mid-range,Gaming Design,no,no,Gigabit,8,2x PCIe x16,Realtek ALC897,3
+ASUS TUF GAMING B660M-PLUS WIFI D4,LGA1700,DDR4,B660,Micro-ATX,5333,mid-range,WiFi 6;Military Grade,yes,yes,2.5 Gigabit,8,2x PCIe x16,Realtek ALC897,3
+Gigabyte B660 GAMING X AX DDR4,LGA1700,DDR4,B660,ATX,5333,mid-range,WiFi 6;Gaming;RGB,yes,yes,2.5 Gigabit,8,3x PCIe x16,Realtek ALC897,3
+MSI MAG B660 TOMAHAWK WIFI DDR4,LGA1700,DDR4,B660,ATX,4800,mid-range,WiFi 6;Gaming Design,yes,yes,2.5 Gigabit,9,2x PCIe x16,Realtek ALC1220,3
+Colorful CVN B660M GAMING FROZEN V20,LGA1700,DDR4,B660,Micro-ATX,4800,mid-range,Gaming Design;White,no,no,2.5 Gigabit,8,2x PCIe x16,Realtek ALC897,3
+ASUS ROG STRIX Z690-F GAMING WIFI,LGA1700,DDR5,Z690,ATX,6400,high-end,WiFi 6E;ROG;AI,yes,yes,2.5 Gigabit,10,1x PCIe x16,ROG SupremeFX ALC4080,3
+Gigabyte Z690 AORUS MASTER,LGA1700,DDR5,Z690,ATX,6400,high-end,WiFi 6E;10G LAN;AORUS,yes,yes,10 Gigabit,11,3x PCIe x16,ESS SABRE9118,3
+MSI MPG Z690 CARBON WIFI,LGA1700,DDR5,Z690,ATX,6666,high-end,WiFi 6E;RGB;Carbon,yes,yes,2.5 Gigabit,10,3x PCIe x16,Realtek ALC4080,3
+ASRock Z690 Taichi,LGA1700,DDR5,Z690,ATX,6400,high-end,WiFi 6E;Thunderbolt 4,yes,yes,2.5 Gigabit,11,3x PCIe x16,Realtek ALC1220,3
+EVGA Z690 DARK K|NGP|N,LGA1700,DDR5,Z690,E-ATX,6600,high-end,Extreme OC,no,no,Dual 10G,13,3x PCIe x16,Realtek ALC1220,3
+NZXT N7 Z690,LGA1700,DDR4,Z690,ATX,5000,high-end,WiFi 6E;Minimalist Design,yes,yes,2.5 Gigabit,10,3x PCIe x16,Realtek ALC897,3
+ASUS ProArt Z690-CREATOR WIFI,LGA1700,DDR5,Z690,ATX,6000,high-end,WiFi 6E;10G LAN;Creator,yes,yes,10G & 2.5G,10,3x PCIe x16,Realtek S1220A,5
+ASUS ROG STRIX B760-F GAMING WIFI,LGA1700,DDR5,B760,ATX,7800,high-end,WiFi 6E;ROG;AI,yes,yes,2.5 Gigabit,9,1x PCIe x16,ROG SupremeFX ALC4080,3
+Gigabyte B760 AORUS ELITE AX,LGA1700,DDR5,B760,ATX,7600,mid-range,WiFi 6E;AORUS,yes,yes,2.5 Gigabit,10,3x PCIe x16,Realtek ALC897,3
+MSI MAG B760 TOMAHAWK WIFI,LGA1700,DDR5,B760,ATX,7000,mid-range,WiFi 6E;Gaming,yes,yes,2.5 Gigabit,8,2x PCIe x16,Realtek ALC4080,3
+ASRock B760M Steel Legend WiFi,LGA1700,DDR5,B760,Micro-ATX,7200,mid-range,WiFi 6E;RGB,yes,yes,2.5 Gigabit,8,1x PCIe x16,Realtek ALC897,3
+ASUS ROG MAXIMUS Z790 EXTREME,LGA1700,DDR5,Z790,E-ATX,7800,high-end,WiFi 6E;ROG;AI OC,yes,yes,10G & 2.5G,13,2x PCIe x16,ROG SupremeFX ALC4082,3
+Gigabyte Z790 AORUS XTREME,LGA1700,DDR5,Z790,E-ATX,8000,high-end,WiFi 6E;10G LAN;AORUS,yes,yes,10G & 2.5G,13,3x PCIe x16,ESS SABRE9218,3
+MSI MEG Z790 GODLIKE,LGA1700,DDR5,Z790,E-ATX,7800,high-end,WiFi 6E;10G LAN;MEG,yes,yes,10G & 2.5G,12,3x PCIe x16,Realtek ALC4082,3
+ASRock Z790 Taichi Carrara,LGA1700,DDR5,Z790,ATX,7000,high-end,WiFi 6E;Marble Design,yes,yes,5G & 2.5G,14,2x PCIe x16,ESS SABRE9218,3
+EVGA Z790 CLASSIFIED,LGA1700,DDR5,Z790,E-ATX,7200,high-end,Premium;RGB,yes,yes,10G & 2.5G,12,2x PCIe x16,Realtek ALC1220,3
+NZXT N7 Z790,LGA1700,DDR5,Z790,ATX,8000,high-end,WiFi 6E;Minimalist Design,yes,yes,2.5 Gigabit,10,3x PCIe x16,Realtek ALC897,3
+Biostar Z790A-SILVER,LGA1700,DDR5,Z790,ATX,6400,mid-range,RGB;Gaming,no,no,2.5 Gigabit,8,3x PCIe x16,Realtek ALC1220,2
+Colorful H610M-D M.2 V20,LGA1700,DDR4,H610,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+Maxsun MS-H610M 666,LGA1700,DDR4,H610,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,2
+Soyo SY-H610M,LGA1700,DDR4,H610,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,2
+ASRock H670 PG Riptide,LGA1700,DDR4,H670,ATX,5333,mid-range,Gaming Design,no,no,2.5 Gigabit,8,3x PCIe x16,Realtek ALC897,3
+ASUS PRIME H670-PLUS D4,LGA1700,DDR4,H670,ATX,5066,mid-range,,no,no,2.5 Gigabit,8,4x PCIe x16,Realtek ALC897,3
+Gigabyte H670 GAMING X AX DDR4,LGA1700,DDR4,H670,ATX,4800,mid-range,WiFi 6,yes,yes,2.5 Gigabit,8,3x PCIe x16,Realtek ALC897,3
+MSI PRO B660M-A DDR4,LGA1700,DDR4,B660,Micro-ATX,4800,mid-range,,no,no,2.5 Gigabit,6,2x PCIe x16,Realtek ALC897,3
+ASUS ProArt B660-CREATOR D4,LGA1700,DDR4,B660,ATX,5333,high-end,Creator;Thunderbolt 4,no,no,2.5G & 1G,9,3x PCIe x16,Realtek ALC897,3
+ASRock Z690 PG Velocita,LGA1700,DDR5,Z690,ATX,6400,high-end,Gaming;RGB,no,no,2.5G & 1G,10,3x PCIe x16,Realtek ALC1220,3
+ASUS ROG STRIX Z690-A GAMING WIFI D4,LGA1700,DDR4,Z690,ATX,5333,high-end,WiFi 6;White PCB,yes,yes,2.5 Gigabit,9,1x PCIe x16,ROG SupremeFX ALC4080,3
+MSI MPG Z690 FORCE WIFI,LGA1700,DDR5,Z690,ATX,6666,high-end,WiFi 6E;White/Silver,yes,yes,2.5 Gigabit,10,2x PCIe x16,Realtek ALC4080,3
+Colorful iGame Z790D5 FLOW V20,LGA1700,DDR5,Z790,ATX,7000,mid-range,White PCB,no,no,2.5 Gigabit,8,2x PCIe x16,Realtek ALC897,3
+Maxsun MS-iCraft Z790ITX,LGA1700,DDR5,Z790,Mini-ITX,7200,mid-range,Gaming Design;Compact,no,no,2.5 Gigabit,8,1x PCIe x16,Realtek ALC897,2
+ASRock Z790 PG SONIC,LGA1700,DDR5,Z790,ATX,6800,high-end,Sonic The Hedgehog Theme,no,no,2.5 Gigabit,10,1x PCIe x16,Realtek ALC897,3
+Gigabyte Z790 AORUS TACHYON,LGA1700,DDR5,Z790,E-ATX,9300,high-end,Extreme OC,no,no,2.5 Gigabit,10,2x PCIe x16,Realtek ALC1220-VB,3
+MSI PRO B760-P WIFI DDR4,LGA1700,DDR4,B760,ATX,5333,mid-range,WiFi 6E,yes,yes,2.5 Gigabit,7,4x PCIe x16,Realtek ALC897,3
+ASUS ROG STRIX B760-G GAMING WIFI D4,LGA1700,DDR4,B760,Micro-ATX,5333,mid-range,WiFi 6E;ROG,yes,yes,2.5 Gigabit,8,2x PCIe x16,ROG SupremeFX S1220A,3
+ASUS ROG MAXIMUS Z890 HERO,LGA1851,DDR5,Z890,ATX,8000+,high-end,WiFi 7;ROG;AI,yes,yes,5 Gigabit,16,2x PCIe 5.0 x16,SupremeFX ALC4082,3
+Gigabyte Z890 AORUS MASTER,LGA1851,DDR5,Z890,E-ATX,8200+,high-end,WiFi 7;10G LAN;AORUS,yes,yes,10 Gigabit,18,3x PCIe 5.0 x16,ESS SABRE9218,3
+MSI MEG Z890 GODLIKE,LGA1851,DDR5,Z890,E-ATX,8400+,high-end,WiFi 7;10G LAN;Extreme OC,yes,yes,10 Gigabit,20,3x PCIe 5.0 x16,Realtek ALC4082,3
+ASRock Z890 Taichi,LGA1851,DDR5,Z890,ATX,8200+,high-end,WiFi 7;Premium Design,yes,yes,5 Gigabit,16,2x PCIe 5.0 x16,ESS SABRE9218,3
+ASUS ProArt Z890-CREATOR WIFI,LGA1851,DDR5,Z890,ATX,7800+,high-end,WiFi 7;10G LAN;Creator,yes,yes,10 Gigabit,16,3x PCIe 5.0 x16,Realtek S1220A,5
+Gigabyte Z890 AERO G,LGA1851,DDR5,Z890,ATX,8000+,high-end,WiFi 7;VisionLINK,yes,yes,5 Gigabit,14,3x PCIe 5.0 x16,Realtek ALC1220-VB,3
+MSI MPG Z890 CARBON WIFI,LGA1851,DDR5,Z890,ATX,8000+,high-end,WiFi 7;RGB;Carbon,yes,yes,5 Gigabit,14,2x PCIe 5.0 x16,Realtek ALC4080,3
+ASUS TUF GAMING B860-PLUS WIFI,LGA1851,DDR5,B860,ATX,7600+,mid-range,WiFi 7;Military Grade,yes,yes,2.5 Gigabit,12,1x PCIe 5.0 x16,Realtek S1220A,3
+Gigabyte B860M AORUS ELITE AX,LGA1851,DDR5,B860,Micro-ATX,7800+,mid-range,WiFi 7;AORUS;RGB,yes,yes,2.5 Gigabit,12,1x PCIe 5.0 x16,Realtek ALC1220,3
+MSI MAG B860 TOMAHAWK WIFI,LGA1851,DDR5,B860,ATX,7800+,mid-range,WiFi 7;Gaming,yes,yes,2.5 Gigabit,12,2x PCIe 5.0 x16,Realtek ALC4080,3
+ASRock B860 Steel Legend WiFi,LGA1851,DDR5,B860,ATX,7600+,mid-range,WiFi 7;RGB,yes,yes,2.5 Gigabit,12,1x PCIe 5.0 x16,Realtek ALC897,3
+ASUS PRIME H810M-D,LGA1851,DDR5,H810,Micro-ATX,6400+,budget,,no,no,Gigabit,8,1x PCIe 4.0 x16,Realtek ALC897,3
+MSI A320M-A PRO,AM4,DDR4,A320,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC892,3
+ASUS PRIME A320M-K,AM4,DDR4,A320,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC887,3
+Gigabyte GA-A320M-S2H,AM4,DDR4,A320,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC887,3
+ASRock A320M-HDV R4.0,AM4,DDR4,A320,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC887,3
+Biostar A320MH,AM4,DDR4,A320,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,2
+Colorful Battle-AX B450M-G DELUXE V14,AM4,DDR4,B450,Micro-ATX,3200,budget,Gaming Design,no,no,Gigabit,6,1x PCIe x16,Realtek ALC662,3
+MSI B450 TOMAHAWK MAX,AM4,DDR4,B450,ATX,4133,mid-range,Gaming Design,no,no,Gigabit,6,1x PCIe x16,Realtek ALC892,3
+ASUS ROG STRIX B450-F GAMING II,AM4,DDR4,B450,ATX,4400,mid-range,ROG;Gaming;RGB,no,no,Gigabit,8,3x PCIe x16,SupremeFX S1220A,3
+Gigabyte B450 AORUS PRO WIFI,AM4,DDR4,B450,ATX,3600,mid-range,WiFi;AORUS;RGB,yes,yes,Gigabit,9,3x PCIe x16,Realtek ALC1220-VB,3
+ASRock B450 Steel Legend,AM4,DDR4,B450,ATX,3533,mid-range,RGB;Premium Design,no,no,Gigabit,8,2x PCIe x16,Realtek ALC892,3
+MSI A520M-A PRO,AM4,DDR4,A520,Micro-ATX,4600,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+ASUS PRIME A520M-A II,AM4,DDR4,A520,Micro-ATX,4800,budget,,no,no,Gigabit,7,1x PCIe x16,Realtek ALC887,3
+Gigabyte A520M S2H,AM4,DDR4,A520,Micro-ATX,5100,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC887,3
+ASRock A520M-ITX/ac,AM4,DDR4,A520,Mini-ITX,4733,budget,WiFi 5;Compact,yes,yes,Gigabit,6,1x PCIe x16,Realtek ALC887,3
+Biostar A520MH,AM4,DDR4,A520,Micro-ATX,4933,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,2
+ASUS TUF GAMING B550-PRO,AM4,DDR4,B550,ATX,5100,mid-range,Military Grade,no,no,2.5 Gigabit,8,2x PCIe x16,Realtek S1200A,3
+Gigabyte B550 AORUS MASTER,AM4,DDR4,B550,ATX,5400,high-end,WiFi 6;AORUS,yes,yes,2.5 Gigabit,12,3x PCIe x16,Realtek ALC1220-VB,3
+MSI MPG B550 GAMING CARBON WIFI,AM4,DDR4,B550,ATX,5100,high-end,WiFi 6;RGB;Carbon,yes,yes,2.5 Gigabit,7,2x PCIe x16,Realtek ALC1200,3
+ASRock B550 Taichi Razer Edition,AM4,DDR4,B550,ATX,5200,high-end,WiFi 6;Razer Chroma,yes,yes,2.5 Gigabit,9,3x PCIe x16,Realtek ALC1220,3
+NZXT N7 B550,AM4,DDR4,B550,ATX,4733,high-end,WiFi 6E;Minimalist Design,yes,yes,2.5 Gigabit,10,2x PCIe x16,Realtek ALC1220,3
+ASUS ProArt B550-CREATOR,AM4,DDR4,B550,ATX,4866,high-end,Thunderbolt 4;Creator,no,no,Dual 2.5G,10,2x PCIe x16,Realtek S1220A,3
+Biostar RACING B550GTA,AM4,DDR4,B550,ATX,4933,mid-range,RGB;Gaming,no,no,2.5 Gigabit,8,2x PCIe x16,Realtek ALC1150,2
+ASUS ROG CROSSHAIR VIII DARK HERO,AM4,DDR4,X570,ATX,5100,high-end,ROG;Dynamic OC,yes,yes,2.5 Gigabit,12,3x PCIe x16,ROG SupremeFX S1220A,3
+Gigabyte X570S AORUS MASTER,AM4,DDR4,X570S,ATX,5400,high-end,WiFi 6E;Fanless;AORUS,yes,yes,2.5 Gigabit,12,3x PCIe x16,Realtek ALC1220-VB,3
+MSI MEG X570S ACE MAX,AM4,DDR4,X570S,ATX,5300,high-end,WiFi 6E;Fanless;MEG,yes,yes,2.5 Gigabit,12,3x PCIe x16,Realtek ALC4082,3
+ASRock X570S PG Riptide,AM4,DDR4,X570S,ATX,5000,mid-range,Fanless;Gaming,no,no,2.5 Gigabit,10,3x PCIe x16,Realtek ALC897,3
+Colorful CVN X570 GAMING PRO V14,AM4,DDR4,X570,ATX,4000,mid-range,Gaming Design,no,no,Gigabit,8,2x PCIe x16,Realtek ALC1150,3
+Soyo SY-Classic A320M,AM4,DDR4,A320,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC662,2
+Maxsun MS-A320M-VH,AM4,DDR4,A320,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC662,2
+ASRock B450M/ac R2.0,AM4,DDR4,B450,Micro-ATX,3200,mid-range,WiFi 5,yes,yes,Gigabit,8,1x PCIe x16,Realtek ALC892,3
+MSI B450M-A PRO MAX II,AM4,DDR4,B450,Micro-ATX,4133,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+Gigabyte B450M K,AM4,DDR4,B450,Micro-ATX,3600,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC887,3
+Onda A520S-V,AM4,DDR4,A520,Micro-ATX,3200,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC662,2
+JGINYUE A520M Gaming,AM4,DDR4,A520,Micro-ATX,3600,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,2
+ASUS PRIME A520M-E,AM4,DDR4,A520,Micro-ATX,4600,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC887,3
+MSI B550M PRO-VDH WIFI,AM4,DDR4,B550,Micro-ATX,4400,mid-range,WiFi 5,yes,yes,Gigabit,7,1x PCIe x16,Realtek ALC892,3
+Gigabyte B550M DS3H AC,AM4,DDR4,B550,Micro-ATX,4733,mid-range,WiFi 5,yes,yes,Gigabit,8,1x PCIe x16,Realtek ALC887,3
+ASRock B550M-ITX/ac,AM4,DDR4,B550,Mini-ITX,4733,mid-range,WiFi 5;Compact,yes,yes,Gigabit,6,1x PCIe x16,Realtek ALC887,3
+Soyo Monarch Dragon B550M,AM4,DDR4,B550,Micro-ATX,4000,mid-range,White PCB,no,no,Gigabit,7,1x PCIe x16,Realtek ALC897,2
+Maxsun MS-Terminator B550M,AM4,DDR4,B550,Micro-ATX,4000,mid-range,,no,no,Gigabit,7,1x PCIe x16,Realtek ALC897,2
+ASUS ROG STRIX X570-I GAMING,AM4,DDR4,X570,Mini-ITX,4800,high-end,WiFi 6;ROG,yes,yes,Gigabit,8,1x PCIe x16,SupremeFX S1220A,3
+Gigabyte X570SI AORUS PRO AX,AM4,DDR4,X570S,Mini-ITX,5300,high-end,WiFi 6;Fanless;Compact,yes,yes,2.5 Gigabit,7,1x PCIe x16,Realtek ALC1220-VB,3
+ASRock X570 PG Velocita,AM4,DDR4,X570,ATX,5000,high-end,Gaming;RGB,no,no,2.5 Gigabit,8,2x PCIe x16,Realtek ALC1220,3
+ASRock A620M-HDV/M.2+,AM5,DDR5,A620,Micro-ATX,6400,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+ASUS TUF GAMING A620M-PLUS,AM5,DDR5,A620,Micro-ATX,6400,budget,Military Grade,no,no,2.5 Gigabit,8,1x PCIe x16,Realtek ALC897,3
+Gigabyte A620M GAMING X,AM5,DDR5,A620,Micro-ATX,6400,budget,Gaming Design,no,no,Gigabit,8,1x PCIe x16,Realtek ALC897,3
+MSI PRO A620M-E,AM5,DDR5,A620,Micro-ATX,6800,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC897,3
+Biostar A620MP-E PRO,AM5,DDR5,A620,Micro-ATX,6000,budget,,no,no,2.5 Gigabit,8,1x PCIe x16,Realtek ALC897,2
+ASUS TUF GAMING B650-PLUS WIFI,AM5,DDR5,B650,ATX,6400,mid-range,WiFi 6;Military Grade,yes,yes,2.5 Gigabit,8,2x PCIe x16,Realtek S1220A,3
+Gigabyte B650 AORUS ELITE AX,AM5,DDR5,B650,ATX,6666,mid-range,WiFi 6E;AORUS;RGB,yes,yes,2.5 Gigabit,12,3x PCIe x16,Realtek ALC897,3
+MSI MAG B650 TOMAHAWK WIFI,AM5,DDR5,B650,ATX,6400,mid-range,WiFi 6E;Gaming,yes,yes,2.5 Gigabit,8,2x PCIe x16,Realtek ALC4080,3
+ASRock B650E PG Riptide WiFi,AM5,DDR5,B650E,ATX,6600,high-end,WiFi 6E;PCIe 5.0,yes,yes,2.5 Gigabit,12,1x PCIe x16,Realtek ALC897,3
+Colorful CVN B650M GAMING FROZEN V14,AM5,DDR5,B650,Micro-ATX,6400,mid-range,White PCB;WiFi 6,yes,yes,2.5 Gigabit,8,2x PCIe x16,Realtek ALC897,3
+NZXT N7 B650E,AM5,DDR5,B650E,ATX,6000,high-end,WiFi 6E;Minimalist Design,yes,yes,2.5 Gigabit,10,3x PCIe x16,Realtek ALC897,3
+ASUS ROG STRIX X670E-F GAMING WIFI,AM5,DDR5,X670E,ATX,6400,high-end,WiFi 6E;ROG;AI,yes,yes,2.5 Gigabit,12,2x PCIe x16,ROG SupremeFX ALC4080,3
+Gigabyte X670E AORUS MASTER,AM5,DDR5,X670E,E-ATX,6600,high-end,WiFi 6E;10G LAN;AORUS,yes,yes,10 Gigabit,13,3x PCIe x16,ESS SABRE9118,3
+MSI MEG X670E ACE,AM5,DDR5,X670E,E-ATX,6666,high-end,WiFi 6E;10G LAN;MEG,yes,yes,10G & 2.5G,11,3x PCIe x16,Realtek ALC4082,3
+ASRock X670E Taichi,AM5,DDR5,X670E,E-ATX,6600,high-end,WiFi 6E;Premium Design,yes,yes,2.5 Gigabit,14,2x PCIe x16,ESS SABRE9218,3
+ASUS ProArt X670E-CREATOR WIFI,AM5,DDR5,X670E,ATX,6400,high-end,WiFi 6E;10G LAN;Creator,yes,yes,10G & 2.5G,14,2x PCIe x16,Realtek S1220A,5
+Biostar X670E VALKYRIE,AM5,DDR5,X670E,ATX,6000+,high-end,RGB;Gaming;PCIe 5.0,yes,yes,2.5 Gigabit,12,2x PCIe x16,Realtek ALC1220,2
+ASRock B650 LiveMixer,AM5,DDR5,B650,ATX,6200,mid-range,Graffiti Style;Streaming,no,no,2.5 Gigabit,14,3x PCIe x16,Realtek ALC897,3
+ASUS ROG CROSSHAIR X670E GENE,AM5,DDR5,X670E,Micro-ATX,6400,high-end,WiFi 6E;ROG;Compact,yes,yes,10G & 2.5G,10,1x PCIe x16,ROG SupremeFX ALC4080,3
+Gigabyte B650I AORUS ULTRA,AM5,DDR5,B650,Mini-ITX,6400,high-end,WiFi 6E;AORUS;Compact,yes,yes,2.5 Gigabit,7,1x PCIe x16,Realtek ALC4080,3
+MSI MPG B650I EDGE WIFI,AM5,DDR5,B650,Mini-ITX,6600,high-end,WiFi 6E;Gaming;Compact,yes,yes,2.5 Gigabit,7,1x PCIe x16,Realtek ALC897,3
+ASRock B650E PG-ITX WIFI,AM5,DDR5,B650E,Mini-ITX,6400,high-end,WiFi 6E;PCIe 5.0;Compact,yes,yes,2.5 Gigabit,9,1x PCIe x16,Realtek ALC1220,3
+ASUS PRIME A620M-A-CSM,AM5,DDR5,A620,Micro-ATX,6400,budget,,no,no,Gigabit,8,1x PCIe x16,Realtek ALC897,3
+Gigabyte A620M H,AM5,DDR5,A620,Micro-ATX,6400,budget,,no,no,Gigabit,6,1x PCIe x16,Realtek ALC887,3
+ASRock A620M Pro RS WiFi,AM5,DDR5,A620,Micro-ATX,6400,budget,WiFi 6E,yes,yes,Gigabit,7,1x PCIe x16,Realtek ALC897,3
+MSI PRO B650-S WIFI,AM5,DDR5,B650,ATX,7200,mid-range,WiFi 6E,yes,yes,2.5 Gigabit,8,2x PCIe x16,Realtek ALC897,3
+ASUS ROG STRIX B650-A GAMING WIFI,AM5,DDR5,B650,ATX,6400,high-end,WiFi 6E;White/Silver,yes,yes,2.5 Gigabit,8,3x PCIe x16,ROG SupremeFX ALC4080,3
+Gigabyte B650M AORUS ELITE,AM5,DDR5,B650,Micro-ATX,6666,mid-range,AORUS,no,no,2.5 Gigabit,8,2x PCIe x16,Realtek ALC897,3
+ASRock B650M PG Riptide WiFi,AM5,DDR5,B650,Micro-ATX,6200,mid-range,WiFi 6E,yes,yes,2.5 Gigabit,8,2x PCIe x16,Realtek ALC897,3
+Colorful CVN B650E GAMING FROZEN,AM5,DDR5,B650E,ATX,6600,high-end,White PCB;PCIe 5.0,yes,yes,2.5 Gigabit,10,2x PCIe x16,Realtek ALC897,3
+ASUS PRIME X670-P WIFI,AM5,DDR5,X670,ATX,6400,mid-range,WiFi 6,yes,yes,2.5 Gigabit,10,3x PCIe x16,Realtek ALC897,3
+Gigabyte X670 AORUS ELITE AX,AM5,DDR5,X670,ATX,6600,high-end,WiFi 6E,yes,yes,2.5 Gigabit,13,3x PCIe x16,Realtek ALC897,3
+MSI PRO X670-P WIFI,AM5,DDR5,X670,ATX,6600,mid-range,WiFi 6E,yes,yes,2.5 Gigabit,9,4x PCIe x16,Realtek ALC4080,3
+ASRock X670E Pro RS,AM5,DDR5,X670E,ATX,6600,mid-range,PCIe 5.0,no,no,2.5 Gigabit,10,1x PCIe x16,Realtek ALC897,3
+ASUS ROG CROSSHAIR X670E HERO,AM5,DDR5,X670E,ATX,6400,high-end,WiFi 6E;ROG,yes,yes,2.5 Gigabit,12,2x PCIe x16,ROG SupremeFX ALC4082,3
+MSI MEG X670E GODLIKE,AM5,DDR5,X670E,E-ATX,6666,high-end,WiFi 6E;10G LAN;MEG,yes,yes,10G & 2.5G,11,3x PCIe x16,Realtek ALC4082,3

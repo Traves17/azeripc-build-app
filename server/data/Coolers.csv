@@ -1,0 +1,127 @@
+model,brand,type,supported_sockets,max_tdp_w,height_mm,tier,price_range,noise_level_db,rgb_lighting,warranty_years,fan_speed_rpm,mounting_system
+Intel Laminar RM1,Intel,Air (Boxed),LGA1700,65,47,budget,Included,25-35,no,3,800-2700,Intel Stock
+AMD Wraith Stealth,AMD,Air (Boxed),"AM4,AM5",65,54,budget,Included,25-35,no,3,1500-3000,AMD Stock
+AMD Wraith Prism,AMD,Air (Boxed),AM4,105,96,budget,Included,25-39,yes,3,1400-2700,AMD Stock
+ID-COOLING SE-903-XT,ID-COOLING,Air,LGA1700/1200/AM4,130,123,budget,20-30,22-36,no,2,1000-2200,Universal
+DeepCool GAMMAXX 200T,DeepCool,Air,LGA1200/AM4,100,131,budget,15-25,15-32,no,3,500-1800,Universal
+Jonsbo CR-1400,Jonsbo,Air,LGA1700/1200/AM4,120,130,budget,25-35,18-33,no,2,700-1800,Universal
+Cooler Master Hyper 212 Black,Cooler Master,Air,LGA1700/1200/AM5/AM4,150,152,budget,35-45,6-26,no,6,600-1600,Universal
+PCCooler PALADIN 400,PCCooler,Air,LGA1700/1200/AM4,180,157,mid-range,25-35,17-35,no,3,800-1800,Universal
+DeepCool AK400,DeepCool,Air,LGA1700/1200/AM5/AM4,220,155,mid-range,30-40,15-32,no,6,500-1850,Universal
+ID-COOLING SE-224-XTS,ID-COOLING,Air,LGA1700/1200/AM5/AM4,220,154,mid-range,25-35,15-32,no,3,800-2000,Universal
+Scythe Fuma 2 Rev.B,Scythe,Air,LGA1700/1200/AM5/AM4,220,155,mid-range,50-70,24.9,no,6,300-1200,Universal
+be quiet! Pure Rock 2,be quiet!,Air,LGA1700/1200/AM5/AM4,150,155,mid-range,40-55,16.4,no,3,1500,Universal
+Noctua NH-U12S redux,Noctua,Air,LGA1700/1200/AM5/AM4,129,158,mid-range,50-65,22.4,no,6,300-1500,SecuFirm2
+Thermalright Phantom Spirit 120 SE,Thermalright,Air,LGA1700/1200/AM5/AM4,250,154,high-end,35-50,15-32,no,6,800-1550,Universal
+DeepCool AK620,DeepCool,Air,LGA1851/1700/1200/AM5/AM4,260,160,high-end,50-70,28,no,6,500-1850,Universal
+be quiet! Dark Rock Pro 4,be quiet!,Air,LGA1700/1200/AM5/AM4,250,163,high-end,80-100,12.8,no,3,200-1500,Universal
+Noctua NH-D15 chromax.black,Noctua,Air,LGA1700/1200/AM5/AM4,220,165,high-end,100-120,24.6,no,6,300-1500,SecuFirm2
+Noctua NH-P1,Noctua,Passive Air,LGA1700/1200/AM5/AM4,125,158,high-end,120-140,0,no,6,0,SecuFirm2
+ID-COOLING FROSTFLOW X 120,ID-COOLING,SVO (120mm),LGA1700/1200/AM5/AM4,200,120,budget,40-60,25-35,no,3,800-2000,Universal
+DeepCool LE300,DeepCool,SVO (120mm),LGA1700/1200/AM5/AM4,180,120,budget,35-50,17.8-32,no,3,500-1800,Universal
+Cooler Master MasterLiquid Lite 120,Cooler Master,SVO (120mm),LGA1700/1200/AM5/AM4,180,120,budget,45-65,6-30,no,6,650-1800,Universal
+MSI MAG CORELIQUID 240R V2,MSI,SVO (240mm),LGA1700/1200/AM5/AM4,250,240,mid-range,80-120,15-33,yes,5,500-2000,Universal
+Lian Li Galahad AIO 240,Lian Li,SVO (240mm),LGA1700/1200/AM5/AM4,260,240,mid-range,90-130,15-35,yes,6,800-1700,Universal
+Arctic Liquid Freezer II 240,Arctic,SVO (240mm),LGA1700/1200/AM5/AM4,250,240,mid-range,60-90,0.3,no,6,200-1700,Universal
+EK-AIO Basic 240,EKWB,SVO (240mm),LGA1700/1200/AM5/AM4,260,240,mid-range,100-140,25-37,no,5,500-2200,Universal
+ASUS ROG RYUO III 240 ARGB,ASUS,SVO (240mm),LGA1700/1200/AM5/AM4,260,240,high-end,150-200,17-37,yes,6,800-2000,Universal
+DeepCool LT720,DeepCool,SVO (360mm),LGA1851/1700/1200/AM5/AM4,300,360,high-end,120-160,15-32,yes,6,500-2250,Universal
+NZXT Kraken Elite 360,NZXT,SVO (360mm),LGA1700/1200/AM5/AM4,300,360,high-end,200-280,21-38,yes,6,500-2000,Universal
+Corsair iCUE H150i ELITE CAPELLIX XT,Corsair,SVO (360mm),LGA1700/1200/AM5/AM4,300,360,high-end,180-250,10-37,yes,5,400-2400,Universal
+Phanteks Glacier One 360MPH,Phanteks,SVO (360mm),LGA1700/1200/AM5/AM4,300,360,high-end,150-200,16-31,yes,5,500-1900,Universal
+Arctic Freezer 34 eSports,Arctic,Air,LGA1700/1200/AM5/AM4,180,157,budget,30-45,22.5,no,6,200-2100,Universal
+be quiet! Shadow Rock 3,be quiet!,Air,LGA1700/1200/AM5/AM4,190,163,mid-range,50-70,19.4,no,3,1400,Universal
+Cooler Master Hyper 212 RGB Black Edition,Cooler Master,Air,LGA1700/1200/AM5/AM4,150,152,mid-range,40-60,8-31,yes,6,650-2000,Universal
+Thermalright Peerless Assassin 120 SE,Thermalright,Air,LGA1700/1200/AM5/AM4,220,155,mid-range,35-50,15-33,no,6,800-1550,Universal
+ID-COOLING ZOOMFLOW 240X ARGB,ID-COOLING,SVO (240mm),LGA1700/1200/AM5/AM4,250,240,mid-range,60-90,25-38,yes,3,800-2000,Universal
+Corsair H100i RGB PRO XT,Corsair,SVO (240mm),LGA1700/1200/AM5/AM4,250,240,mid-range,100-140,10-37,yes,5,400-2400,Universal
+NZXT Kraken X53,NZXT,SVO (240mm),LGA1700/1200/AM5/AM4,250,240,mid-range,110-150,21-36,yes,6,500-2000,Universal
+Fractal Design Celsius+ S24 Prisma,Fractal Design,SVO (240mm),LGA1700/1200/AM5/AM4,250,240,mid-range,100-140,19-37,yes,5,500-1800,Universal
+Deepcool CASTLE 280EX,DeepCool,SVO (280mm),LGA1700/1200/AM5/AM4,280,280,high-end,100-140,17.8-32,yes,3,500-1800,Universal
+ASUS ROG STRIX LC 280,ASUS,SVO (280mm),LGA1700/1200/AM5/AM4,280,280,high-end,130-180,17-37,yes,6,800-2000,Universal
+MSI MAG CORELIQUID 360R V2,MSI,SVO (360mm),LGA1700/1200/AM5/AM4,300,360,high-end,130-180,15-33,yes,5,500-2000,Universal
+Thermaltake Water 3.0 360 ARGB Sync,Thermaltake,SVO (360mm),LGA1700/1200/AM5/AM4,300,360,high-end,120-170,15-32,yes,5,500-1500,Universal
+Intel Stock Cooler LGA1700,Intel,Air,LGA1700,130,65,budget,15-25,25-35,no,4,800-2000,Intel Push-Pin
+AMD Wraith Stealth,AMD,Air,AM5/AM4,100,54,budget,20-30,22,no,4,1300-2700,AMD Clip
+AMD Wraith Spire,AMD,Air,AM5/AM4,120,71,budget,25-35,26,no,4,900-2000,AMD Clip
+AMD Wraith Prism,AMD,Air,AM5/AM4,140,71,budget,35-45,39,yes,4,1300-2750,AMD Clip
+Cooler Master Hyper 212 LED,Cooler Master,Air,LGA1700/1200/AM5/AM4,150,158,budget,30-45,8-31,yes,6,600-2000,Universal
+Arctic Alpine 11 GT Rev.2,Arctic,Air,LGA1155/1150/1151,100,75,budget,15-25,0.3,no,4,500-2000,Intel Push-Pin
+Arctic Alpine 12 LP,Arctic,Air,LGA1200/1700,100,27,budget,15-25,0.3,no,4,500-2000,Intel Push-Pin
+Arctic Alpine AM4,Arctic,Air,AM4,100,38,budget,15-25,0.3,no,4,500-2000,AMD Clip
+SilverStone Argon AR01-V3,SilverStone,Air,LGA1700/1200/AM5/AM4,130,46,budget,20-30,16-23,no,4,800-3000,Low Profile
+SilverStone Nitrogon NT06-PRO V2,SilverStone,Air,LGA1700/1200/AM5/AM4,220,83,mid-range,40-60,12-29,no,4,800-2500,Low Profile
+Thermalright AXP90-X47,Thermalright,Air,LGA1700/1200/AM5/AM4,185,47,mid-range,30-45,13-26,no,4,500-2500,Low Profile
+Cryorig C7 Cu,CRYORIG,Air,LGA1700/1200/AM5/AM4,190,47,mid-range,35-50,12-25,no,4,600-2500,Low Profile
+Noctua NH-L9i chromax.black,Noctua,Air,LGA1700/1200,160,37,mid-range,40-55,16.5,no,6,600-2500,Low Profile
+Noctua NH-L9a-AM4 chromax.black,Noctua,Air,AM4,165,37,mid-range,40-55,16.5,no,6,600-2500,Low Profile
+Zalman CNPS2X,Zalman,Air,LGA1700/1200/AM5/AM4,150,27,budget,20-30,17-28,no,3,1000-2000,Low Profile
+ID-COOLING IS-30,ID-COOLING,Air,LGA1700/1200/AM5/AM4,140,30,budget,15-25,10-17,no,3,600-2200,Low Profile
+Thermalright AXP90-X36,Thermalright,Air,LGA1700/1200/AM5/AM4,160,36,budget,25-35,13-26,no,4,500-2500,Low Profile
+be quiet! Shadow Rock LP,be quiet!,Air,LGA1700/1200/AM5/AM4,165,75,mid-range,40-55,12.9,no,3,1400,Low Profile
+Scythe Big Shuriken 3,Scythe,Air,LGA1700/1200/AM5/AM4,190,69,mid-range,35-50,15.3,no,6,300-1200,Low Profile
+Cooler Master MasterAir G200P,Cooler Master,Air,LGA1700/1200/AM5/AM4,150,39,budget,20-30,18-31,yes,6,650-2000,Low Profile
+Phanteks PH-TC12LS,Phanteks,Air,LGA1700/1200/AM5/AM4,185,74,mid-range,40-60,19.1,no,5,300-1300,Low Profile
+Thermalright Assassin King 120,Thermalright,Air,LGA1700/1200/AM5/AM4,220,157,high-end,50-70,15-33,no,6,800-1550,Tower
+Thermalright Frost Commander 140,Thermalright,Air,LGA1700/1200/AM5/AM4,250,160,high-end,60-80,15-32,no,6,500-1600,Tower
+Zalman CNPS17X,Zalman,Air,LGA1700/1200/AM5/AM4,240,161,high-end,50-70,17-35,yes,5,500-1500,Tower
+SilverStone Heligon HE02-V2,SilverStone,Air,LGA1700/1200/AM5/AM4,220,165,high-end,60-80,14-24,no,4,800-1500,Tower
+Cryorig H7 Quad Lumi,CRYORIG,Air,LGA1700/1200/AM5/AM4,200,145,mid-range,40-60,25,yes,4,300-1300,Tower
+Cooler Master MasterAir MA624 Stealth,Cooler Master,Air,LGA1700/1200/AM5/AM4,240,165,high-end,60-80,6-30,no,6,650-2000,Tower
+Xigmatek Tyr SD1262,Xigmatek,Air,LGA1700/1200/AM5/AM4,190,158,mid-range,35-50,18-32,no,4,800-1800,Tower
+Thermaltake UX200 ARGB,Thermaltake,Air,LGA1700/1200/AM5/AM4,180,159,mid-range,30-45,15-28,yes,5,500-2000,Tower
+Enermax ETS-T50 AXE ARGB,Enermax,Air,LGA1700/1200/AM5/AM4,210,161,mid-range,40-60,14-34,yes,5,500-1600,Tower
+Deepcool GAMMAXX 400 V2,DeepCool,Air,LGA1700/1200/AM5/AM4,155,155,budget,25-35,17.8-32,no,3,500-1800,Tower
+ARCTIC Freezer i13 X,Arctic,Air,LGA1700/1200,120,96,budget,20-30,0.3,no,6,200-1350,Tower
+ARCTIC Freezer A13 X,Arctic,Air,AM4,120,96,budget,20-30,0.3,no,6,200-1350,Tower
+Cooler Master T20,Cooler Master,Air,LGA1700/1200/AM5/AM4,130,76,budget,15-25,18-31,no,6,650-2000,Tower
+SilverStone KR03,SilverStone,Air,LGA1700/1200/AM5/AM4,150,145,budget,25-35,16-31,no,4,800-2500,Tower
+Zalman CNPS10X Performa,Zalman,Air,LGA1700/1200/AM5/AM4,160,158,budget,30-45,20-32,no,3,1000-2000,Tower
+Thermalright Silver Soul 135,Thermalright,Air,LGA1851/1700/1200/AM5/AM4,240,135,mid-range,35-50,15-32,no,6,800-1600,Universal
+Scythe Mugen 6,Scythe,Air,LGA1700/1200/AM5/AM4,240,154,mid-range,45-60,25.8,no,6,300-1500,Universal
+DeepCool AK500,DeepCool,Air,LGA1851/1700/1200/AM5/AM4,240,158,mid-range,45-60,15-31.5,no,6,500-1850,Universal
+Cooler Master Hyper 622 Halo,Cooler Master,Air,LGA1700/1200/AM5/AM4,250,157,mid-range,50-70,8-27,yes,6,650-2050,Universal
+be quiet! Shadow Rock Elite,be quiet!,Air,LGA1700/1200/AM5/AM4,220,159,mid-range,50-65,11.5-25.5,no,3,300-1400,Universal
+Noctua NH-U12A chromax.black,Noctua,Air,LGA1700/1200/AM5/AM4,200,158,high-end,110-130,22.6,no,6,450-2000,SecuFirm2
+Jonsbo HX6250D,Jonsbo,Air,LGA1700/1200/AM5/AM4,250,162,high-end,50-70,18-35,no,3,700-1800,Universal
+PCCooler G6,PCCooler,Air,LGA1700/1200/AM5/AM4,250,156,mid-range,40-60,18-36,yes,3,800-1800,Universal
+ARCTIC Freezer 36 A-RGB,Arctic,Air,LGA1851/1700/AM5/AM4,250,159,mid-range,35-50,0.35,yes,6,200-1800,Universal
+Zalman CNPS9X Performa ARGB,Zalman,Air,LGA1700/1200/AM5/AM4,180,157,budget,25-40,17-34,yes,3,700-1800,Universal
+SilverStone HYD120 ARGB,SilverStone,Air,LGA1700/1200/AM5/AM4,240,153,mid-range,40-55,0-30.5,yes,3,0-1850,Universal
+Enermax ETS-F40-FS ARGB,Enermax,Air,LGA1700/1200/AM5/AM4,200,156,mid-range,35-50,15-27,yes,5,300-1200,Universal
+Thermaltake ToughAir 510,Thermaltake,Air,LGA1700/1200/AM5/AM4,180,159,mid-range,40-55,23.6,no,5,500-2000,Universal
+Cougar Forza 85,Cougar,Air,LGA1700/1200/AM5/AM4,230,160,mid-range,50-65,16-33,no,3,600-2000,Universal
+Antec C400,Antec,Air,LGA1700/1200/AM5/AM4,150,155,budget,25-40,20-34.5,yes,3,800-1900,Universal
+Raijintek TISIS,Raijintek,Air,LGA1700/1200/AM5/AM4,250,168,high-end,60-80,17-25,no,2,600-1400,Universal
+CRYORIG R5,CRYORIG,Air,LGA1700/1200/AM5/AM4,200,162,high-end,70-90,15-25,no,6,700-1300,Universal
+Phanteks PH-TC14PE,Phanteks,Air,LGA1700/1200/AM5/AM4,250,160,high-end,75-95,19,no,5,600-1200,Universal
+Gelid SIROCCO,Gelid,Air,LGA1700/1200/AM5/AM4,200,165,mid-range,45-60,15-28,yes,3,500-1600,Universal
+Thermalright Frost Spirit 140,Thermalright,Air,LGA1700/1200/AM5/AM4,270,158,high-end,45-60,15-33,no,6,800-1550,Universal
+Noctua NH-L12S,Noctua,Air (Low Profile),LGA1700/1200/AM5/AM4,170,70,mid-range,55-70,23.9,no,6,450-1850,SecuFirm2
+be quiet! Pure Rock LP,be quiet!,Air (Low Profile),LGA1700/1200/AM5/AM4,100,45,mid-range,40-55,30.2,no,3,2500,Universal
+Scythe Shuriken 2,Scythe,Air (Low Profile),LGA1700/1200/AM5/AM4,130,58,mid-range,35-50,24.9,no,6,300-1800,Universal
+Thermalright AXP120-X67,Thermalright,Air (Low Profile),LGA1700/1200/AM5/AM4,200,67,mid-range,30-45,26,no,6,800-1850,Universal
+ID-COOLING IS-55 ARGB,ID-COOLING,Air (Low Profile),LGA1700/1200/AM5/AM4,150,55,budget,25-40,15-35,yes,3,500-2000,Universal
+CRYORIG C1,CRYORIG,Air (Low Profile),LGA1700/1200/AM5/AM4,140,74,mid-range,50-65,20-24,no,6,700-1300,Universal
+Silverstone Argon AR11,Silverstone,Air (Low Profile),LGA1700/1200,95,47,budget,20-35,28.3,no,3,3000,Universal
+Jonsbo HP-400S,Jonsbo,Air (Low Profile),LGA1700/1200/AM4,140,36,budget,20-30,18-33,no,2,800-2500,Universal
+Corsair iCUE LINK H170i LCD,Corsair,SVO (420mm),LGA1700/1200/AM5/AM4,300+,high-end,300-400,10-37,yes,6,400-2000,Universal
+Arctic Liquid Freezer III 420 A-RGB,Arctic,SVO (420mm),LGA1851/1700/AM5,300+,high-end,120-160,0.4,yes,6,200-1800,Universal
+Thermaltake ToughLiquid 420 EX Pro ARGB,Thermaltake,SVO (420mm),LGA1700/1200/AM5/AM4,300+,high-end,180-250,34.7,yes,5,500-2000,Universal
+Lian Li Galahad II Trinity Performance 360,Lian Li,SVO (360mm),LGA1700/1200/AM5/AM4,300,high-end,140-180,30,yes,6,1000-3000,Universal
+ASUS ROG RYUJIN III 360 ARGB,ASUS,SVO (360mm),LGA1700/1200/AM5/AM4,300,high-end,280-350,29.7,yes,6,600-2200,Universal
+Gigabyte AORUS WATERFORCE X II 360,Gigabyte,SVO (360mm),LGA1700/1200/AM5/AM4,300,high-end,200-280,15-35,yes,5,800-2400,Universal
+EK-Nucleus AIO CR360 Lux D-RGB,EKWB,SVO (360mm),LGA1700/1200/AM5/AM4,300,high-end,150-200,34,yes,5,550-2300,Universal
+Phanteks Glacier One T30 Gen2,Phanteks,SVO (240mm),LGA1700/1200/AM5/AM4,280,mid-range,140-180,11-39,no,5,0-3000,Universal
+be quiet! Silent Loop 2 280mm,be quiet!,SVO (280mm),LGA1700/1200/AM5/AM4,280,high-end,130-160,16-36,no,3,1600,Universal
+Fractal Design Lumen S28 v2,Fractal Design,SVO (280mm),LGA1700/1200/AM5/AM4,280,mid-range,100-140,10-35.5,yes,5,500-2000,Universal
+Zalman Alpha36,Zalman,SVO (360mm),LGA1700/1200/AM5/AM4,300,mid-range,100-140,17-36,yes,3,500-1800,Universal
+Silverstone IceMyst 360,Silverstone,SVO (360mm),LGA1700/1200/AM5/AM4,300,mid-range,120-160,16-35,yes,3,600-2200,Universal
+Enermax LIQMAXFLO 360,Enermax,SVO (360mm),LGA1700/1200/AM5/AM4,300,mid-range,90-130,14-29,yes,5,500-1800,Universal
+Cougar Poseidon GT360,Cougar,SVO (360mm),LGA1700/1200/AM5/AM4,300,mid-range,110-150,17-35,yes,3,600-2000,Universal
+ID-COOLING DASHFLOW 240 BASIC,ID-COOLING,SVO (240mm),LGA1700/1200/AM5/AM4,250,budget,50-70,18-35,no,3,700-1800,Universal
+Jonsbo TG-240,Jonsbo,SVO (240mm),LGA1700/1200/AM5/AM4,250,budget,60-80,18-32,yes,2,700-1800,Universal
+PCCooler GI-CL360 ARGB,PCCooler,SVO (360mm),LGA1700/1200/AM5/AM4,300,mid-range,80-120,18-35,yes,3,800-1800,Universal
+Valkyrie Dragonfang 360,Valkyrie,SVO (360mm),LGA1700/1200/AM5/AM4,300,high-end,150-200,15-32,yes,5,800-2150,Universal
+Alphacool Eisbaer Pro Aurora 360,Alphacool,SVO (360mm),LGA1700/TR4/AM5/AM4,300+,high-end,180-250,28,yes,3,800-2000,Expandable
+Lian Li Galahad II LCD 280,Lian Li,SVO (280mm),LGA1700/1200/AM5/AM4,280,high-end,180-240,27,yes,6,800-2450,Universal

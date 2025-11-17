@@ -1,0 +1,712 @@
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Builder Azerbaijan - Kompyuter Konfiqurasyonu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    primary: '#2563eb',
+                    secondary: '#64748b',
+                    success: '#16a34a',
+                    warning: '#ea580c',
+                    error: '#dc2626'
+                },
+                fontFamily: {
+                    'inter': ['Inter', 'system-ui', 'sans-serif']
+                }
+            }
+        }
+    };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="font-inter bg-slate-50 text-slate-900">
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-primary">
+                            <i class="fas fa-desktop mr-2"></i>PC Builder AZ
+                        </h1>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <span class="text-sm text-slate-600">Son yeniləmə: <span id="lastUpdate">14:32</span></span>
+                    <div class="flex items-center text-success">
+                        <div class="w-2 h-2 bg-success rounded-full mr-2 animate-pulse"></div>
+                        <span class="text-sm font-medium">Qiymətlər canlı</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="grid grid-cols-1 xl:grid-cols-4 gap-8">
+            <!-- Main Content -->
+            <div class="xl:col-span-3 space-y-8">
+                <!-- CPU Section -->
+                <!-- @COMPONENT: ComponentSelector [type: "CPU", title: "Prosessor (CPU)"] -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+                    <div class="p-6 border-b border-slate-200">
+                        <div class="flex items-center justify-between">
+                            <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                                <i class="fas fa-microchip text-primary mr-3"></i>
+                                Prosessor (CPU)
+                            </h2>
+                            <div class="flex items-center space-x-3">
+                                <button class="text-sm text-primary hover:text-blue-700 font-medium">
+                                    Hamısını göstər
+                                </button>
+                                <div class="flex items-center text-success">
+                                    <i class="fas fa-check-circle mr-1"></i>
+                                    <span class="text-sm font-medium">Uyğun</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Price Range Filter -->
+                        <div class="mt-4 flex items-center space-x-4">
+                            <span class="text-sm font-medium text-slate-700">Qiymət aralığı:</span>
+                            <div class="flex items-center space-x-2">
+                                <input type="range" min="100" max="2000" value="100" class="w-32 h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer">
+                                <span class="text-sm text-slate-600 whitespace-nowrap">100 ₼ - 2000 ₼</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid gap-4">
+                            <!-- Selected CPU -->
+                            <div class="border-2 border-primary bg-blue-50 rounded-lg p-4" data-mock="true">
+                                <div class="flex items-start justify-between">
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-slate-900">AMD Ryzen 7 7700X</h3>
+                                        <p class="text-sm text-slate-600 mt-1">8 nüvə, 16 thread, 4.5 GHz base, 5.4 GHz boost</p>
+                                        <div class="flex items-center space-x-4 mt-2">
+                                            <span class="text-sm text-slate-600">Soket: AM5</span>
+                                            <span class="text-sm text-slate-600">TDP: 105W</span>
+                                            <div class="flex items-center text-success">
+                                                <i class="fas fa-check-circle text-xs mr-1"></i>
+                                                <span class="text-xs font-medium">Stokda var</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right ml-4">
+                                        <div class="text-lg font-bold text-primary">580 ₼ - 650 ₼</div>
+                                        <button class="mt-2 text-sm text-slate-500 hover:text-slate-700">
+                                            <i class="fas fa-times"></i> Çıxart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Alternative CPUs -->
+                            <div class="border border-slate-200 rounded-lg p-4 hover:border-slate-300 cursor-pointer transition-colors" data-mock="true">
+                                <div class="flex items-start justify-between">
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-slate-900">Intel Core i7-13700K</h3>
+                                        <p class="text-sm text-slate-600 mt-1">16 nüvə (8P+8E), 24 thread, 3.4 GHz base, 5.4 GHz boost</p>
+                                        <div class="flex items-center space-x-4 mt-2">
+                                            <span class="text-sm text-slate-600">Soket: LGA1700</span>
+                                            <span class="text-sm text-slate-600">TDP: 125W</span>
+                                            <div class="flex items-center text-warning">
+                                                <i class="fas fa-exclamation-triangle text-xs mr-1"></i>
+                                                <span class="text-xs font-medium">Az stok</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right ml-4">
+                                        <div class="text-lg font-bold text-slate-700">720 ₼ - 810 ₼</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="border border-slate-200 rounded-lg p-4 hover:border-slate-300 cursor-pointer transition-colors" data-mock="true">
+                                <div class="flex items-start justify-between">
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-slate-900">AMD Ryzen 5 7600X</h3>
+                                        <p class="text-sm text-slate-600 mt-1">6 nüvə, 12 thread, 4.7 GHz base, 5.3 GHz boost</p>
+                                        <div class="flex items-center space-x-4 mt-2">
+                                            <span class="text-sm text-slate-600">Soket: AM5</span>
+                                            <span class="text-sm text-slate-600">TDP: 105W</span>
+                                            <div class="flex items-center text-success">
+                                                <i class="fas fa-check-circle text-xs mr-1"></i>
+                                                <span class="text-xs font-medium">Stokda var</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right ml-4">
+                                        <div class="text-lg font-bold text-slate-700">420 ₼ - 480 ₼</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- @END_COMPONENT: ComponentSelector -->
+
+                <!-- Motherboard Section -->
+                <!-- @COMPONENT: ComponentSelector [type: "Motherboard", title: "Ana Plata (Motherboard)"] -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+                    <div class="p-6 border-b border-slate-200">
+                        <div class="flex items-center justify-between">
+                            <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                                <i class="fas fa-memory text-primary mr-3"></i>
+                                Ana Plata (Motherboard)
+                            </h2>
+                            <div class="flex items-center space-x-3">
+                                <span class="text-sm text-slate-600">AM5 uyğun</span>
+                                <div class="flex items-center text-success">
+                                    <i class="fas fa-check-circle mr-1"></i>
+                                    <span class="text-sm font-medium">Uyğun</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid gap-4">
+                            <!-- Selected Motherboard -->
+                            <div class="border-2 border-primary bg-blue-50 rounded-lg p-4" data-mock="true">
+                                <div class="flex items-start justify-between">
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-slate-900">ASUS ROG STRIX B650-A Gaming</h3>
+                                        <p class="text-sm text-slate-600 mt-1">AM5, DDR5, PCIe 5.0, WiFi 6E</p>
+                                        <div class="flex items-center space-x-4 mt-2">
+                                            <span class="text-sm text-slate-600">Format: ATX</span>
+                                            <span class="text-sm text-slate-600">RAM: DDR5</span>
+                                            <div class="flex items-center text-success">
+                                                <i class="fas fa-check-circle text-xs mr-1"></i>
+                                                <span class="text-xs font-medium">Stokda var</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right ml-4">
+                                        <div class="text-lg font-bold text-primary">380 ₼ - 420 ₼</div>
+                                        <button class="mt-2 text-sm text-slate-500 hover:text-slate-700">
+                                            <i class="fas fa-times"></i> Çıxart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Alternative Motherboards -->
+                            <div class="border border-slate-200 rounded-lg p-4 hover:border-slate-300 cursor-pointer transition-colors" data-mock="true">
+                                <div class="flex items-start justify-between">
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-slate-900">MSI PRO B650-P WiFi</h3>
+                                        <p class="text-sm text-slate-600 mt-1">AM5, DDR5, PCIe 4.0, WiFi 6</p>
+                                        <div class="flex items-center space-x-4 mt-2">
+                                            <span class="text-sm text-slate-600">Format: ATX</span>
+                                            <span class="text-sm text-slate-600">RAM: DDR5</span>
+                                            <div class="flex items-center text-success">
+                                                <i class="fas fa-check-circle text-xs mr-1"></i>
+                                                <span class="text-xs font-medium">Stokda var</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right ml-4">
+                                        <div class="text-lg font-bold text-slate-700">280 ₼ - 320 ₼</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- @END_COMPONENT: ComponentSelector -->
+
+                <!-- RAM Section -->
+                <!-- @COMPONENT: ComponentSelector [type: "RAM", title: "Operativ Yaddaş (RAM)"] -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+                    <div class="p-6 border-b border-slate-200">
+                        <div class="flex items-center justify-between">
+                            <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                                <i class="fas fa-sim-card text-primary mr-3"></i>
+                                Operativ Yaddaş (RAM)
+                            </h2>
+                            <div class="flex items-center space-x-3">
+                                <span class="text-sm text-slate-600">DDR5 tələb olunur</span>
+                                <div class="flex items-center text-success">
+                                    <i class="fas fa-check-circle mr-1"></i>
+                                    <span class="text-sm font-medium">Uyğun</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid gap-4">
+                            <!-- Selected RAM -->
+                            <div class="border-2 border-primary bg-blue-50 rounded-lg p-4" data-mock="true">
+                                <div class="flex items-start justify-between">
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-slate-900">Corsair Vengeance DDR5-5600</h3>
+                                        <p class="text-sm text-slate-600 mt-1">32GB (2x16GB), 5600MHz, CL36</p>
+                                        <div class="flex items-center space-x-4 mt-2">
+                                            <span class="text-sm text-slate-600">Tip: DDR5</span>
+                                            <span class="text-sm text-slate-600">RGB: Yox</span>
+                                            <div class="flex items-center text-success">
+                                                <i class="fas fa-check-circle text-xs mr-1"></i>
+                                                <span class="text-xs font-medium">Stokda var</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right ml-4">
+                                        <div class="text-lg font-bold text-primary">290 ₼ - 340 ₼</div>
+                                        <button class="mt-2 text-sm text-slate-500 hover:text-slate-700">
+                                            <i class="fas fa-times"></i> Çıxart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- @END_COMPONENT: ComponentSelector -->
+
+                <!-- GPU Section -->
+                <!-- @COMPONENT: ComponentSelector [type: "GPU", title: "Video Karta (GPU)"] -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+                    <div class="p-6 border-b border-slate-200">
+                        <div class="flex items-center justify-between">
+                            <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                                <i class="fas fa-tv text-primary mr-3"></i>
+                                Video Karta (GPU)
+                            </h2>
+                            <div class="flex items-center space-x-3">
+                                <button class="text-sm text-primary hover:text-blue-700 font-medium">
+                                    Hamısını göstər
+                                </button>
+                                <div class="flex items-center text-warning">
+                                    <i class="fas fa-exclamation-triangle mr-1"></i>
+                                    <span class="text-sm font-medium">Ölçü yoxla</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid gap-4">
+                            <!-- Selected GPU -->
+                            <div class="border-2 border-primary bg-blue-50 rounded-lg p-4" data-mock="true">
+                                <div class="flex items-start justify-between">
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-slate-900">RTX 4070 Ti Super</h3>
+                                        <p class="text-sm text-slate-600 mt-1">16GB GDDR6X, 256-bit, 2610 MHz boost</p>
+                                        <div class="flex items-center space-x-4 mt-2">
+                                            <span class="text-sm text-slate-600">VRAM: 16GB</span>
+                                            <span class="text-sm text-slate-600">TDP: 285W</span>
+                                            <div class="flex items-center text-warning">
+                                                <i class="fas fa-exclamation-triangle text-xs mr-1"></i>
+                                                <span class="text-xs font-medium">Az stok</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right ml-4">
+                                        <div class="text-lg font-bold text-primary">1580 ₼ - 1750 ₼</div>
+                                        <button class="mt-2 text-sm text-slate-500 hover:text-slate-700">
+                                            <i class="fas fa-times"></i> Çıxart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Alternative GPUs -->
+                            <div class="border border-slate-200 rounded-lg p-4 hover:border-slate-300 cursor-pointer transition-colors" data-mock="true">
+                                <div class="flex items-start justify-between">
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-slate-900">RTX 4060 Ti</h3>
+                                        <p class="text-sm text-slate-600 mt-1">16GB GDDR6, 128-bit, 2540 MHz boost</p>
+                                        <div class="flex items-center space-x-4 mt-2">
+                                            <span class="text-sm text-slate-600">VRAM: 16GB</span>
+                                            <span class="text-sm text-slate-600">TDP: 165W</span>
+                                            <div class="flex items-center text-success">
+                                                <i class="fas fa-check-circle text-xs mr-1"></i>
+                                                <span class="text-xs font-medium">Stokda var</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right ml-4">
+                                        <div class="text-lg font-bold text-slate-700">950 ₼ - 1050 ₼</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- @END_COMPONENT: ComponentSelector -->
+
+                <!-- PSU Section -->
+                <!-- @COMPONENT: ComponentSelector [type: "PSU", title: "Qida Mənbəyi (PSU)"] -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+                    <div class="p-6 border-b border-slate-200">
+                        <div class="flex items-center justify-between">
+                            <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                                <i class="fas fa-plug text-primary mr-3"></i>
+                                Qida Mənbəyi (PSU)
+                            </h2>
+                            <div class="flex items-center space-x-3">
+                                <span class="text-sm text-slate-600">Min 750W tələb olunur</span>
+                                <div class="flex items-center text-success">
+                                    <i class="fas fa-check-circle mr-1"></i>
+                                    <span class="text-sm font-medium">Uyğun</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid gap-4">
+                            <!-- Selected PSU -->
+                            <div class="border-2 border-primary bg-blue-50 rounded-lg p-4" data-mock="true">
+                                <div class="flex items-start justify-between">
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-slate-900">Corsair RM850x (2021)</h3>
+                                        <p class="text-sm text-slate-600 mt-1">850W, 80+ Gold, Modulyar</p>
+                                        <div class="flex items-center space-x-4 mt-2">
+                                            <span class="text-sm text-slate-600">Sertifikat: 80+ Gold</span>
+                                            <span class="text-sm text-slate-600">Modulyar: Bəli</span>
+                                            <div class="flex items-center text-success">
+                                                <i class="fas fa-check-circle text-xs mr-1"></i>
+                                                <span class="text-xs font-medium">Stokda var</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right ml-4">
+                                        <div class="text-lg font-bold text-primary">220 ₼ - 260 ₼</div>
+                                        <button class="mt-2 text-sm text-slate-500 hover:text-slate-700">
+                                            <i class="fas fa-times"></i> Çıxart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- @END_COMPONENT: ComponentSelector -->
+
+                <!-- Storage Section -->
+                <!-- @COMPONENT: ComponentSelector [type: "Storage", title: "Yaddaş (Storage)"] -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+                    <div class="p-6 border-b border-slate-200">
+                        <div class="flex items-center justify-between">
+                            <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                                <i class="fas fa-hdd text-primary mr-3"></i>
+                                Yaddaş (Storage)
+                            </h2>
+                            <div class="flex items-center space-x-3">
+                                <button class="text-sm text-primary hover:text-blue-700 font-medium">
+                                    Əlavə et
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid gap-4">
+                            <!-- Selected Storage -->
+                            <div class="border-2 border-primary bg-blue-50 rounded-lg p-4" data-mock="true">
+                                <div class="flex items-start justify-between">
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-slate-900">Samsung 980 PRO</h3>
+                                        <p class="text-sm text-slate-600 mt-1">1TB NVMe M.2, 7000/5000 MB/s</p>
+                                        <div class="flex items-center space-x-4 mt-2">
+                                            <span class="text-sm text-slate-600">Interface: NVMe M.2</span>
+                                            <span class="text-sm text-slate-600">Cache: 1GB</span>
+                                            <div class="flex items-center text-success">
+                                                <i class="fas fa-check-circle text-xs mr-1"></i>
+                                                <span class="text-xs font-medium">Stokda var</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right ml-4">
+                                        <div class="text-lg font-bold text-primary">180 ₼ - 220 ₼</div>
+                                        <button class="mt-2 text-sm text-slate-500 hover:text-slate-700">
+                                            <i class="fas fa-times"></i> Çıxart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- @END_COMPONENT: ComponentSelector -->
+
+                <!-- Case Section -->
+                <!-- @COMPONENT: ComponentSelector [type: "Case", title: "Korpus (Case)"] -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+                    <div class="p-6 border-b border-slate-200">
+                        <div class="flex items-center justify-between">
+                            <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                                <i class="fas fa-cube text-primary mr-3"></i>
+                                Korpus (Case)
+                            </h2>
+                            <div class="flex items-center space-x-3">
+                                <span class="text-sm text-slate-600">ATX uyğun</span>
+                                <div class="flex items-center text-success">
+                                    <i class="fas fa-check-circle mr-1"></i>
+                                    <span class="text-sm font-medium">Uyğun</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid gap-4">
+                            <!-- Selected Case -->
+                            <div class="border-2 border-primary bg-blue-50 rounded-lg p-4" data-mock="true">
+                                <div class="flex items-start justify-between">
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-slate-900">Fractal Design Core 1000</h3>
+                                        <p class="text-sm text-slate-600 mt-1">Mid Tower, ATX dəstəyi, Tempered Glass</p>
+                                        <div class="flex items-center space-x-4 mt-2">
+                                            <span class="text-sm text-slate-600">Format: Mid Tower</span>
+                                            <span class="text-sm text-slate-600">Materiallar: Steel/Glass</span>
+                                            <div class="flex items-center text-success">
+                                                <i class="fas fa-check-circle text-xs mr-1"></i>
+                                                <span class="text-xs font-medium">Stokda var</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right ml-4">
+                                        <div class="text-lg font-bold text-primary">120 ₼ - 150 ₼</div>
+                                        <button class="mt-2 text-sm text-slate-500 hover:text-slate-700">
+                                            <i class="fas fa-times"></i> Çıxart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- @END_COMPONENT: ComponentSelector -->
+
+                <!-- Cooler Section -->
+                <!-- @COMPONENT: ComponentSelector [type: "Cooler", title: "Prosessor Soyuducusu"] -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+                    <div class="p-6 border-b border-slate-200">
+                        <div class="flex items-center justify-between">
+                            <h2 class="text-xl font-semibold text-slate-900 flex items-center">
+                                <i class="fas fa-fan text-primary mr-3"></i>
+                                Prosessor Soyuducusu
+                            </h2>
+                            <div class="flex items-center space-x-3">
+                                <span class="text-sm text-slate-600">AM5 uyğun</span>
+                                <div class="flex items-center text-success">
+                                    <i class="fas fa-check-circle mr-1"></i>
+                                    <span class="text-sm font-medium">Uyğun</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid gap-4">
+                            <!-- Selected Cooler -->
+                            <div class="border-2 border-primary bg-blue-50 rounded-lg p-4" data-mock="true">
+                                <div class="flex items-start justify-between">
+                                    <div class="flex-1">
+                                        <h3 class="font-semibold text-slate-900">Noctua NH-D15</h3>
+                                        <p class="text-sm text-slate-600 mt-1">Dual Tower, 2x140mm ventilyator</p>
+                                        <div class="flex items-center space-x-4 mt-2">
+                                            <span class="text-sm text-slate-600">Tip: Hava</span>
+                                            <span class="text-sm text-slate-600">Soket: AM5/LGA1700</span>
+                                            <div class="flex items-center text-success">
+                                                <i class="fas fa-check-circle text-xs mr-1"></i>
+                                                <span class="text-xs font-medium">Stokda var</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="text-right ml-4">
+                                        <div class="text-lg font-bold text-primary">180 ₼ - 220 ₼</div>
+                                        <button class="mt-2 text-sm text-slate-500 hover:text-slate-700">
+                                            <i class="fas fa-times"></i> Çıxart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- @END_COMPONENT: ComponentSelector -->
+            </div>
+
+            <!-- Sidebar -->
+            <div class="xl:col-span-1">
+                <div class="sticky top-24 space-y-6">
+                    <!-- Build Summary -->
+                    <!-- @COMPONENT: BuildSummary -->
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+                        <div class="p-6 border-b border-slate-200">
+                            <h3 class="text-lg font-semibold text-slate-900 flex items-center">
+                                <i class="fas fa-calculator text-primary mr-2"></i>
+                                Sborka xülasəsi
+                            </h3>
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <!-- Power Consumption -->
+                            <div class="bg-slate-50 rounded-lg p-4">
+                                <div class="flex items-center justify-between mb-2">
+                                    <span class="text-sm font-medium text-slate-700">Enerji istehlakı</span>
+                                    <span class="text-sm font-bold text-slate-900">645W</span>
+                                </div>
+                                <div class="w-full bg-slate-200 rounded-full h-2">
+                                    <div class="bg-success h-2 rounded-full" style="width: 76%"></div>
+                                </div>
+                                <p class="text-xs text-slate-600 mt-1">850W PSU-dan 76% istifadə</p>
+                            </div>
+
+                            <!-- Compatibility Status -->
+                            <div class="space-y-2">
+                                <div class="flex items-center text-success">
+                                    <i class="fas fa-check-circle mr-2"></i>
+                                    <span class="text-sm font-medium">Bütün komponentlər uyğun</span>
+                                </div>
+                                <div class="flex items-center text-success">
+                                    <i class="fas fa-check-circle mr-2"></i>
+                                    <span class="text-sm font-medium">PSU gücü kifayət edir</span>
+                                </div>
+                                <div class="flex items-center text-success">
+                                    <i class="fas fa-check-circle mr-2"></i>
+                                    <span class="text-sm font-medium">GPU korpusa sığır</span>
+                                </div>
+                            </div>
+
+                            <!-- Total Price -->
+                            <div class="border-t border-slate-200 pt-4">
+                                <div class="text-center">
+                                    <p class="text-sm text-slate-600 mb-1">Ümumi qiymət aralığı</p>
+                                    <p class="text-3xl font-bold text-primary">3950 ₼ - 4660 ₼</p>
+                                </div>
+                            </div>
+
+                            <!-- Order Button -->
+                            <button class="w-full bg-success hover:bg-green-700 text-white font-semibold py-4 px-6 rounded-lg transition-colors flex items-center justify-center space-x-2" data-event="click:handleWhatsAppOrder" data-implementation="Should open WhatsApp with order details">
+                                <i class="fab fa-whatsapp text-xl"></i>
+                                <span>WhatsApp ilə sifariş et</span>
+                            </button>
+                            
+                            <!-- Save Build -->
+                            <button class="w-full border-2 border-primary text-primary hover:bg-primary hover:text-white font-semibold py-3 px-6 rounded-lg transition-colors">
+                                <i class="fas fa-save mr-2"></i>
+                                Sborkani saxla
+                            </button>
+                        </div>
+                    </div>
+                    <!-- @END_COMPONENT: BuildSummary -->
+
+                    <!-- Recent Builds -->
+                    <!-- @COMPONENT: RecentBuilds -->
+                    <div class="bg-white rounded-xl shadow-sm border border-slate-200">
+                        <div class="p-6 border-b border-slate-200">
+                            <h3 class="text-lg font-semibold text-slate-900 flex items-center">
+                                <i class="fas fa-history text-primary mr-2"></i>
+                                Son sborkalar
+                            </h3>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <div class="cursor-pointer hover:bg-slate-50 p-3 rounded-lg transition-colors" data-mock="true">
+                                <div class="flex items-center justify-between">
+                                    <div>
+                                        <p class="font-medium text-sm text-slate-900">Oyun PC #1</p>
+                                        <p class="text-xs text-slate-600">RTX 4070 Ti + R7 7700X</p>
+                                    </div>
+                                    <p class="text-sm font-bold text-slate-700">4200 ₼</p>
+                                </div>
+                            </div>
+                            <div class="cursor-pointer hover:bg-slate-50 p-3 rounded-lg transition-colors" data-mock="true">
+                                <div class="flex items-center justify-between">
+                                    <div>
+                                        <p class="font-medium text-sm text-slate-900">Ofis PC</p>
+                                        <p class="text-xs text-slate-600">R5 7600 + İntegrasiya</p>
+                                    </div>
+                                    <p class="text-sm font-bold text-slate-700">1850 ₼</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- @END_COMPONENT: RecentBuilds -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <h3 class="text-xl font-bold text-primary mr-4">
+                        <i class="fas fa-desktop mr-2"></i>PC Builder AZ
+                    </h3>
+                    <p class="text-slate-600">Azərbaycanda ən yaxşı qiymətlərlə</p>
+                </div>
+                <div class="flex items-center space-x-6 text-sm text-slate-600">
+                    <span>Qiymətlər hər 15 dəqiqədə yenilənir</span>
+                    <span>•</span>
+                    <div class="flex items-center space-x-2">
+                        <i class="fab fa-whatsapp text-success"></i>
+                        <span>+994 70 287 77 97</span>
+                    </div>
+                    <span>•</span>
+                    <span>© 2025 PC Builder AZ</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    // TODO: Implement business logic, API calls, or state management
+    (function() {
+        // Update last update time
+        function updateTime() {
+            const now = new Date();
+            const timeString = now.getHours().toString().padStart(2, '0') + ':' + 
+                             now.getMinutes().toString().padStart(2, '0');
+            document.getElementById('lastUpdate').textContent = timeString;
+        }
+        
+        // Initialize
+        updateTime();
+        
+        // Update every minute for demo
+        setInterval(updateTime, 60000);
+        
+        // Component selection handlers
+        document.addEventListener('click', function(e) {
+            if (e.target.closest('.cursor-pointer')) {
+                // TODO: Handle component selection
+                console.log('Component selected');
+            }
+            
+            if (e.target.closest('[data-event*="handleWhatsAppOrder"]')) {
+                // TODO: Generate WhatsApp message with build details
+                const phoneNumber = '+994702877797';
+                const message = 'Salam! PC Builder AZ-dan sborka sifariş etmək istəyirəm. Ümumi qiymət: 3950 ₼ - 4660 ₼';
+                const whatsappURL = `https://wa.me/${phoneNumber.replace('+', '')}?text=${encodeURIComponent(message)}`;
+                window.open(whatsappURL, '_blank');
+            }
+        });
+        
+        // Price range filter handlers  
+        document.querySelectorAll('input[type="range"]').forEach(slider => {
+            slider.addEventListener('input', function() {
+                // TODO: Filter components by price range
+                console.log('Price filter updated:', this.value);
+            });
+        });
+        
+        // Simulated price updates every 15 minutes (demo: every 30 seconds)
+        function simulatePriceUpdate() {
+            // TODO: Fetch updated prices from API
+            console.log('Price update simulation');
+            updateTime();
+        }
+        
+        // setInterval(simulatePriceUpdate, 30000); // Demo interval
+    })();
+    </script>
+</body>
+</html>

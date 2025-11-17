@@ -1,0 +1,192 @@
+model,brand,wattage,efficiency,form_factor,tier,modular,cables_included,warranty_years,80plus_cert,active_pfc,ocp_protection,ovp_protection,fan_size_mm,fan_type
+Deepcool PF350,Deepcool,350,80+ Standard,ATX,budget,no,Basic Set,3,Standard,yes,yes,yes,120,Sleeve Bearing
+be quiet! SYSTEM POWER 10 450W,be quiet!,450,80+ Bronze,ATX,budget,no,Standard Set,3,Bronze,yes,yes,yes,120,Rifle Bearing
+FSP PNR PRO 500W,FSP,500,80+ Standard,ATX,budget,no,Basic Set,3,Standard,yes,yes,yes,120,Sleeve Bearing
+Cougar VTE X2 650,Cougar,650,80+ Bronze,ATX,budget,no,Standard Set,3,Bronze,yes,yes,yes,120,HDB Bearing
+Zalman GigaMax 750W,Zalman,750,80+ Bronze,ATX,mid-range,no,Standard Set,5,Bronze,yes,yes,yes,140,FDB Bearing
+Deepcool PQ750M,Deepcool,750,80+ Gold,ATX,mid-range,semi,Modular Cables,5,Gold,yes,yes,yes,120,FDB Bearing
+be quiet! PURE POWER 12 M 850W,be quiet!,850,80+ Gold,ATX,mid-range,semi,Modular Cables,5,Gold,yes,yes,yes,120,FDB Bearing
+MSI MPG A850G,MSI,850,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,140,FDB Bearing
+Corsair RM850e,Corsair,850,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,135,Magnetic Levitation
+Super Flower Leadex Platinum 1000W,Super Flower,1000,80+ Platinum,ATX,high-end,full,Full Modular,7,Platinum,yes,yes,yes,140,FDB Bearing
+ASUS ROG THOR 1200W Platinum II,ASUS,1200,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,135,Axial Tech
+be quiet! DARK POWER PRO 12 1500W,be quiet!,1500,80+ Titanium,ATX,high-end,full,Full Modular,5,Titanium,yes,yes,yes,135,SilentWings 3
+Chieftec GPS-400A8,Chieftec,400,80+ Standard,ATX,budget,no,Basic Set,2,Standard,yes,yes,yes,120,Sleeve Bearing
+Thermaltake Smart BX1 450W,Thermaltake,450,80+ Bronze,ATX,budget,no,Standard Set,5,Bronze,yes,yes,yes,120,Rifle Bearing
+EVGA BR 450W,EVGA,450,80+ Bronze,ATX,budget,no,Standard Set,3,Bronze,yes,yes,yes,120,Sleeve Bearing
+Aerocool VX Plus 500,Aerocool,500,80+ Standard,ATX,budget,no,Basic Set,3,Standard,yes,yes,yes,120,Sleeve Bearing
+Chieftec GPS-500A8,Chieftec,500,80+ Standard,ATX,budget,no,Basic Set,2,Standard,yes,yes,yes,120,Sleeve Bearing
+FSP Hyper K 600,FSP,600,80+ Standard,ATX,budget,no,Standard Set,3,Standard,yes,yes,yes,120,Sleeve Bearing
+Cooler Master MWE Bronze V2 550W,Cooler Master,550,80+ Bronze,ATX,budget,no,Standard Set,5,Bronze,yes,yes,yes,120,HDB Bearing
+EVGA BR 600W,EVGA,600,80+ Bronze,ATX,budget,no,Standard Set,3,Bronze,yes,yes,yes,120,Sleeve Bearing
+Thermaltake Smart BM2 550W,Thermaltake,550,80+ Bronze,SFX,budget,semi,SFX Cables,5,Bronze,yes,yes,yes,92,FDB Bearing
+be quiet! Pure Power 11 500W,be quiet!,500,80+ Gold,ATX,budget,no,Standard Set,3,Gold,yes,yes,yes,120,Pure Wings 2
+Seasonic Focus GX-550,Seasonic,550,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,120,FDB Bearing
+Corsair CV550,Corsair,550,80+ Bronze,ATX,budget,no,Standard Set,3,Bronze,yes,yes,yes,120,Rifle Bearing
+EVGA SuperNOVA 550 GT,EVGA,550,80+ Gold,ATX,mid-range,full,Full Modular,7,Gold,yes,yes,yes,130,FDB Bearing
+Thermaltake Toughpower GF1 PE 650W,Thermaltake,650,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,140,Rifle Bearing
+FSP Dagger Pro 650W,FSP,650,80+ Gold,SFX,mid-range,full,SFX Modular,5,Gold,yes,yes,yes,92,FDB Bearing
+Corsair RM650,Corsair,650,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,135,Magnetic Levitation
+be quiet! Straight Power 11 650W,be quiet!,650,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,135,SilentWings 3
+Seasonic Focus PX-650,Seasonic,650,80+ Platinum,ATX,mid-range,full,Full Modular,10,Platinum,yes,yes,yes,120,FDB Bearing
+EVGA SuperNOVA 650 P6,EVGA,650,80+ Platinum,ATX,mid-range,full,Full Modular,10,Platinum,yes,yes,yes,130,FDB Bearing
+Cooler Master V650 SFX Gold,Cooler Master,650,80+ Gold,SFX,mid-range,full,SFX Modular,10,Gold,yes,yes,yes,92,FDB Bearing
+NZXT C650,NZXT,650,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,120,FDB Bearing
+MSI MPG A650G,MSI,650,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,120,FDB Bearing
+Thermaltake Toughpower Grand RGB 750W,Thermaltake,750,80+ Gold,ATX,mid-range,semi,Semi Modular,7,Gold,yes,yes,yes,140,Riing 14 RGB
+Corsair RM750e,Corsair,750,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,135,Magnetic Levitation
+be quiet! Dark Power Pro 12 750W,be quiet!,750,80+ Titanium,ATX,high-end,full,Full Modular,5,Titanium,yes,yes,yes,135,SilentWings 3
+Seasonic Prime TX-700,Seasonic,700,80+ Titanium,ATX,high-end,full,Full Modular,12,Titanium,yes,yes,yes,120,FDB Bearing
+EVGA SuperNOVA 750 P6,EVGA,750,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,130,FDB Bearing
+FSP Hydro PTM PRO 750W,FSP,750,80+ Platinum,ATX,high-end,full,Full Modular,5,Platinum,yes,yes,yes,135,FDB Bearing
+Cooler Master MWE Gold V2 750W,Cooler Master,750,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,120,HDB Bearing
+ASUS ROG STRIX 750W Gold,ASUS,750,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,135,Axial Tech
+Thermaltake Toughpower iRGB PLUS 850W,Thermaltake,850,80+ Platinum,ATX,high-end,full,Full Modular,7,Platinum,yes,yes,yes,140,Riing Plus RGB
+Corsair HX850,Corsair,850,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,140,Magnetic Levitation
+Seasonic Prime PX-850,Seasonic,850,80+ Platinum,ATX,high-end,full,Full Modular,12,Platinum,yes,yes,yes,135,FDB Bearing
+EVGA SuperNOVA 850 G6,EVGA,850,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,135,FDB Bearing
+be quiet! Dark Power 13 850W,be quiet!,850,80+ Titanium,ATX,high-end,full,Full Modular,5,Titanium,yes,yes,yes,135,SilentWings 4
+FSP Hydro G PRO 850W,FSP,850,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,135,FDB Bearing
+Cooler Master V850 SFX Gold,Cooler Master,850,80+ Gold,SFX,high-end,full,SFX Modular,10,Gold,yes,yes,yes,92,FDB Bearing
+NZXT C850,NZXT,850,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,120,FDB Bearing
+Super Flower Leadex III Gold 850W,Super Flower,850,80+ Gold,ATX,mid-range,full,Full Modular,7,Gold,yes,yes,yes,135,FDB Bearing
+MSI MEG Ai1000P,MSI,1000,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,140,AI Fan Control
+Thermaltake Toughpower PF3 1000W,Thermaltake,1000,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,140,Riing Trio RGB
+Corsair AX1000,Corsair,1000,80+ Titanium,ATX,high-end,full,Full Modular,10,Titanium,yes,yes,yes,140,Magnetic Levitation
+Seasonic Prime TX-1000,Seasonic,1000,80+ Titanium,ATX,high-end,full,Full Modular,12,Titanium,yes,yes,yes,135,FDB Bearing
+EVGA SuperNOVA 1000 T2,EVGA,1000,80+ Titanium,ATX,high-end,full,Full Modular,10,Titanium,yes,yes,yes,140,FDB Bearing
+be quiet! Dark Power Pro 13 1000W,be quiet!,1000,80+ Titanium,ATX,high-end,full,Full Modular,5,Titanium,yes,yes,yes,135,SilentWings 4
+FSP Hydro PTM PRO 1000W,FSP,1000,80+ Platinum,ATX,high-end,full,Full Modular,5,Platinum,yes,yes,yes,140,FDB Bearing
+Super Flower Leadex Platinum SE 1000W,Super Flower,1000,80+ Platinum,ATX,high-end,full,Full Modular,7,Platinum,yes,yes,yes,140,FDB Bearing
+ASUS ROG THOR 1000W Platinum,ASUS,1000,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,135,Axial Tech
+Cooler Master MWE Gold V2 1050W,Cooler Master,1050,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,140,HDB Bearing
+Thermaltake Toughpower Grand RGB 1200W,Thermaltake,1200,80+ Gold,ATX,high-end,semi,Semi Modular,7,Gold,yes,yes,yes,140,Riing 14 RGB
+Corsair AX1200i,Corsair,1200,80+ Platinum,ATX,high-end,full,Full Modular,7,Platinum,yes,yes,yes,140,Corsair Link
+Seasonic Prime PX-1300,Seasonic,1300,80+ Platinum,ATX,high-end,full,Full Modular,12,Platinum,yes,yes,yes,135,FDB Bearing
+EVGA SuperNOVA 1300 G2,EVGA,1300,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,140,FDB Bearing
+Super Flower Leadex Titanium 1600W,Super Flower,1600,80+ Titanium,ATX,high-end,full,Full Modular,7,Titanium,yes,yes,yes,140,FDB Bearing
+EVGA 450 BR,EVGA,450,80+ Bronze,ATX,budget,non,Non Modular,3,Bronze,no,no,yes,120,Sleeve Bearing
+Corsair CV450,Corsair,450,80+ Bronze,ATX,budget,non,Non Modular,5,Bronze,no,no,yes,120,Rifle Bearing
+Thermaltake Smart 500W,Thermaltake,500,80+ White,ATX,budget,non,Non Modular,2,Standard,no,no,yes,120,Sleeve Bearing
+Cooler Master MWE 500 Bronze V2,Cooler Master,500,80+ Bronze,ATX,budget,non,Non Modular,5,Bronze,no,no,yes,120,HDB Bearing
+Be Quiet! System Power 9 500W,Be Quiet!,500,80+ Bronze,ATX,budget,non,Non Modular,3,Bronze,no,no,yes,120,Rifle Bearing
+FSP Hydro K 500W,FSP,500,80+ Bronze,ATX,budget,non,Non Modular,3,Bronze,no,no,yes,120,HDB Bearing
+EVGA 500 W1,EVGA,500,80+ White,ATX,budget,non,Non Modular,3,Standard,no,no,yes,120,Sleeve Bearing
+Thermaltake Smart BX1 550W,Thermaltake,550,80+ White,ATX,budget,non,Non Modular,5,Standard,no,no,yes,120,Sleeve Bearing
+Be Quiet! System Power 9 600W,Be Quiet!,600,80+ Bronze,ATX,mid-range,non,Non Modular,3,Bronze,no,no,yes,120,Rifle Bearing
+EVGA 600 BR,EVGA,600,80+ Bronze,ATX,mid-range,non,Non Modular,3,Bronze,no,no,yes,120,Sleeve Bearing
+Corsair CV650,Corsair,650,80+ Bronze,ATX,mid-range,non,Non Modular,5,Bronze,no,no,yes,120,Rifle Bearing
+Thermaltake Smart BX1 650W,Thermaltake,650,80+ White,ATX,mid-range,non,Non Modular,5,Standard,no,no,yes,120,Sleeve Bearing
+FSP Hydro K 650W,FSP,650,80+ Bronze,ATX,mid-range,non,Non Modular,3,Bronze,no,no,yes,120,HDB Bearing
+Cooler Master MWE 650 Bronze V2,Cooler Master,650,80+ Bronze,ATX,mid-range,non,Non Modular,5,Bronze,no,no,yes,120,HDB Bearing
+EVGA 700 BR,EVGA,700,80+ Bronze,ATX,mid-range,non,Non Modular,5,Bronze,no,no,yes,120,Sleeve Bearing
+Be Quiet! System Power 9 700W,Be Quiet!,700,80+ Bronze,ATX,mid-range,non,Non Modular,3,Bronze,no,no,yes,120,Rifle Bearing
+Corsair CV750,Corsair,750,80+ Bronze,ATX,mid-range,non,Non Modular,5,Bronze,no,no,yes,120,Rifle Bearing
+Thermaltake Smart BX1 750W,Thermaltake,750,80+ White,ATX,mid-range,non,Non Modular,5,Standard,no,no,yes,120,Sleeve Bearing
+Corsair RM550x,Corsair,550,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,120,Magnetic Levitation
+EVGA SuperNOVA 550 G5,EVGA,550,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,130,FDB Bearing
+Be Quiet! Pure Power 11 600W,Be Quiet!,600,80+ Gold,ATX,mid-range,semi,Semi Modular,5,Gold,yes,yes,yes,120,SilentWings 3
+Corsair RM650x,Corsair,650,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,120,Magnetic Levitation
+EVGA SuperNOVA 650 G5,EVGA,650,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,130,FDB Bearing
+Seasonic Focus GX-650,Sea Sonic,650,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,120,FDB Bearing
+Be Quiet! Pure Power 11 700W,Be Quiet!,700,80+ Gold,ATX,mid-range,semi,Semi Modular,5,Gold,yes,yes,yes,120,SilentWings 3
+Corsair RM750x,Corsair,750,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,120,Magnetic Levitation
+EVGA SuperNOVA 750 G5,EVGA,750,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,130,FDB Bearing
+Seasonic Focus GX-750,Sea Sonic,750,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,120,FDB Bearing
+Be Quiet! Dark Power Pro 11 850W,Be Quiet!,850,80+ Gold,ATX,high-end,semi,Semi Modular,5,Gold,yes,yes,yes,135,SilentWings 3
+Corsair RM850x,Corsair,850,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,140,Magnetic Levitation
+EVGA SuperNOVA 850 G5,EVGA,850,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,130,FDB Bearing
+Seasonic Focus GX-850,Sea Sonic,850,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,120,FDB Bearing
+Corsair HX1000,Corsair,1000,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,140,Magnetic Levitation
+EVGA SuperNOVA 1000 P2,EVGA,1000,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,140,FDB Bearing
+Be Quiet! Dark Power Pro 12 1000W,Be Quiet!,1000,80+ Titanium,ATX,high-end,full,Full Modular,5,Titanium,yes,yes,yes,135,SilentWings 4
+EVGA SuperNOVA 1200 P2,EVGA,1200,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,140,FDB Bearing
+Be Quiet! Dark Power Pro 12 1200W,Be Quiet!,1200,80+ Titanium,ATX,high-end,full,Full Modular,5,Titanium,yes,yes,yes,135,SilentWings 4
+Seasonic Prime TX-1300,Sea Sonic,1300,80+ Titanium,ATX,high-end,full,Full Modular,12,Titanium,yes,yes,yes,120,FDB Bearing
+Corsair AX1600i,Corsair,1600,80+ Titanium,ATX,high-end,full,Full Modular,7,Titanium,yes,yes,yes,140,Corsair Link
+EVGA SuperNOVA 1600 T2,EVGA,1600,80+ Titanium,ATX,high-end,full,Full Modular,10,Titanium,yes,yes,yes,140,FDB Bearing
+Cooler Master G500,Cooler Master,500,80+ Bronze,ATX,budget,no,Standard Set,5,Bronze,yes,yes,yes,120,Sleeve Bearing
+Thermaltake Smart BM1 500W,Thermaltake,500,80+ Bronze,ATX,budget,semi,Semi Modular,5,Bronze,yes,yes,yes,140,Rifle Bearing
+SilverStone Strider Essential 500W,SilverStone,500,80+ Standard,ATX,budget,no,Standard Set,3,Standard,yes,yes,yes,120,Sleeve Bearing
+Antec VP500P Plus,Antec,500,80+ Standard,ATX,budget,no,Standard Set,3,Standard,yes,yes,yes,120,Sleeve Bearing
+XPG PYLON 550,XPG,550,80+ Bronze,ATX,budget,no,Standard Set,3,Bronze,yes,yes,yes,120,FDB Bearing
+Gigabyte P550B,Gigabyte,550,80+ Bronze,ATX,budget,no,Standard Set,3,Bronze,yes,yes,yes,120,Hydraulic Bearing
+Chieftec Polaris 550W,Chieftec,550,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,120,FDB Bearing
+MSI MAG A550BN,MSI,550,80+ Bronze,ATX,budget,no,Standard Set,5,Bronze,yes,yes,yes,120,Sleeve Bearing
+Aerocool Aero Bronze 600W,Aerocool,600,80+ Bronze,ATX,budget,no,Standard Set,3,Bronze,yes,yes,yes,120,HDB Bearing
+Silverstone DA650 Gold,SilverStone,650,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,120,FDB Bearing
+Antec NeoECO Gold Zen 600W,Antec,600,80+ Gold,ATX,mid-range,no,Standard Set,5,Gold,yes,yes,yes,120,Sleeve Bearing
+Gigabyte P650B,Gigabyte,650,80+ Bronze,ATX,budget,no,Standard Set,3,Bronze,yes,yes,yes,120,Hydraulic Bearing
+Lian Li SP750,Lian Li,750,80+ Gold,SFX,high-end,full,SFX Modular,5,Gold,yes,yes,yes,92,HDB Bearing
+XPG CORE REACTOR 650W,XPG,650,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,120,FDB Bearing
+Phanteks AMP 650W,Phanteks,650,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,120,FDB Bearing
+Chieftec Proton 750W,Chieftec,750,80+ Bronze,ATX,mid-range,semi,Semi Modular,3,Bronze,yes,yes,yes,140,Sleeve Bearing
+Cougar GEX 750,Cougar,750,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,120,HDB Bearing
+Antec High Current Gamer Gold 750W,Antec,750,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,120,FDB Bearing
+MSI MPG A750GF,MSI,750,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,140,FDB Bearing
+Silverstone SX750,SilverStone,750,80+ Platinum,SFX,high-end,full,SFX Modular,5,Platinum,yes,yes,yes,92,FDB Bearing
+Gigabyte UD750GM,Gigabyte,750,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,120,Hydraulic Bearing
+Thermaltake Toughpower SFX 750W Gold,Thermaltake,750,80+ Gold,SFX,high-end,full,SFX Modular,7,Gold,yes,yes,yes,92,FDB Bearing
+Lian Li SP850,Lian Li,850,80+ Gold,SFX,high-end,full,SFX Modular,5,Gold,yes,yes,yes,92,HDB Bearing
+DeepCool PX850G,DeepCool,850,80+ Gold,ATX,high-end,full,Full Modular (ATX 3.0),10,Gold,yes,yes,yes,135,FDB Bearing
+MSI MAG A850GL PCIE5,MSI,850,80+ Gold,ATX,high-end,full,Full Modular (ATX 3.0),7,Gold,yes,yes,yes,120,FDB Bearing
+Gigabyte UD850GM PG5,Gigabyte,850,80+ Gold,ATX,high-end,full,Full Modular (ATX 3.0),5,Gold,yes,yes,yes,120,Hydraulic Bearing
+XPG CYBERCORE 1000,XPG,1000,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,120,Nidec GentleTyphoon
+Phanteks Revolt X 1000W,Phanteks,1000,80+ Platinum,ATX,high-end,full,Full Modular (Dual System),12,Platinum,yes,yes,yes,135,FDB Bearing
+Antec SIGNATURE 1000 Titanium,Antec,1000,80+ Titanium,ATX,high-end,full,Full Modular,10,Titanium,yes,yes,yes,135,FDB Bearing
+Thermaltake Toughpower GF3 1000W,Thermaltake,1000,80+ Gold,ATX,high-end,full,Full Modular (ATX 3.0),10,Gold,yes,yes,yes,135,FDB Bearing
+Silverstone HELA 1200R Platinum,SilverStone,1200,80+ Platinum,ATX,high-end,full,Full Modular (ATX 3.0),5,Platinum,yes,yes,yes,135,FDB Bearing
+DeepCool PX1000G,DeepCool,1000,80+ Gold,ATX,high-end,full,Full Modular (ATX 3.0),10,Gold,yes,yes,yes,135,FDB Bearing
+Montech TITAN GOLD 1000W,Montech,1000,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,135,FDB Bearing
+Cooler Master XG850 Plus Platinum,Cooler Master,850,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,135,FDB Bearing
+ASUS ROG LOKI SFX-L 850W Platinum,ASUS,850,80+ Platinum,SFX-L,high-end,full,Full Modular,10,Platinum,yes,yes,yes,120,Axial Tech
+Fractal Design Ion+ 2 Platinum 860W,Fractal Design,860,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,140,FDB Bearing
+Seasonic VERTEX GX-1000,Seasonic,1000,80+ Gold,ATX,high-end,full,Full Modular (ATX 3.0),10,Gold,yes,yes,yes,135,FDB Bearing
+Corsair SF850L,Corsair,850,80+ Gold,SFX-L,high-end,full,Full Modular,7,Gold,yes,yes,yes,120,Rifle Bearing
+be quiet! STRAIGHT POWER 12 1200W,be quiet!,1200,80+ Platinum,ATX,high-end,full,Full Modular (ATX 3.0),10,Platinum,yes,yes,yes,135,SilentWings
+MSI MEG Ai1300P PCIE5,MSI,1300,80+ Platinum,ATX,high-end,full,Full Modular (ATX 3.0),10,Platinum,yes,yes,yes,120,FDB Bearing
+Thermaltake Toughpower PF1 1050W,Thermaltake,1050,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,140,Riing Duo RGB
+Gigabyte AORUS P1200W,Gigabyte,1200,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,140,Double Ball Bearing
+Fractal Design Ion Gold 750W,Fractal Design,750,80+ Gold,ATX,mid-range,full,Full Modular,7,Gold,yes,yes,yes,140,Sleeve Bearing
+XPG PYLON 750,XPG,750,80+ Bronze,ATX,budget,no,Standard Set,3,Bronze,yes,yes,yes,120,FDB Bearing
+Cougar Auric 750W,Cougar,750,80+ Gold,ATX,mid-range,full,Full Modular,7,Gold,yes,yes,yes,135,HDB Bearing
+Zalman TeraMax 1000W,Zalman,1000,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,120,FDB Bearing
+Chieftec PowerPlay Gold 750W,Chieftec,750,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,140,FDB Bearing
+Aerocool LUX 750W,Aerocool,750,80+ Bronze,ATX,budget,no,Standard Set,3,Bronze,yes,yes,yes,120,Sleeve Bearing
+Montech Century 850W,Montech,850,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,120,FDB Bearing
+Silverstone VIVA 650 Bronze,SilverStone,650,80+ Bronze,ATX,budget,no,Standard Set,3,Bronze,yes,yes,yes,120,Sleeve Bearing
+ADATA XPG Kyber 750W,ADATA,750,80+ Gold,ATX,mid-range,no,Standard Set,5,Gold,yes,yes,yes,120,FDB Bearing
+Lian Li PE-750,Lian Li,750,80+ Platinum,SFX-L,high-end,full,SFX Modular,7,Platinum,yes,yes,yes,120,Double Ball Bearing
+FSP Hydro GSM Lite PRO 750W,FSP,750,80+ Gold,ATX,mid-range,semi,Semi Modular,5,Gold,yes,yes,yes,120,HDB Bearing
+Cooler Master V1300 Platinum,Cooler Master,1300,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,135,HDB Bearing
+1stPlayer Steampunk 750W,1stPlayer,750,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,140,FDB Bearing
+Abkoncore Tenergy 850W,Abkoncore,850,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,135,FDB Bearing
+Enermax Revolution D.F. 850W,Enermax,850,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,135,Twister Bearing
+Gamemax RGB-850,Gamemax,850,80+ Gold,ATX,mid-range,semi,Semi Modular,5,Gold,yes,yes,yes,140,Hydraulic Bearing
+Gamdias KRATOS P1A-750G,Gamdias,750,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,120,Hydraulic Bearing
+InWin P85 850W,InWin,850,80+ Gold,ATX,high-end,full,Full Modular,5,Gold,yes,yes,yes,135,FDB Bearing
+Kolink Enclave 700W,Kolink,700,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,120,Rifle Bearing
+Phanteks Revolt PRO 1000W,Phanteks,1000,80+ Gold,ATX,high-end,full,Full Modular,12,Gold,yes,yes,yes,135,FDB Bearing
+Raidmax Vortex RX-800AE-V,Raidmax,800,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,135,FDB Bearing
+Rosewill LEPTON 700,Rosewill,700,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,135,FDB Bearing
+Sharkoon SilentStorm Cool Zero 850W,Sharkoon,850,80+ Gold,ATX,high-end,full,Full Modular,3,Gold,yes,yes,yes,135,FDB Bearing
+Silverstone ET700-MG,SilverStone,700,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,135,Sleeve Bearing
+Xigmatek Minotaur 850W,Xigmatek,850,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,120,FDB Bearing
+ASUS ROG Strix 1000W Gold Aura Edition,ASUS,1000,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,135,Axial Tech
+Corsair RMe Series RM1000e,Corsair,1000,80+ Gold,ATX,high-end,full,Full Modular,7,Gold,yes,yes,yes,120,Rifle Bearing
+Fractal Design Anima ION 650W,Fractal Design,650,80+ Gold,ATX,mid-range,full,Full Modular,10,Gold,yes,yes,yes,140,FDB Bearing
+Seasonic Prime Fanless TX-700,Seasonic,700,80+ Titanium,ATX,high-end,full,Full Modular,12,Titanium,yes,yes,yes,0,Fanless
+Super Flower Leadex VII Pro 1000W,Super Flower,1000,80+ Platinum,ATX,high-end,full,Full Modular (ATX 3.0),10,Platinum,yes,yes,yes,140,FDB Bearing
+Enermax Revolution ATX 3.0 1200W,Enermax,1200,80+ Gold,ATX,high-end,full,Full Modular (ATX 3.0),10,Gold,yes,yes,yes,135,Twister Bearing
+Montech Century Gold 650W,Montech,650,80+ Gold,ATX,mid-range,full,Full Modular,5,Gold,yes,yes,yes,120,FDB Bearing
+Lian Li SP850 White,Lian Li,850,80+ Gold,SFX,high-end,full,SFX Modular,5,Gold,yes,yes,yes,92,HDB Bearing
+Thermaltake Toughpower GF A3 850W,Thermaltake,850,80+ Gold,ATX,high-end,full,Full Modular (ATX 3.0),10,Gold,yes,yes,yes,120,FDB Bearing
+be quiet! SFX L Power 600W,be quiet!,600,80+ Gold,SFX-L,mid-range,full,SFX Modular,3,Gold,yes,yes,yes,120,Sleeve Bearing
+DeepCool PN850M,DeepCool,850,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,120,FDB Bearing
+FSP Hydro Ti PRO 1000W,FSP,1000,80+ Titanium,ATX,high-end,full,Full Modular (ATX 3.0),10,Titanium,yes,yes,yes,135,FDB Bearing
+EVGA SuperNOVA 1600 G+,EVGA,1600,80+ Gold,ATX,high-end,full,Full Modular,10,Gold,yes,yes,yes,135,FDB Bearing
+Cooler Master M2000 Platinum,Cooler Master,2000,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,135,FDB Bearing
+Chieftec Polaris Pro 1300W,Chieftec,1300,80+ Platinum,ATX,high-end,full,Full Modular,5,Platinum,yes,yes,yes,135,FDB Bearing
+ADATA XPG Core Reactor II 1200W,ADATA,1200,80+ Platinum,ATX,high-end,full,Full Modular (ATX 3.0),10,Platinum,yes,yes,yes,135,FDB Bearing
+Zalman ZM1200-EBTII,Zalman,1200,80+ Gold,ATX,high-end,full,Full Modular,7,Gold,yes,yes,yes,135,FDB Bearing
+Cougar Polar 1200W,Cougar,1200,80+ Platinum,ATX,high-end,full,Full Modular,10,Platinum,yes,yes,yes,135,HDB Bearing

@@ -1,0 +1,280 @@
+model,brand,chip_series,vram_gb,vram_type,memory_freq_mhz,tdp_w,length_mm,weight_g,tier,features,cooling_type,power_connectors,boost_clock_mhz,memory_bus_width,ray_tracing,dlss_fsr
+Palit GeForce RTX 3050 StormX,Palit,RTX 3050,8,GDDR6,14000,130,170,450,budget,Single Fan,Air,1x 8-pin,1777,128-bit,Yes,DLSS 2
+Zotac Gaming GeForce RTX 3050 SOLO,Zotac,RTX 3050,8,GDDR6,14000,130,162,400,budget,Single Fan,Air,1x 8-pin,1777,128-bit,Yes,DLSS 2
+MSI GeForce RTX 3060 Ventus 2X 8G,MSI,RTX 3060,8,GDDR6,15000,170,235,675,budget,,Air,1x 8-pin,1777,128-bit,Yes,DLSS 2
+ASUS DUAL GeForce RTX 3060 V2 OC,ASUS,RTX 3060,12,GDDR6,15000,170,200,550,budget,,Air,1x 8-pin,1837,192-bit,Yes,DLSS 2
+Gigabyte GeForce RTX 3060 OC Low Profile,Gigabyte,RTX 3060,12,GDDR6,15000,170,182,500,budget,Low Profile,Air,1x 8-pin,1807,192-bit,Yes,DLSS 2
+Gigabyte GeForce RTX 3060 Ti GAMING OC,Gigabyte,RTX 3060 Ti,8,GDDR6,14000,220,282,950,mid-range,,Air,1x 8-pin,1695,256-bit,Yes,DLSS 2
+Zotac Gaming GeForce RTX 3060 Ti Twin Edge,Zotac,RTX 3060 Ti,8,GDDR6,14000,200,222,650,mid-range,,Air,1x 8-pin,1665,256-bit,Yes,DLSS 2
+ASUS TUF Gaming GeForce RTX 3070 V2 OC,ASUS,RTX 3070,8,GDDR6,14000,220,300,1100,mid-range,,Air,1x 8-pin,1815,256-bit,Yes,DLSS 2
+MSI GeForce RTX 3070 SUPRIM X,MSI,RTX 3070,8,GDDR6,14000,280,335,1895,mid-range,,Air,2x 8-pin,1830,256-bit,Yes,DLSS 2
+Zotac Gaming GeForce RTX 3070 Ti AMP Holo,Zotac,RTX 3070 Ti,8,GDDR6X,19000,290,317,1200,mid-range,,Air,2x 8-pin,1770,256-bit,Yes,DLSS 2
+Colorful iGame GeForce RTX 3080 Advanced OC 10G,Colorful,RTX 3080,10,GDDR6X,19000,320,316,1400,high-end,,Air,2x 8-pin,1800,320-bit,Yes,DLSS 2
+Gigabyte AORUS GeForce RTX 3080 MASTER 12G,Gigabyte,RTX 3080,12,GDDR6X,19000,370,319,1650,high-end,,Air,3x 8-pin,1845,384-bit,Yes,DLSS 2
+MSI GeForce RTX 3080 Ti SUPRIM X,MSI,RTX 3080 Ti,12,GDDR6X,19000,400,336,1905,high-end,,Air,3x 8-pin,1830,384-bit,Yes,DLSS 2
+ASUS ROG STRIX LC GeForce RTX 3080 Ti,ASUS,RTX 3080 Ti,12,GDDR6X,19000,350,293,1300,high-end,Liquid Cooled,AIO,2x 8-pin,1890,384-bit,Yes,DLSS 2
+PNY GeForce RTX 3090 XLR8 Gaming,PNY,RTX 3090,24,GDDR6X,19500,350,317,1500,high-end,,Air,2x 8-pin,1695,384-bit,Yes,DLSS 2
+Gigabyte AORUS GeForce RTX 3090 XTREME WATERFORCE,Gigabyte,RTX 3090,24,GDDR6X,19500,350,319,1800,high-end,Liquid Cooled,AIO,3x 8-pin,1890,384-bit,Yes,DLSS 2
+ASUS ROG STRIX GeForce RTX 3090 Ti OC,ASUS,RTX 3090 Ti,24,GDDR6X,21000,480,326,2900,high-end,,Air,3x 8-pin,1950,384-bit,Yes,DLSS 2
+MSI GeForce RTX 4060 VENTUS 2X,MSI,RTX 4060,8,GDDR6,17000,115,199,546,mid-range,,Air,1x 8-pin,2460,128-bit,Yes,DLSS 3
+Palit GeForce RTX 4060 StormX,Palit,RTX 4060,8,GDDR6,17000,115,170,420,mid-range,Single Fan,Air,1x 8-pin,2460,128-bit,Yes,DLSS 3
+Gigabyte GeForce RTX 4060 Ti GAMING OC,Gigabyte,RTX 4060 Ti,8,GDDR6,18000,160,281,800,mid-range,,Air,1x 8-pin,2565,128-bit,Yes,DLSS 3
+ASUS ProArt GeForce RTX 4060 Ti,ASUS,RTX 4060 Ti,16,GDDR6,18000,165,300,900,mid-range,,Air,1x 8-pin,2535,128-bit,Yes,DLSS 3
+Palit GeForce RTX 4070 Dual,Palit,RTX 4070,12,GDDR6X,21000,200,269,750,mid-range,,Air,1x 8-pin,2475,192-bit,Yes,DLSS 3
+ASUS TUF Gaming GeForce RTX 4070 Super,ASUS,RTX 4070 Super,12,GDDR6X,21000,220,301,1300,high-end,,Air,1x 8-pin,2565,192-bit,Yes,DLSS 3
+Zotac Gaming GeForce RTX 4070 Ti AMP AIRO,Zotac,RTX 4070 Ti,12,GDDR6X,21000,285,307,1150,high-end,,Air,2x 8-pin,2610,192-bit,Yes,DLSS 3
+MSI GeForce RTX 4070 Ti Super GAMING X SLIM,MSI,RTX 4070 Ti Super,16,GDDR6X,21000,285,307,1094,high-end,,Air,2x 8-pin,2655,256-bit,Yes,DLSS 3
+Gigabyte GeForce RTX 4080 GAMING OC,Gigabyte,RTX 4080,16,GDDR6X,22400,320,342,1800,high-end,,Air,3x 8-pin,2520,256-bit,Yes,DLSS 3
+ASUS ROG STRIX GeForce RTX 4080 Super,ASUS,RTX 4080 Super,16,GDDR6X,23000,320,358,2380,high-end,,Air,3x 8-pin,2565,256-bit,Yes,DLSS 3
+Colorful iGame GeForce RTX 4090 Vulcan OC-V,Colorful,RTX 4090,24,GDDR6X,21000,480,348,2535,high-end,,Air,3x 8-pin,2520,384-bit,Yes,DLSS 3
+MSI GeForce RTX 4090 SUPRIM LIQUID X,MSI,RTX 4090,24,GDDR6X,21000,480,280,1730,high-end,Liquid Cooled,AIO,3x 8-pin,2610,384-bit,Yes,DLSS 3
+ASRock Arc A380 Challenger ITX,ASRock,Arc A380,6,GDDR6,15500,75,190,350,budget,Single Fan,Air,None,2000,96-bit,Yes,XeSS
+Intel Arc A580 ORC OC,Intel,Arc A580,8,GDDR6,16000,185,222,700,budget,,Air,1x 8-pin,2000,256-bit,Yes,XeSS
+ASRock Arc A750 Challenger,ASRock,Arc A750,8,GDDR6,16000,225,271,900,mid-range,,Air,2x 8-pin,2200,256-bit,Yes,XeSS
+Intel Arc A770 Limited Edition 8GB,Intel,Arc A770,8,GDDR6,16000,225,267,950,mid-range,,Air,2x 8-pin,2100,256-bit,Yes,XeSS
+Intel Arc A770 Limited Edition 16GB,Intel,Arc A770,16,GDDR6,17500,225,267,1068,mid-range,,Air,2x 8-pin,2100,256-bit,Yes,XeSS
+ASRock Radeon RX 6600 Challenger D,ASRock,RX 6600,8,GDDR6,14000,132,269,662,budget,,Air,1x 8-pin,2491,128-bit,Yes,FSR 2
+Sapphire PULSE Radeon RX 6600,Sapphire,RX 6600,8,GDDR6,14000,132,193,500,budget,,Air,1x 8-pin,2491,128-bit,Yes,FSR 2
+PowerColor Fighter Radeon RX 6600,PowerColor,RX 6600,8,GDDR6,14000,132,200,550,budget,,Air,1x 8-pin,2491,128-bit,Yes,FSR 2
+Sapphire PULSE Radeon RX 6600 XT,Sapphire,RX 6600 XT,8,GDDR6,16000,160,240,614,mid-range,,Air,1x 8-pin,2589,128-bit,Yes,FSR 2
+PowerColor Fighter Radeon RX 6700 XT,PowerColor,RX 6700 XT,12,GDDR6,16000,230,228,800,mid-range,,Air,2x 8-pin,2581,192-bit,Yes,FSR 2
+XFX SPEEDSTER QICK 319 Radeon RX 6750 XT,XFX,RX 6750 XT,12,GDDR6,18000,250,323,1100,mid-range,,Air,2x 8-pin,2618,192-bit,Yes,FSR 2
+XFX SPEEDSTER SWFT 319 Radeon RX 6800,XFX,RX 6800,16,GDDR6,16000,250,340,1200,mid-range,,Air,2x 8-pin,2105,256-bit,Yes,FSR 2
+Gigabyte Radeon RX 6800 XT GAMING OC,Gigabyte,RX 6800 XT,16,GDDR6,16000,300,286,1300,high-end,,Air,2x 8-pin,2250,256-bit,Yes,FSR 2
+Sapphire NITRO+ Radeon RX 6950 XT,Sapphire,RX 6950 XT,16,GDDR6,18000,335,320,1500,high-end,,Air,3x 8-pin,2310,256-bit,Yes,FSR 2
+ASRock Radeon RX 7600 Challenger OC,ASRock,RX 7600,8,GDDR6,18000,165,269,700,mid-range,,Air,1x 8-pin,2655,128-bit,Yes,FSR 3
+PowerColor Red Devil Radeon RX 7600 XT,PowerColor,RX 7600 XT,16,GDDR6,18000,190,268,890,mid-range,,Air,1x 8-pin,2755,128-bit,Yes,FSR 3
+Sapphire PULSE Radeon RX 7700 XT,Sapphire,RX 7700 XT,12,GDDR6,18000,245,267,920,mid-range,,Air,2x 8-pin,2544,192-bit,Yes,FSR 3
+XFX SPEEDSTER MERC310 Radeon RX 7800 XT,XFX,RX 7800 XT,16,GDDR6,19500,263,324,1365,high-end,,Air,2x 8-pin,2430,256-bit,Yes,FSR 3
+ASUS TUF Gaming Radeon RX 7900 GRE OC,ASUS,RX 7900 GRE,16,GDDR6,18000,260,348,1950,high-end,,Air,2x 8-pin,2245,256-bit,Yes,FSR 3
+MSI Gaming X Radeon RX 7900 XT,MSI,RX 7900 XT,20,GDDR6,20000,300,325,1750,high-end,,Air,2x 8-pin,2394,320-bit,Yes,FSR 3
+Sapphire NITRO+ Radeon RX 7900 XTX,Sapphire,RX 7900 XTX,24,GDDR6,20000,355,310,1900,high-end,,Air,3x 8-pin,2500,384-bit,Yes,FSR 3
+NVIDIA GeForce GTX 1650,NVIDIA,GTX 1650,4,GDDR5,8000,75,145,290,budget,Single Fan,Air,None,1665,128-bit,No,None
+ASUS Phoenix GeForce GTX 1650 OC,ASUS,GTX 1650,4,GDDR5,8000,75,190,456,budget,Single Fan,Air,None,1695,128-bit,No,None
+MSI GeForce GTX 1660 VENTUS XS,MSI,GTX 1660,6,GDDR5,8000,120,180,515,budget,,Air,1x 8-pin,1830,192-bit,No,None
+Gigabyte GeForce GTX 1660 Super OC,Gigabyte,GTX 1660 Super,6,GDDR6,14000,125,225,600,budget,,Air,1x 8-pin,1830,192-bit,No,None
+EVGA GeForce GTX 1660 Ti SC Ultra,EVGA,GTX 1660 Ti,6,GDDR6,12000,120,229,635,budget,,Air,1x 8-pin,1875,192-bit,No,None
+Zotac Gaming GeForce RTX 2060,Zotac,RTX 2060,6,GDDR6,14000,160,173,570,budget,,Air,1x 8-pin,1680,192-bit,Yes,DLSS 1
+ASUS DUAL GeForce RTX 2060 MINI,ASUS,RTX 2060,12,GDDR6,14000,170,192,630,budget,Compact,Air,1x 8-pin,1695,192-bit,Yes,DLSS 1
+MSI GeForce RTX 2070 ARMOR,MSI,RTX 2070,8,GDDR6,14000,175,247,800,mid-range,,Air,1x 8-pin,1725,256-bit,Yes,DLSS 1
+Gigabyte GeForce RTX 2080 WINDFORCE OC,Gigabyte,RTX 2080,8,GDDR6,14000,215,280,1100,mid-range,,Air,2x 8-pin,1800,256-bit,Yes,DLSS 1
+ASUS ROG STRIX GeForce RTX 2080 Ti,ASUS,RTX 2080 Ti,11,GDDR6,14000,250,300,1395,high-end,,Air,2x 8-pin,1755,352-bit,Yes,DLSS 1
+Palit GeForce RTX 3050 Dual,Palit,RTX 3050,8,GDDR6,14000,130,235,650,budget,,Air,1x 8-pin,1777,128-bit,Yes,DLSS 2
+Gigabyte GeForce RTX 3050 Eagle OC,Gigabyte,RTX 3050,8,GDDR6,14000,130,192,515,budget,,Air,1x 8-pin,1807,128-bit,Yes,DLSS 2
+MSI GeForce RTX 3060 GAMING X,MSI,RTX 3060,12,GDDR6,15000,170,279,950,budget,,Air,1x 8-pin,1837,192-bit,Yes,DLSS 2
+ASUS TUF Gaming GeForce RTX 3060 Ti V2 OC,ASUS,RTX 3060 Ti,8,GDDR6,14000,200,300,1100,mid-range,,Air,1x 8-pin,1695,256-bit,Yes,DLSS 2
+EVGA GeForce RTX 3070 XC3 Black Gaming,EVGA,RTX 3070,8,GDDR6,14000,220,285,1040,mid-range,,Air,2x 8-pin,1755,256-bit,Yes,DLSS 2
+Palit GeForce RTX 3080 GamingPro,Palit,RTX 3080,10,GDDR6X,19000,320,323,1520,high-end,,Air,2x 8-pin,1710,320-bit,Yes,DLSS 2
+ASUS TUF Gaming GeForce RTX 3090,ASUS,RTX 3090,24,GDDR6X,19500,350,299,1180,high-end,,Air,2x 8-pin,1695,384-bit,Yes,DLSS 2
+MSI GeForce RTX 4050,MSI,RTX 4050,6,GDDR6,16000,115,180,520,budget,Single Fan,Air,1x 8-pin,2370,96-bit,Yes,DLSS 3
+Palit GeForce RTX 4060 Dual OC,Palit,RTX 4060,8,GDDR6,17000,115,269,750,mid-range,,Air,1x 8-pin,2490,128-bit,Yes,DLSS 3
+ASUS DUAL GeForce RTX 4060 Ti OC,ASUS,RTX 4060 Ti,16,GDDR6,18000,165,267,950,mid-range,,Air,1x 8-pin,2565,128-bit,Yes,DLSS 3
+Gigabyte GeForce RTX 4070 AERO OC,Gigabyte,RTX 4070,12,GDDR6X,21000,200,261,705,mid-range,,Air,1x 8-pin,2505,192-bit,Yes,DLSS 3
+MSI GeForce RTX 4070 Super VENTUS 2X,MSI,RTX 4070 Super,12,GDDR6X,21000,220,245,700,high-end,,Air,1x 8-pin,2565,192-bit,Yes,DLSS 3
+ASUS ProArt GeForce RTX 4080,ASUS,RTX 4080,16,GDDR6X,22400,320,321,1740,high-end,,Air,3x 8-pin,2505,256-bit,Yes,DLSS 3
+Gigabyte AORUS GeForce RTX 4090 MASTER,Gigabyte,RTX 4090,24,GDDR6X,21000,450,356,2580,high-end,,Air,3x 8-pin,2520,384-bit,Yes,DLSS 3
+Intel Arc A310,Intel,Arc A310,4,GDDR6,15500,75,168,200,budget,Low Profile,Air,None,1750,64-bit,Yes,XeSS
+ASRock Arc A380 Low Profile,ASRock,Arc A380,6,GDDR6,15500,75,168,200,budget,Low Profile,Air,None,2000,96-bit,Yes,XeSS
+Intel Arc A750 Limited Edition,Intel,Arc A750,8,GDDR6,16000,225,267,1068,mid-range,,Air,2x 8-pin,2200,256-bit,Yes,XeSS
+PowerColor Hellhound Radeon RX 7800 XT,PowerColor,RX 7800 XT,16,GDDR6,19500,263,322,1200,high-end,,Air,2x 8-pin,2430,256-bit,Yes,FSR 3
+XFX SPEEDSTER MERC 310 Radeon RX 7900 XT,XFX,RX 7900 XT,20,GDDR6,20000,315,344,1400,high-end,,Air,3x 8-pin,2394,320-bit,Yes,FSR 3
+Sapphire NITRO+ Radeon RX 7900 XTX Vapor-X,Sapphire,RX 7900 XTX,24,GDDR6,20000,420,320,1916,high-end,,Air,3x 8-pin,2500,384-bit,Yes,FSR 3
+MSI GeForce GTX 1050 Ti AERO ITX 4G OC,MSI,GTX 1050 Ti,4,GDDR5,7000,75,170,449,budget,Single Fan,Air,None,1493,128-bit,No,None
+Gigabyte GeForce GTX 1650 SUPER OC 4G,Gigabyte,GTX 1650 Super,4,GDDR6,12000,100,242,515,budget,,Air,1x 6-pin,1785,128-bit,No,None
+EVGA GeForce GTX 1660 Super SC Ultra Gaming,EVGA,GTX 1660 Super,6,GDDR6,14000,125,267,771,budget,,Air,1x 8-pin,1785,192-bit,No,None
+ASUS TUF Gaming GeForce GTX 1660 Ti OC,ASUS,GTX 1660 Ti,6,GDDR6,12000,120,229,635,budget,,Air,1x 8-pin,1815,192-bit,No,None
+Colorful GeForce GTX 1650 LP 4G,Colorful,GTX 1650,4,GDDR5,8000,75,145,350,budget,Low Profile,Air,None,1590,128-bit,No,None
+Inno3D GeForce GTX 1050 Ti Twin X2,Inno3D,GTX 1050 Ti,4,GDDR5,7000,75,180,480,budget,,Air,None,1392,128-bit,No,None
+Galax GeForce GTX 1660 (1-Click OC),Galax,GTX 1660,6,GDDR5,8000,120,228,700,budget,,Air,1x 8-pin,1785,192-bit,No,None
+PNY GeForce GTX 1650 SUPER,PNY,GTX 1650 Super,4,GDDR6,12000,100,175,450,budget,Single Fan,Air,1x 6-pin,1725,128-bit,No,None
+MSI GeForce RTX 2060 SUPER VENTUS GP OC,MSI,RTX 2060 Super,8,GDDR6,14000,175,247,800,mid-range,,Air,1x 8-pin,1695,256-bit,Yes,DLSS 1
+ASUS DUAL GeForce RTX 2070 SUPER EVO OC,ASUS,RTX 2070 Super,8,GDDR6,14000,215,267,950,mid-range,,Air,1x 8-pin + 1x 6-pin,1815,256-bit,Yes,DLSS 1
+Gigabyte GeForce RTX 2080 SUPER GAMING OC 8G,Gigabyte,RTX 2080 Super,8,GDDR6,15500,250,287,1100,high-end,,Air,1x 8-pin + 1x 6-pin,1815,256-bit,Yes,DLSS 1
+EVGA GeForce RTX 2060 KO Ultra Gaming,EVGA,RTX 2060,6,GDDR6,14000,160,200,600,budget,,Air,1x 8-pin,1755,192-bit,Yes,DLSS 1
+Palit GeForce RTX 2070 SUPER GamingPro,Palit,RTX 2070 Super,8,GDDR6,14000,215,269,950,mid-range,,Air,1x 8-pin + 1x 6-pin,1770,256-bit,Yes,DLSS 1
+Zotac Gaming GeForce RTX 2080 SUPER MINI,Zotac,RTX 2080 Super,8,GDDR6,15500,250,211,700,high-end,Compact,Air,1x 8-pin + 1x 6-pin,1815,256-bit,Yes,DLSS 1
+Inno3D GeForce RTX 2060 SUPER Twin X2 OC,Inno3D,RTX 2060 Super,8,GDDR6,14000,175,230,850,mid-range,,Air,1x 8-pin,1695,256-bit,Yes,DLSS 1
+Galax GeForce RTX 2070 EX (1-Click OC),Galax,RTX 2070,8,GDDR6,14000,175,280,1050,mid-range,,Air,1x 8-pin,1620,256-bit,Yes,DLSS 1
+Gigabyte GeForce RTX 3050 EAGLE 8G,Gigabyte,RTX 3050,8,GDDR6,14000,130,242,515,budget,,Air,1x 8-pin,1777,128-bit,Yes,DLSS 2
+MSI GeForce RTX 3060 GAMING Z TRIO 12G,MSI,RTX 3060,12,GDDR6,15000,170,323,1100,budget,,Air,1x 8-pin,1837,192-bit,Yes,DLSS 2
+ASUS ROG STRIX GeForce RTX 3060 Ti OC,ASUS,RTX 3060 Ti,8,GDDR6,14000,200,318,1395,mid-range,,Air,1x 8-pin,1695,256-bit,Yes,DLSS 2
+EVGA GeForce RTX 3070 FTW3 ULTRA GAMING,EVGA,RTX 3070,8,GDDR6,14000,220,300,1279,mid-range,,Air,2x 8-pin,1815,256-bit,Yes,DLSS 2
+Palit GeForce RTX 3070 Ti GameRock,Palit,RTX 3070 Ti,8,GDDR6X,19000,290,320,1200,mid-range,,Air,2x 8-pin,1770,256-bit,Yes,DLSS 2
+Inno3D GeForce RTX 3080 TWIN X2 OC,Inno3D,RTX 3080,10,GDDR6X,19000,320,280,1100,high-end,,Air,2x 8-pin,1710,320-bit,Yes,DLSS 2
+Galax GeForce RTX 3080 Ti SG (1-Click OC),Galax,RTX 3080 Ti,12,GDDR6X,19000,350,290,1200,high-end,,Air,2x 8-pin,1665,384-bit,Yes,DLSS 2
+Colorful iGame GeForce RTX 3090 Neptune OC-V,Colorful,RTX 3090,24,GDDR6X,19500,370,280,1730,high-end,Liquid Cooled,AIO,3x 8-pin,1890,384-bit,Yes,DLSS 2
+PNY GeForce RTX 3090 Ti Uprising,PNY,RTX 3090 Ti,24,GDDR6X,21000,450,336,1800,high-end,,Air,3x 8-pin,1860,384-bit,Yes,DLSS 2
+Founders Edition GeForce RTX 4060,NVIDIA,RTX 4060,8,GDDR6,17000,115,244,1300,mid-range,,Air,1x 8-pin,2460,128-bit,Yes,DLSS 3
+MSI GeForce RTX 4060 Ti GAMING X 16G,MSI,RTX 4060 Ti,16,GDDR6,18000,165,307,1094,mid-range,,Air,1x 8-pin,2535,128-bit,Yes,DLSS 3
+ASUS TUF Gaming GeForce RTX 4070 OC,ASUS,RTX 4070,12,GDDR6X,21000,200,305,1565,mid-range,,Air,1x 8-pin,2505,192-bit,Yes,DLSS 3
+Gigabyte GeForce RTX 4070 SUPER EAGLE OC,Gigabyte,RTX 4070 Super,12,GDDR6X,21000,220,261,705,high-end,,Air,1x 8-pin,2535,192-bit,Yes,DLSS 3
+EVGA GeForce RTX 4070 Ti FTW3,EVGA,RTX 4070 Ti,12,GDDR6X,21000,285,336,1500,high-end,,Air,2x 8-pin,2610,192-bit,Yes,DLSS 3
+Palit GeForce RTX 4070 Ti SUPER GamingPro OC,Palit,RTX 4070 Ti Super,16,GDDR6X,21000,285,336,1600,high-end,,Air,2x 8-pin,2640,256-bit,Yes,DLSS 3
+Zotac Gaming GeForce RTX 4080 Trinity OC,Zotac,RTX 4080,16,GDDR6X,22400,320,328,1405,high-end,,Air,3x 8-pin,2520,256-bit,Yes,DLSS 3
+Inno3D GeForce RTX 4080 SUPER Twin X2 OC,Inno3D,RTX 4080 Super,16,GDDR6X,23000,320,350,1750,high-end,,Air,3x 8-pin,2535,256-bit,Yes,DLSS 3
+Galax GeForce RTX 4090 SG (1-Click OC),Galax,RTX 4090,24,GDDR6X,21000,450,348,2050,high-end,,Air,3x 8-pin,2520,384-bit,Yes,DLSS 3
+Founders Edition GeForce RTX 4090,NVIDIA,RTX 4090,24,GDDR6X,21000,450,304,2235,high-end,,Air,3x 8-pin,2520,384-bit,Yes,DLSS 3
+ASUS ROG STRIX GTX 1070 OC,ASUS,GTX 1070,8,GDDR5,8008,150,298,1100,mid-range,DirectCU III,Air,1x 8-pin,1860,256-bit,No,None
+MSI GeForce GTX 1070 GAMING X 8G,MSI,GTX 1070,8,GDDR5,8108,150,279,1095,mid-range,Twin Frozr VI,Air,1x 8-pin + 1x 6-pin,1797,256-bit,No,None
+Gigabyte GeForce GTX 1070 G1 Gaming,Gigabyte,GTX 1070,8,GDDR5,8008,150,280,850,mid-range,Windforce 3X,Air,1x 8-pin,1822,256-bit,No,None
+EVGA GeForce GTX 1070 FTW GAMING,EVGA,GTX 1070,8,GDDR5,8008,170,267,990,mid-range,ACX 3.0,Air,2x 8-pin,1797,256-bit,No,None
+Zotac GeForce GTX 1070 AMP! Edition,Zotac,GTX 1070,8,GDDR5,8008,150,300,1050,mid-range,IceStorm,Air,2x 8-pin,1797,256-bit,No,None
+Palit GeForce GTX 1070 GameRock,Palit,GTX 1070,8,GDDR5,8000,170,285,980,mid-range,,Air,1x 8-pin + 1x 6-pin,1835,256-bit,No,None
+Inno3D iChill GeForce GTX 1070 X3,Inno3D,GTX 1070,8,GDDR5,8200,170,302,1150,mid-range,HerculeZ X3,Air,1x 8-pin,1822,256-bit,No,None
+PNY GeForce GTX 1070 XLR8 OC Gaming,PNY,GTX 1070,8,GDDR5,8000,150,252,780,mid-range,,Air,1x 8-pin,1784,256-bit,No,None
+Gigabyte GeForce GTX 1070 Mini ITX OC,Gigabyte,GTX 1070,8,GDDR5,8008,150,169,580,mid-range,Single Fan,Air,1x 8-pin,1746,256-bit,No,None
+MSI GeForce GTX 1070 AERO ITX 8G OC,MSI,GTX 1070,8,GDDR5,8008,150,175,595,mid-range,Single Fan,Air,1x 8-pin,1721,256-bit,No,None
+ASUS ROG STRIX GTX 1070 Ti Advanced,ASUS,GTX 1070 Ti,8,GDDR5,8008,180,298,1200,mid-range,DirectCU III,Air,1x 8-pin,1759,256-bit,No,None
+MSI GeForce GTX 1070 Ti GAMING 8G,MSI,GTX 1070 Ti,8,GDDR5,8008,180,279,1080,mid-range,Twin Frozr VI,Air,1x 8-pin + 1x 6-pin,1683,256-bit,No,None
+Gigabyte GeForce GTX 1070 Ti Gaming 8G,Gigabyte,GTX 1070 Ti,8,GDDR5,8008,180,280,860,mid-range,Windforce 3X,Air,1x 8-pin,1683,256-bit,No,None
+EVGA GeForce GTX 1070 Ti FTW2 GAMING,EVGA,GTX 1070 Ti,8,GDDR5,8008,180,267,1010,mid-range,iCX Cooling,Air,2x 8-pin,1683,256-bit,No,None
+Zotac GeForce GTX 1070 Ti AMP! Extreme,Zotac,GTX 1070 Ti,8,GDDR5,8008,180,325,1250,mid-range,IceStorm,Air,2x 8-pin,1683,256-bit,No,None
+Palit GeForce GTX 1070 Ti JetStream,Palit,GTX 1070 Ti,8,GDDR5,8000,180,285,990,mid-range,,Air,1x 8-pin + 1x 6-pin,1683,256-bit,No,None
+Inno3D iChill GeForce GTX 1070 Ti X4,Inno3D,GTX 1070 Ti,8,GDDR5,8000,180,302,1200,mid-range,HerculeZ X4,Air,1x 8-pin,1683,256-bit,No,None
+PNY GeForce GTX 1070 Ti 8GB XLR8,PNY,GTX 1070 Ti,8,GDDR5,8000,180,252,790,mid-range,,Air,1x 8-pin,1683,256-bit,No,None
+ASUS ROG STRIX GTX 1080 OC,ASUS,GTX 1080,8,GDDR5X,10010,180,298,1150,high-end,DirectCU III,Air,1x 8-pin + 1x 6-pin,1936,256-bit,No,None
+MSI GeForce GTX 1080 GAMING X+ 8G,MSI,GTX 1080,8,GDDR5X,11016,180,279,1100,high-end,Twin Frozr VI,Air,1x 8-pin + 1x 6-pin,1847,256-bit,No,None
+Gigabyte AORUS GeForce GTX 1080 Xtreme Edition,Gigabyte,GTX 1080,8,GDDR5X,10400,180,287,1210,high-end,Windforce Stack 3X,Air,2x 8-pin,1936,256-bit,No,None
+EVGA GeForce GTX 1080 FTW HYBRID GAMING,EVGA,GTX 1080,8,GDDR5X,10010,215,266,1280,high-end,Hybrid Cooling,AIO,2x 8-pin,1860,256-bit,No,None
+Zotac GeForce GTX 1080 AMP! Extreme,Zotac,GTX 1080,8,GDDR5X,10800,270,325,1300,high-end,IceStorm,Air,2x 8-pin,1911,256-bit,No,None
+Palit GeForce GTX 1080 GameRock Premium,Palit,GTX 1080,8,GDDR5X,10500,180,285,1050,high-end,,Air,1x 8-pin + 1x 6-pin,1885,256-bit,No,None
+Inno3D iChill GeForce GTX 1080 X4,Inno3D,GTX 1080,8,GDDR5X,10400,180,302,1250,high-end,HerculeZ X4,Air,1x 8-pin + 1x 6-pin,1898,256-bit,No,None
+Colorful iGame GTX 1080 Vulcan X OC,Colorful,GTX 1080,8,GDDR5X,10010,180,305,1280,high-end,iGame-Modular,Air,2x 8-pin,1847,256-bit,No,None
+ASUS ROG POSEIDON GTX 1080 Ti Platinum,ASUS,GTX 1080 Ti,11,GDDR5X,11010,250,298,1550,high-end,Hybrid (Air/Water),Hybrid,2x 8-pin,1733,352-bit,No,None
+MSI GeForce GTX 1080 Ti LIGHTNING Z,MSI,GTX 1080 Ti,11,GDDR5X,11124,250,320,1700,high-end,Tri-Frozr,Air,3x 8-pin,1721,352-bit,No,None
+Gigabyte AORUS GTX 1080 Ti Xtreme Edition 11G,Gigabyte,GTX 1080 Ti,11,GDDR5X,11448,250,293,1420,high-end,Windforce Stack 3X,Air,2x 8-pin,1746,352-bit,No,None
+EVGA GeForce GTX 1080 Ti FTW3 GAMING,EVGA,GTX 1080 Ti,11,GDDR5X,11016,280,300,1280,high-end,iCX Cooling,Air,2x 8-pin,1683,352-bit,No,None
+Zotac GeForce GTX 1080 Ti AMP Extreme Core,Zotac,GTX 1080 Ti,11,GDDR5X,11200,320,325,1450,high-end,IceStorm,Air,2x 8-pin,1759,352-bit,No,None
+Palit GeForce GTX 1080 Ti GameRock Premium,Palit,GTX 1080 Ti,11,GDDR5X,11000,250,285,1100,high-end,,Air,2x 8-pin,1670,352-bit,No,None
+Inno3D iChill GeForce GTX 1080 Ti X3,Inno3D,GTX 1080 Ti,11,GDDR5X,11400,280,302,1280,high-end,HerculeZ X3,Air,1x 8-pin + 1x 6-pin,1721,352-bit,No,None
+PNY GeForce GTX 1080 Ti XLR8 Gaming OC,PNY,GTX 1080 Ti,11,GDDR5X,11000,250,314,1200,high-end,,Air,1x 8-pin + 1x 6-pin,1645,352-bit,No,None
+Sapphire NITRO+ Radeon RX Vega 56,Sapphire,RX Vega 56,8,HBM2,1600,210,310,1450,mid-range,Vapor-X,Air,3x 8-pin,1572,2048-bit,No,FSR 1
+PowerColor Red Devil Radeon RX Vega 56,PowerColor,RX Vega 56,8,HBM2,1600,240,316,1380,mid-range,,Air,2x 8-pin,1526,2048-bit,No,FSR 1
+ASUS ROG STRIX RX Vega 56 OC,ASUS,RX Vega 56,8,HBM2,1600,210,298,1250,mid-range,DirectCU III,Air,2x 8-pin,1573,2048-bit,No,FSR 1
+Gigabyte Radeon RX Vega 56 GAMING OC 8G,Gigabyte,RX Vega 56,8,HBM2,1600,210,274,1050,mid-range,Windforce 2X,Air,2x 8-pin,1501,2048-bit,No,FSR 1
+XFX Radeon RX Vega 56 Double Edition,XFX,RX Vega 56,8,HBM2,1600,210,270,1000,mid-range,,Air,2x 8-pin,1478,2048-bit,No,FSR 1
+MSI Radeon RX Vega 56 Air Boost 8G OC,MSI,RX Vega 56,8,HBM2,1600,210,270,1020,mid-range,Blower,Air,2x 8-pin,1520,2048-bit,No,FSR 1
+Sapphire NITRO+ Radeon RX Vega 64,Sapphire,RX Vega 64,8,HBM2,1890,265,310,1600,high-end,Vapor-X,Air,3x 8-pin,1611,2048-bit,No,FSR 1
+PowerColor Red Devil Radeon RX Vega 64,PowerColor,RX Vega 64,8,HBM2,1890,295,316,1400,high-end,,Air,2x 8-pin,1607,2048-bit,No,FSR 1
+ASUS ROG STRIX RX Vega 64 OC,ASUS,RX Vega 64,8,HBM2,1890,295,298,1300,high-end,DirectCU III,Air,2x 8-pin,1590,2048-bit,No,FSR 1
+Gigabyte Radeon RX Vega 64 GAMING OC 8G,Gigabyte,RX Vega 64,8,HBM2,1890,295,274,1060,high-end,Windforce 2X,Air,2x 8-pin,1560,2048-bit,No,FSR 1
+MSI Radeon RX Vega 64 Air Boost 8G OC,MSI,RX Vega 64,8,HBM2,1890,295,270,1050,high-end,Blower,Air,2x 8-pin,1575,2048-bit,No,FSR 1
+Sapphire Radeon RX Vega 64 Liquid Cooled,Sapphire,RX Vega 64,8,HBM2,1890,345,272,1100,high-end,Liquid Cooled,AIO,2x 8-pin,1677,2048-bit,No,FSR 1
+Colorful iGame GTX 1070 U-TOP-8G,Colorful,GTX 1070,8,GDDR5,8008,180,280,1150,mid-range,iGame Display,Air,2x 8-pin,1771,256-bit,No,None
+Gainward GeForce GTX 1070 Phoenix GLH,Gainward,GTX 1070,8,GDDR5,8500,170,285,1000,mid-range,Goes Like Hell,Air,1x 8-pin,1873,256-bit,No,None
+Galax GeForce GTX 1070 HOF,Galax,GTX 1070,8,GDDR5,8008,200,317,1300,mid-range,Hall of Fame,Air,2x 8-pin,1860,256-bit,No,None
+KFA2 GeForce GTX 1070 EXOC,KFA2,GTX 1070,8,GDDR5,8008,150,282,880,mid-range,,Air,1x 8-pin + 1x 6-pin,1784,256-bit,No,None
+Manli GeForce GTX 1070 Ultimate,Manli,GTX 1070,8,GDDR5,8008,150,280,950,mid-range,Triple Fan,Air,1x 8-pin,1784,256-bit,No,None
+Colorful iGame GTX 1070 Ti Vulcan X TOP,Colorful,GTX 1070 Ti,8,GDDR5,8008,220,302,1200,mid-range,iGame Display,Air,2x 8-pin,1683,256-bit,No,None
+Gainward GeForce GTX 1070 Ti Phoenix,Gainward,GTX 1070 Ti,8,GDDR5,8008,180,285,1010,mid-range,,Air,1x 8-pin,1683,256-bit,No,None
+Galax GeForce GTX 1070 Ti EX-SNPR White,Galax,GTX 1070 Ti,8,GDDR5,8008,180,296,950,mid-range,White PCB,Air,1x 8-pin + 1x 6-pin,1683,256-bit,No,None
+KFA2 GeForce GTX 1070 Ti EX,KFA2,GTX 1070 Ti,8,GDDR5,8008,180,282,890,mid-range,,Air,1x 8-pin + 1x 6-pin,1683,256-bit,No,None
+Manli GeForce GTX 1070 Ti Gallardo,Manli,GTX 1070 Ti,8,GDDR5,8008,180,295,980,mid-range,,Air,1x 8-pin + 1x 6-pin,1683,256-bit,No,None
+Colorful iGame GTX 1080 Vulcan X OC,Colorful,GTX 1080,8,GDDR5X,10010,180,305,1280,high-end,iGame Display,Air,2x 8-pin,1847,256-bit,No,None
+Gainward GeForce GTX 1080 Phoenix GLH,Gainward,GTX 1080,8,GDDR5X,10500,180,285,1100,high-end,Goes Like Hell,Air,1x 8-pin + 1x 6-pin,1885,256-bit,No,None
+Galax GeForce GTX 1080 HOF,Galax,GTX 1080,8,GDDR5X,10010,240,330,1400,high-end,Hall of Fame,Air,2x 8-pin,1961,256-bit,No,None
+KFA2 GeForce GTX 1080 HOF,KFA2,GTX 1080,8,GDDR5X,10010,240,330,1400,high-end,Hall of Fame,Air,2x 8-pin,1961,256-bit,No,None
+Manli GeForce GTX 1080 Gallardo,Manli,GTX 1080,8,GDDR5X,10010,180,295,1050,high-end,,Air,1x 8-pin + 1x 6-pin,1847,256-bit,No,None
+Maxsun GeForce GTX 1080 Super JetStream 8G,Maxsun,GTX 1080,8,GDDR5X,10000,180,285,1000,high-end,,Air,1x 8-pin + 1x 6-pin,1847,256-bit,No,None
+Colorful iGame GTX 1080 Ti Vulcan AD,Colorful,GTX 1080 Ti,11,GDDR5X,11000,250,302,1300,high-end,iGame Display,Air,2x 8-pin,1645,352-bit,No,None
+Gainward GeForce GTX 1080 Ti Phoenix GS,Gainward,GTX 1080 Ti,11,GDDR5X,11000,250,285,1150,high-end,Golden Sample,Air,2x 8-pin,1657,352-bit,No,None
+Galax GeForce GTX 1080 Ti HOF,Galax,GTX 1080 Ti,11,GDDR5X,11200,300,318,1600,high-end,Hall of Fame,Air,3x 8-pin,1733,352-bit,No,None
+KFA2 GeForce GTX 1080 Ti EXOC,KFA2,GTX 1080 Ti,11,GDDR5X,11000,250,302,1250,high-end,White PCB,Air,1x 8-pin + 1x 6-pin,1657,352-bit,No,None
+Manli GeForce GTX 1080 Ti Gallardo,Manli,GTX 1080 Ti,11,GDDR5X,11016,250,281,1100,high-end,Blower style,Air,1x 8-pin + 1x 6-pin,1582,352-bit,No,None
+Maxsun GeForce GTX 1080 Ti Super JetStream 11G,Maxsun,GTX 1080 Ti,11,GDDR5X,11000,250,285,1120,high-end,,Air,2x 8-pin,1632,352-bit,No,None
+Dataland Radeon RX Vega 56 X-Serial,Dataland,RX Vega 56,8,HBM2,1600,210,310,1400,mid-range,,Air,2x 8-pin,1590,2048-bit,No,FSR 1
+Yeston Radeon RX Vega 56,Yeston,RX Vega 56,8,HBM2,1600,210,280,1100,mid-range,,Air,2x 8-pin,1471,2048-bit,No,FSR 1
+AFOX Radeon RX Vega 56,AFOX,RX Vega 56,8,HBM2,1600,210,270,980,mid-range,Reference Blower,Air,2x 8-pin,1471,2048-bit,No,FSR 1
+Yeston Radeon RX Vega 64 Liquid Cooled,Yeston,RX Vega 64,8,HBM2,1890,345,272,1120,high-end,Liquid Cooled,AIO,2x 8-pin,1677,2048-bit,No,FSR 1
+Dataland Devil RX Vega 64,Dataland,RX Vega 64,8,HBM2,1890,295,316,1450,high-end,Red Devil,Air,2x 8-pin,1630,2048-bit,No,FSR 1
+EVGA GeForce GTX 1050 Ti GAMING,EVGA,GTX 1050 Ti,4,GDDR5,7008,75,145,390,budget,Single Fan,Air,None,1392,128-bit,No,None
+Zotac GeForce GTX 1050 Ti Mini,Zotac,GTX 1050 Ti,4,GDDR5,7008,75,145,410,budget,Single Fan,Air,None,1417,128-bit,No,None
+KFA2 GeForce GTX 1650 EX (1-Click OC),KFA2,GTX 1650,4,GDDR5,8000,75,196,480,budget,,Air,None,1680,128-bit,No,None
+Gainward GeForce GTX 1650 Pegasus OC,Gainward,GTX 1650,4,GDDR6,12000,75,170,420,budget,Single Fan,Air,None,1605,128-bit,No,None
+Palit GeForce GTX 1660 SUPER GamingPro OC,Palit,GTX 1660 Super,6,GDDR6,14000,125,235,680,budget,,Air,1x 8-pin,1830,192-bit,No,None
+Zotac GAMING GeForce GTX 1660 Ti AMP,Zotac,GTX 1660 Ti,6,GDDR6,12000,130,209,610,budget,,Air,1x 8-pin,1860,192-bit,No,None
+EVGA GeForce RTX 2070 BLACK GAMING,EVGA,RTX 2070,8,GDDR6,14000,175,270,950,mid-range,,Air,1x 8-pin + 1x 6-pin,1620,256-bit,Yes,DLSS 1
+PNY GeForce RTX 2080 Ti Blower,PNY,RTX 2080 Ti,11,GDDR6,14000,250,267,1100,high-end,Blower,Air,1x 8-pin + 1x 6-pin,1545,352-bit,Yes,DLSS 1
+KFA2 GeForce RTX 3050 (1-Click OC),KFA2,RTX 3050,8,GDDR6,14000,130,218,600,budget,,Air,1x 8-pin,1792,128-bit,Yes,DLSS 2
+PNY GeForce RTX 3060 12GB XLR8 Gaming REVEL EPIC-X,PNY,RTX 3060,12,GDDR6,15000,170,247,750,budget,,Air,1x 8-pin,1852,192-bit,Yes,DLSS 2
+Gainward GeForce RTX 3060 Ti Ghost,Gainward,RTX 3060 Ti,8,GDDR6,14000,200,247,740,mid-range,,Air,1x 8-pin,1665,256-bit,Yes,DLSS 2
+Colorful iGame GeForce RTX 3070 Ultra W OC,Colorful,RTX 3070,8,GDDR6,14000,240,310,1200,mid-range,White Edition,Air,2x 8-pin,1770,256-bit,Yes,DLSS 2
+Galax GeForce RTX 3080 SG (1-Click OC),Galax,RTX 3080,10,GDDR6X,19000,320,329,1450,high-end,,Air,2x 8-pin,1740,320-bit,Yes,DLSS 2
+EVGA GeForce RTX 3090 XC3 ULTRA GAMING,EVGA,RTX 3090,24,GDDR6X,19500,350,285,1350,high-end,iCX3 Cooling,Air,2x 8-pin,1755,384-bit,Yes,DLSS 2
+Zotac GAMING GeForce RTX 4060 Spider-Man Edition,Zotac,RTX 4060,8,GDDR6,17000,115,222,650,mid-range,Themed,Air,1x 8-pin,2475,128-bit,Yes,DLSS 3
+PNY GeForce RTX 4060 Ti 8GB VERTO Dual Fan,PNY,RTX 4060 Ti,8,GDDR6,18000,160,247,700,mid-range,,Air,1x 8-pin,2535,128-bit,Yes,DLSS 3
+Gainward GeForce RTX 4070 Panther,Gainward,RTX 4070,12,GDDR6X,21000,200,329,1200,mid-range,,Air,1x 8-pin,2475,192-bit,Yes,DLSS 3
+Inno3D GeForce RTX 4070 Ti X3 OC,Inno3D,RTX 4070 Ti,12,GDDR6X,21000,285,299,1050,high-end,,Air,2x 8-pin,2640,192-bit,Yes,DLSS 3
+Colorful iGame GeForce RTX 4080 SUPER Neptune OC-V,Colorful,RTX 4080 Super,16,GDDR6X,23000,320,254,1800,high-end,Liquid Cooled,AIO,1x 16-pin,2640,256-bit,Yes,DLSS 3
+PNY GeForce RTX 4090 24GB XLR8 Gaming VERTO EPIC-X,PNY,RTX 4090,24,GDDR6X,21000,450,336,1900,high-end,,Air,1x 16-pin,2565,384-bit,Yes,DLSS 3
+Maxsun GeForce RTX 3060 Ti iCraft GM,Maxsun,RTX 3060 Ti,8,GDDR6,14000,220,317,1100,mid-range,,Air,2x 8-pin,1770,256-bit,Yes,DLSS 2
+Yeston GeForce RTX 3070 Sakura Hitomi,Yeston,RTX 3070,8,GDDR6,14000,240,301,1250,mid-range,Anime Themed,Air,2x 8-pin,1770,256-bit,Yes,DLSS 2
+Leadtek WinFast RTX 3080 HURRICANE,Leadtek,RTX 3080,10,GDDR6X,19000,320,316,1400,high-end,,Air,2x 8-pin,1740,320-bit,Yes,DLSS 2
+Biostar Radeon RX 6600,Biostar,RX 6600,8,GDDR6,14000,132,220,580,budget,,Air,1x 8-pin,2491,128-bit,Yes,FSR 2
+MSI Radeon RX 6600 XT MECH 2X OC,MSI,RX 6600 XT,8,GDDR6,16000,160,235,710,mid-range,,Air,1x 8-pin,2602,128-bit,Yes,FSR 2
+ASUS DUAL Radeon RX 6700 XT,ASUS,RX 6700 XT,12,GDDR6,16000,230,295,950,mid-range,,Air,1x 8-pin + 1x 6-pin,2581,192-bit,Yes,FSR 2
+Gigabyte AORUS Radeon RX 6750 XT ELITE,Gigabyte,RX 6750 XT,12,GDDR6,18000,250,296,1050,mid-range,,Air,1x 8-pin + 1x 6-pin,2623,192-bit,Yes,FSR 2
+MSI Radeon RX 6800 GAMING X TRIO,MSI,RX 6800,16,GDDR6,16000,250,324,1550,mid-range,,Air,2x 8-pin,2155,256-bit,Yes,FSR 2
+ASRock Radeon RX 6900 XT Phantom Gaming D OC,ASRock,RX 6900 XT,16,GDDR6,16000,300,330,1780,high-end,,Air,3x 8-pin,2340,256-bit,Yes,FSR 2
+Biostar Radeon RX 7600,Biostar,RX 7600,8,GDDR6,18000,165,225,650,mid-range,,Air,1x 8-pin,2655,128-bit,Yes,FSR 3
+Gigabyte Radeon RX 7700 XT GAMING OC,Gigabyte,RX 7700 XT,12,GDDR6,18000,245,282,1000,mid-range,,Air,2x 8-pin,2584,192-bit,Yes,FSR 3
+ASRock Radeon RX 7800 XT Steel Legend,ASRock,RX 7800 XT,16,GDDR6,19500,263,304,1150,high-end,White Edition,Air,2x 8-pin,2520,256-bit,Yes,FSR 3
+PowerColor Red Devil Radeon RX 7900 XTX,PowerColor,RX 7900 XTX,24,GDDR6,20000,355,338,1850,high-end,,Air,3x 8-pin,2565,384-bit,Yes,FSR 3
+Yeston Radeon RX 7900 XTX Sakura Sugar,Yeston,RX 7900 XTX,24,GDDR6,20000,355,330,1700,high-end,Anime Themed,Air,3x 8-pin,2500,384-bit,Yes,FSR 3
+Dataland Radeon RX 6800 XT X-Serial,Dataland,RX 6800 XT,16,GDDR6,16000,300,315,1400,high-end,,Air,2x 8-pin,2275,256-bit,Yes,FSR 2
+EVGA GeForce RTX 3090 Ti FTW3 ULTRA GAMING,EVGA,RTX 3090 Ti,24,GDDR6X,21000,450,300,1850,high-end,iCX3 Cooling,Air,1x 16-pin,1920,384-bit,Yes,DLSS 2
+Zotac GAMING GeForce RTX 3080 Trinity OC LHR White Edition,Zotac,RTX 3080,12,GDDR6X,19000,350,318,1500,high-end,White Edition,Air,2x 8-pin,1725,384-bit,Yes,DLSS 2
+Gigabyte AORUS GeForce RTX 3070 MASTER WATERFORCE,Gigabyte,RTX 3070,8,GDDR6,14000,270,252,1400,mid-range,Liquid Cooled,AIO,2x 8-pin,1845,256-bit,Yes,DLSS 2
+EVGA GeForce RTX 3060 XC GAMING,EVGA,RTX 3060,12,GDDR6,15000,170,202,650,budget,,Air,1x 8-pin,1882,192-bit,Yes,DLSS 2
+PNY GeForce RTX 4070 Ti VERTO,PNY,RTX 4070 Ti,12,GDDR6X,21000,285,280,980,high-end,,Air,1x 16-pin,2610,192-bit,Yes,DLSS 3
+Gigabyte GeForce RTX 4080 SUPER AERO OC,Gigabyte,RTX 4080 Super,16,GDDR6X,23000,320,342,1700,high-end,White Edition,Air,1x 16-pin,2595,256-bit,Yes,DLSS 3
+ASUS ROG Strix GeForce RTX 4090 OC Edition,ASUS,RTX 4090,24,GDDR6X,21000,450,358,2503,high-end,,Air,1x 16-pin,2610,384-bit,Yes,DLSS 3
+Zotac GAMING GeForce RTX 4060 Ti Twin Edge OC,Zotac,RTX 4060 Ti,8,GDDR6,18000,160,225,680,mid-range,,Air,1x 8-pin,2550,128-bit,Yes,DLSS 3
+Inno3D GeForce RTX 3070 Ti iCHILL X4,Inno3D,RTX 3070 Ti,8,GDDR6X,19000,310,300,1300,mid-range,Quad Fan,Air,2x 8-pin,1830,256-bit,Yes,DLSS 2
+Gainward GeForce RTX 3080 Phoenix,Gainward,RTX 3080,10,GDDR6X,19000,320,294,1350,high-end,,Air,2x 8-pin,1710,320-bit,Yes,DLSS 2
+KFA2 GeForce RTX 3090 SG (1-Click OC),KFA2,RTX 3090,24,GDDR6X,19500,350,329,1500,high-end,Support Fan,Air,2x 8-pin,1710,384-bit,Yes,DLSS 2
+MSI GeForce GTX 1660 SUPER AERO ITX OC,MSI,GTX 1660 Super,6,GDDR6,14000,125,179,550,budget,Single Fan ITX,Air,1x 8-pin,1815,192-bit,No,None
+ASUS Phoenix GeForce GTX 1660 OC,ASUS,GTX 1660,6,GDDR5,8000,120,174,480,budget,Single Fan,Air,1x 8-pin,1815,192-bit,No,None
+Zotac GAMING GeForce RTX 2070 SUPER MINI,Zotac,RTX 2070 Super,8,GDDR6,14000,215,211,750,mid-range,Compact,Air,1x 8-pin + 1x 6-pin,1770,256-bit,Yes,DLSS 1
+Gainward GeForce RTX 4090 Phantom GS,Gainward,RTX 4090,24,GDDR6X,21000,450,329,2000,high-end,Golden Sample,Air,1x 16-pin,2610,384-bit,Yes,DLSS 3
+Sapphire NITRO+ Radeon RX 6800,Sapphire,RX 6800,16,GDDR6,16000,250,310,1180,mid-range,,Air,2x 8-pin,2190,256-bit,Yes,FSR 2
+PowerColor Red Devil Radeon RX 6900 XT Ultimate,PowerColor,RX 6900 XT,16,GDDR6,16000,300,320,1600,high-end,,Air,3x 8-pin,2425,256-bit,Yes,FSR 2
+Sapphire TOXIC AMD Radeon RX 6900 XT Liquid Cooled,Sapphire,RX 6900 XT,16,GDDR6,16000,330,277,1500,high-end,Liquid Cooled,AIO,2x 8-pin + 1x 6-pin,2525,256-bit,Yes,FSR 2
+MSI Radeon RX 6700 XT GAMING X 12G,MSI,RX 6700 XT,12,GDDR6,16000,230,279,920,mid-range,,Air,2x 8-pin,2622,192-bit,Yes,FSR 2
+ASRock Radeon RX 7700 XT Phantom Gaming OC,ASRock,RX 7700 XT,12,GDDR6,18000,245,304,1100,mid-range,,Air,2x 8-pin,2599,192-bit,Yes,FSR 3
+Sapphire NITRO+ Radeon RX 7800 XT,Sapphire,RX 7800 XT,16,GDDR6,19500,263,320,1350,high-end,,Air,2x 8-pin,2565,256-bit,Yes,FSR 3
+Gigabyte Radeon RX 7900 XT GAMING OC 20G,Gigabyte,RX 7900 XT,20,GDDR6,20000,315,331,1650,high-end,,Air,2x 8-pin,2500,320-bit,Yes,FSR 3
+ASRock Radeon RX 7900 XTX Taichi White 24GB OC,ASRock,RX 7900 XTX,24,GDDR6,20000,355,345,2100,high-end,White Edition,Air,3x 8-pin,2680,384-bit,Yes,FSR 3
+XFX SPEEDSTER QICK 210 Radeon RX 6500 XT,XFX,RX 6500 XT,4,GDDR6,18000,107,237,550,budget,,Air,1x 6-pin,2825,64-bit,Yes,FSR 2
+ASUS ROG STRIX Radeon RX 6600 XT OC Edition,ASUS,RX 6600 XT,8,GDDR6,16000,160,243,780,mid-range,,Air,1x 8-pin,2607,128-bit,Yes,FSR 2
+Acer Predator BiFrost Arc A770 OC,Acer,Arc A770,16,GDDR6,17500,250,267,975,mid-range,Hybrid Blower/Axial,Hybrid,2x 8-pin,2400,256-bit,Yes,XeSS
+Gunnir Arc A380 Photon 6G OC,Gunnir,Arc A380,6,GDDR6,15500,92,222,600,budget,,Air,1x 8-pin,2450,96-bit,Yes,XeSS
+Sparkle Arc A750 TITAN OC Edition,Sparkle,Arc A750,8,GDDR6,16000,225,305,1100,mid-range,Triple Fan,Air,2x 8-pin,2200,256-bit,Yes,XeSS
+Matrox LUMA A310,Matrox,Arc A310,4,GDDR6,15500,30,150,250,budget,Low Profile Single Slot,Air,None,1000,64-bit,Yes,XeSS
+NVIDIA GeForce GTX 1080 Ti Founders Edition,NVIDIA,GTX 1080 Ti,11,GDDR5X,11000,250,267,1180,high-end,Reference Blower,Air,1x 8-pin + 1x 6-pin,1582,352-bit,No,None
+NVIDIA GeForce GTX 1080 Founders Edition,NVIDIA,GTX 1080,8,GDDR5X,10000,180,267,1050,high-end,Reference Blower,Air,1x 8-pin,1733,256-bit,No,None
+NVIDIA GeForce GTX 1070 Ti Founders Edition,NVIDIA,GTX 1070 Ti,8,GDDR5,8008,180,267,1040,mid-range,Reference Blower,Air,1x 8-pin,1683,256-bit,No,None
+NVIDIA GeForce GTX 1070 Founders Edition,NVIDIA,GTX 1070,8,GDDR5,8008,150,267,1020,mid-range,Reference Blower,Air,1x 8-pin,1683,256-bit,No,None
+EVGA GeForce GTX 1080 Ti KINGPIN GAMING,EVGA,GTX 1080 Ti,11,GDDR5X,11016,280,299,1450,high-end,iCX + Hydro Copper Option,Hybrid,2x 8-pin,1695,352-bit,No,None
+MSI GeForce GTX 1080 Ti SEA HAWK X,MSI,GTX 1080 Ti,11,GDDR5X,11124,250,270,1240,high-end,Hybrid Corsair Cooler,AIO,1x 8-pin + 1x 6-pin,1683,352-bit,No,None
+Gigabyte GeForce RTX 2060 GAMING OC PRO,Gigabyte,RTX 2060,6,GDDR6,14000,190,280,980,budget,Windforce 3X,Air,1x 8-pin,1830,192-bit,Yes,DLSS 1
+PNY GeForce RTX 2070 SUPER XLR8 Gaming Overclocked,PNY,RTX 2070 Super,8,GDDR6,14000,215,293,1150,mid-range,,Air,1x 8-pin + 1x 6-pin,1815,256-bit,Yes,DLSS 1
+Leadtek WinFast RTX 3060 HURRICANE,Leadtek,RTX 3060,12,GDDR6,15000,170,245,710,budget,,Air,1x 8-pin,1777,192-bit,Yes,DLSS 2
+ELSA GeForce RTX 3070 ERAZOR,ELSA,RTX 3070,8,GDDR6,14000,220,270,1000,mid-range,,Air,2x 8-pin,1725,256-bit,Yes,DLSS 2
+Manli GeForce RTX 3080 Gallardo,Manli,RTX 3080,10,GDDR6X,19000,320,317,1400,high-end,,Air,2x 8-pin,1710,320-bit,Yes,DLSS 2
+Axle GeForce GTX 1050 Ti,Axle,GTX 1050 Ti,4,GDDR5,7000,75,210,500,budget,,Air,None,1392,128-bit,No,None
+Biostar GeForce GTX 1660 SUPER,Biostar,GTX 1660 Super,6,GDDR6,14000,125,220,650,budget,,Air,1x 8-pin,1785,192-bit,No,None
+Yeston GeForce RTX 3060 Ti-8G D6 Cute Pet,Yeston,RTX 3060 Ti,8,GDDR6,14000,210,240,750,mid-range,Anime Themed,Air,1x 8-pin,1665,256-bit,Yes,DLSS 2
+Maxsun GeForce RTX 4070 iCraft OC,Maxsun,RTX 4070,12,GDDR6X,21000,215,317,1250,mid-range,,Air,1x 16-pin,2610,192-bit,Yes,DLSS 3
+Galax GeForce RTX 4090 HOF OC Lab,Galax,RTX 4090,24,GDDR6X,21000,600,344,2200,high-end,Hall of Fame,Air,2x 16-pin,2625,384-bit,Yes,DLSS 3
+HIS RX Vega 56 IceQ X² OC 8GB,HIS,RX Vega 56,8,HBM2,1600,240,280,1100,mid-range,IceQ X²,Air,2x 8-pin,1526,2048-bit,No,FSR 1
+AMD Radeon RX Vega 64 Liquid Cooled,AMD,RX Vega 64,8,HBM2,1890,345,272,1090,high-end,Reference Liquid,AIO,2x 8-pin,1677,2048-bit,No,FSR 1
+VisionTek Radeon RX Vega 56,VisionTek,RX Vega 56,8,HBM2,1600,210,268,1000,mid-range,Reference Blower,Air,2x 8-pin,1471,2048-bit,No,FSR 1
+PowerColor Radeon RX 6650 XT Hellhound Sakura Edition,PowerColor,RX 6650 XT,8,GDDR6,17500,180,220,700,mid-range,White/Pink Sakura,Air,1x 8-pin,2689,128-bit,Yes,FSR 2
+ASRock Radeon RX 6800 XT Taichi X OC,ASRock,RX 6800 XT,16,GDDR6,16000,300,330,1815,high-end,Taichi,Air,3x 8-pin,2360,256-bit,Yes,FSR 2
+Biostar Radeon RX 7700 XT,Biostar,RX 7700 XT,12,GDDR6,18000,245,270,900,mid-range,Reference Design,Air,2x 8-pin,2544,192-bit,Yes,FSR 3
+KFA2 Radeon RX 7800 XT EX Gamer,KFA2,RX 7800 XT,16,GDDR6,19500,263,330,1300,high-end,,Air,2x 8-pin,2520,256-bit,Yes,FSR 3
+Vastarmor Radeon RX 7900 XTX Starry Sky,Vastarmor,RX 7900 XTX,24,GDDR6,20000,355,335,1800,high-end,,Air,2x 8-pin,2500,384-bit,Yes,FSR 3
+Sparkle Arc A380 ELF,Sparkle,Arc A380,6,GDDR6,15500,75,153,300,budget,Single Fan,Air,None,2000,96-bit,Yes,XeSS
+Gunnir Arc A770 Flux 16G,Gunnir,Arc A770,16,GDDR6,17500,225,300,1150,mid-range,,Air,2x 8-pin,2400,256-bit,Yes,XeSS
+Acer Predator BiFrost Arc A750 OC,Acer,Arc A750,8,GDDR6,16000,250,267,950,mid-range,Hybrid Blower/Axial,Hybrid,2x 8-pin,2200,256-bit,Yes,XeSS

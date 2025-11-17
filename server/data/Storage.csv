@@ -1,0 +1,206 @@
+model,brand,type,capacity_gb,interface,form_factor,read_speed_mbps,write_speed_mbps,has_heatsink,tier,warranty_years,price_range,cache_mb,rpm,power_consumption_w
+Samsung 870 EVO 250GB,Samsung,SSD,250,SATA III,2.5",560,530,no,budget,5,30-50,,,2.5
+Samsung 870 EVO 500GB,Samsung,SSD,500,SATA III,2.5",560,530,no,budget,5,60-80,,,2.5
+Samsung 870 EVO 1TB,Samsung,SSD,1000,SATA III,2.5",560,530,no,mid-range,5,100-130,,,2.5
+Samsung 870 EVO 2TB,Samsung,SSD,2000,SATA III,2.5",560,530,no,mid-range,5,200-270,,,2.5
+Samsung 870 EVO 4TB,Samsung,SSD,4000,SATA III,2.5",560,530,no,high-end,5,400-550,,,2.5
+Samsung 870 QVO 1TB,Samsung,SSD,1000,SATA III,2.5",560,530,no,budget,5,90-120,,,2.5
+Samsung 870 QVO 2TB,Samsung,SSD,2000,SATA III,2.5",560,530,no,budget,5,180-240,,,2.5
+Samsung 870 QVO 4TB,Samsung,SSD,4000,SATA III,2.5",560,530,no,mid-range,5,350-450,,,2.5
+Samsung 870 QVO 8TB,Samsung,SSD,8000,SATA III,2.5",560,530,no,high-end,5,700-900,,,2.5
+Samsung 980 1TB,Samsung,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,3500,3000,no,mid-range,5,100-140,,,5.7
+Samsung 990 EVO 1TB,Samsung,M.2 NVMe,1000,PCIe 4.0/5.0 x4,M.2 2280,5000,4200,no,mid-range,5,120-160,,,6.2
+Samsung 990 EVO 2TB,Samsung,M.2 NVMe,2000,PCIe 4.0/5.0 x4,M.2 2280,5000,4200,no,mid-range,5,220-300,,,6.5
+WD Black SN770 500GB,WD,M.2 NVMe,500,PCIe 4.0 x4,M.2 2280,5150,4900,no,mid-range,5,60-90,,,5.5
+WD Black SN770 2TB,WD,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,5150,4850,no,mid-range,5,180-250,,,6.2
+WD Black SN850 1TB,WD,M.2 NVMe,1000,PCIe 4.0 x4,M.2 2280,7000,5300,yes,high-end,5,150-200,1024,,7.0
+WD Black SN850 2TB,WD,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,7000,5100,yes,high-end,5,280-380,1024,,8.0
+WD Blue SN570 250GB,WD,M.2 NVMe,250,PCIe 3.0 x4,M.2 2280,3500,2300,no,budget,5,35-55,,,3.8
+WD Blue SN570 500GB,WD,M.2 NVMe,500,PCIe 3.0 x4,M.2 2280,3500,2300,no,budget,5,50-75,,,4.2
+WD Blue SN570 1TB,WD,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,3500,3000,no,budget,5,80-120,,,4.5
+WD Red SA500 500GB,WD,SSD,500,SATA III,2.5",560,530,no,mid-range,5,70-100,,,2.5
+WD Red SA500 1TB,WD,SSD,1000,SATA III,2.5",560,530,no,mid-range,5,120-160,,,2.5
+WD Red SA500 2TB,WD,SSD,2000,SATA III,2.5",560,530,no,mid-range,5,220-300,,,2.5
+WD Red SA500 4TB,WD,SSD,4000,SATA III,2.5",560,530,no,high-end,5,450-600,,,2.5
+Crucial MX4 500GB,Crucial,SSD,500,SATA III,2.5",560,510,no,budget,5,60-85,,,2.5
+Crucial MX4 4TB,Crucial,SSD,4000,SATA III,2.5",560,510,no,high-end,5,400-550,,,2.5
+Crucial BX500 240GB,Crucial,SSD,240,SATA III,2.5",540,500,no,budget,3,25-40,,,2.5
+Crucial BX500 480GB,Crucial,SSD,480,SATA III,2.5",540,500,no,budget,3,45-65,,,2.5
+Crucial BX500 1TB,Crucial,SSD,1000,SATA III,2.5",540,500,no,budget,3,80-110,,,2.5
+Crucial BX500 2TB,Crucial,SSD,2000,SATA III,2.5",540,500,no,budget,3,160-220,,,2.5
+Crucial P3 500GB,Crucial,M.2 NVMe,500,PCIe 3.0 x4,M.2 2280,3500,1900,no,budget,5,40-65,,,4.8
+Crucial P3 2TB,Crucial,M.2 NVMe,2000,PCIe 3.0 x4,M.2 2280,3500,3000,no,budget,5,140-190,,,5.5
+Crucial P3 4TB,Crucial,M.2 NVMe,4000,PCIe 3.0 x4,M.2 2280,3500,3000,no,mid-range,5,280-380,,,6.0
+Crucial P2 250GB,Crucial,M.2 NVMe,250,PCIe 3.0 x4,M.2 2280,2400,900,no,budget,5,30-50,,,4.0
+Crucial P2 500GB,Crucial,M.2 NVMe,500,PCIe 3.0 x4,M.2 2280,2400,1800,no,budget,5,50-75,,,4.2
+Crucial P2 1TB,Crucial,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,2400,1800,no,budget,5,80-120,,,4.5
+Crucial P2 2TB,Crucial,M.2 NVMe,2000,PCIe 3.0 x4,M.2 2280,2400,1800,no,budget,5,160-220,,,5.0
+Kingston A2000 250GB,Kingston,M.2 NVMe,250,PCIe 3.0 x4,M.2 2280,2200,1200,no,budget,3,30-50,,,3.5
+Kingston A2000 500GB,Kingston,M.2 NVMe,500,PCIe 3.0 x4,M.2 2280,2200,2000,no,budget,3,50-80,,,3.8
+Kingston A2000 1TB,Kingston,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,2200,2000,no,budget,3,90-130,,,4.2
+Kingston NV1 500GB,Kingston,M.2 NVMe,500,PCIe 3.0 x4,M.2 2280,2100,1700,no,budget,3,35-55,,,3.3
+Kingston NV1 1TB,Kingston,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,2100,1700,no,budget,3,65-95,,,3.6
+Kingston NV1 2TB,Kingston,M.2 NVMe,2000,PCIe 3.0 x4,M.2 2280,2100,1700,no,budget,3,130-180,,,4.0
+Kingston NV2 2TB,Kingston,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,3500,2100,no,budget,3,120-170,,,4.2
+Kingston KC600 256GB,Kingston,SSD,256,SATA III,2.5",550,520,no,mid-range,5,40-60,,,2.5
+Kingston KC600 512GB,Kingston,SSD,512,SATA III,2.5",550,520,no,mid-range,5,70-100,,,2.5
+Kingston KC600 1TB,Kingston,SSD,1000,SATA III,2.5",550,520,no,mid-range,5,120-170,,,2.5
+Kingston KC600 2TB,Kingston,SSD,2000,SATA III,2.5",550,520,no,mid-range,5,240-330,,,2.5
+Intel 670p 512GB,Intel,M.2 NVMe,512,PCIe 3.0 x4,M.2 2280,3500,1600,no,mid-range,5,70-100,256,,5.5
+Intel 670p 2TB,Intel,M.2 NVMe,2000,PCIe 3.0 x4,M.2 2280,3500,2700,no,mid-range,5,200-280,256,,6.2
+Intel 660p 512GB,Intel,M.2 NVMe,512,PCIe 3.0 x4,M.2 2280,1800,1000,no,budget,5,50-80,256,,4.8
+Intel 660p 2TB,Intel,M.2 NVMe,2000,PCIe 3.0 x4,M.2 2280,1800,1800,no,budget,5,160-230,256,,5.5
+ADATA SU800 128GB,ADATA,SSD,128,SATA III,2.5",560,300,no,budget,3,20-35,,,2.5
+ADATA SU800 256GB,ADATA,SSD,256,SATA III,2.5",560,520,no,budget,3,35-55,,,2.5
+ADATA SU800 512GB,ADATA,SSD,512,SATA III,2.5",560,520,no,budget,3,60-85,,,2.5
+ADATA SU800 1TB,ADATA,SSD,1000,SATA III,2.5",560,520,no,budget,3,100-140,,,2.5
+ADATA SU800 2TB,ADATA,SSD,2000,SATA III,2.5",560,520,no,mid-range,3,200-280,,,2.5
+ADATA XPG SX6000 Pro 256GB,ADATA,M.2 NVMe,256,PCIe 3.0 x4,M.2 2280,2100,1200,no,budget,5,35-55,,,4.0
+ADATA XPG SX6000 Pro 512GB,ADATA,M.2 NVMe,512,PCIe 3.0 x4,M.2 2280,2100,1500,no,budget,5,60-85,,,4.5
+ADATA XPG SX6000 Pro 1TB,ADATA,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,2100,1500,no,budget,5,100-140,,,5.0
+Seagate Barracuda 500GB,Seagate,HDD,500,SATA III,3.5",160,160,no,budget,2,30-50,32,7200,5.5
+Seagate Barracuda 3TB,Seagate,HDD,3000,SATA III,3.5",200,200,no,budget,2,70-100,256,5900,5.9
+Seagate Barracuda 6TB,Seagate,HDD,6000,SATA III,3.5",200,200,no,mid-range,2,140-190,256,5400,4.8
+Seagate Barracuda 8TB,Seagate,HDD,8000,SATA III,3.5",190,190,no,mid-range,2,180-250,256,5400,4.8
+Seagate Barracuda 10TB,Seagate,HDD,10000,SATA III,3.5",210,210,no,mid-range,2,220-300,256,7200,7.2
+Seagate Barracuda 12TB,Seagate,HDD,12000,SATA III,3.5",210,210,no,high-end,2,280-380,256,7200,7.5
+Seagate Barracuda 14TB,Seagate,HDD,14000,SATA III,3.5",210,210,no,high-end,2,320-430,256,7200,7.8
+Seagate IronWolf 1TB,Seagate,HDD,1000,SATA III,3.5",210,210,no,mid-range,3,60-90,64,7200,7.8
+Seagate IronWolf 3TB,Seagate,HDD,3000,SATA III,3.5",210,210,no,mid-range,3,100-140,256,5900,6.0
+Seagate IronWolf 6TB,Seagate,HDD,6000,SATA III,3.5",210,210,no,mid-range,3,160-220,256,7200,8.8
+Seagate IronWolf 10TB,Seagate,HDD,10000,SATA III,3.5",210,210,no,high-end,3,250-330,256,7200,9.9
+Seagate IronWolf 12TB,Seagate,HDD,12000,SATA III,3.5",210,210,no,high-end,3,300-400,256,7200,10.5
+Seagate IronWolf 14TB,Seagate,HDD,14000,SATA III,3.5",210,210,no,high-end,3,350-450,256,7200,11.0
+Seagate IronWolf 16TB,Seagate,HDD,16000,SATA III,3.5",210,210,no,high-end,3,400-520,256,7200,11.5
+Seagate IronWolf 18TB,Seagate,HDD,18000,SATA III,3.5",210,210,no,high-end,3,450-580,256,7200,12.0
+SK Hynix Gold P31 500GB,SK Hynix,M.2 NVMe,500,PCIe 3.0 x4,M.2 2280,3500,2600,no,mid-range,5,80-110,512,,4.5
+SK Hynix Gold P31 2TB,SK Hynix,M.2 NVMe,2000,PCIe 3.0 x4,M.2 2280,3500,3200,no,mid-range,5,240-320,1024,,5.2
+SK Hynix Platinum P41 500GB,SK Hynix,M.2 NVMe,500,PCIe 4.0 x4,M.2 2280,6500,3800,no,high-end,5,90-130,512,,8.2
+Corsair MP600 PRO LPX 500GB,Corsair,M.2 NVMe,500,PCIe 4.0 x4,M.2 2280,7100,3500,no,high-end,5,90-130,512,,7.5
+Corsair MP600 PRO LPX 1TB,Corsair,M.2 NVMe,1000,PCIe 4.0 x4,M.2 2280,7100,5500,no,high-end,5,140-190,1024,,8.0
+Corsair MP600 PRO LPX 2TB,Corsair,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,7100,6500,no,high-end,5,280-380,1024,,9.0
+Corsair MP600 PRO XT 1TB,Corsair,M.2 NVMe,1000,PCIe 4.0 x4,M.2 2280,7100,6800,yes,high-end,5,160-220,1024,,8.8
+Corsair MP600 PRO XT 2TB,Corsair,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,7100,6800,yes,high-end,5,320-420,1024,,9.8
+Corsair MP510 480GB,Corsair,M.2 NVMe,480,PCIe 3.0 x4,M.2 2280,3400,2000,no,mid-range,5,80-120,256,,6.5
+Corsair MP510 960GB,Corsair,M.2 NVMe,960,PCIe 3.0 x4,M.2 2280,3400,3000,no,mid-range,5,140-190,512,,7.5
+Team Group T-Force Vulcan Z 500GB,Team,SSD,500,SATA III,2.5",550,500,no,budget,3,50-75,,,2.5
+Team Group T-Force Vulcan Z 1TB,Team,SSD,1000,SATA III,2.5",550,500,no,budget,3,90-130,,,2.5
+Team Group T-Force Vulcan Z 2TB,Team,SSD,2000,SATA III,2.5",550,500,no,budget,3,180-250,,,2.5
+Team Group MP34Q 1TB,Team,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,3400,2000,no,mid-range,3,100-140,,,6.5
+Team Group Z440 2TB,Team,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,5000,4400,no,mid-range,5,200-280,1024,,9.0
+MSI Spatium M470 1TB,MSI,M.2 NVMe,1000,PCIe 4.0 x4,M.2 2280,6900,5600,yes,high-end,5,140-190,1024,,8.2
+MSI Spatium M390 500GB,MSI,M.2 NVMe,500,PCIe 3.0 x4,M.2 2280,3300,3000,no,mid-range,5,70-100,,,6.0
+MSI Spatium M390 1TB,MSI,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,3300,3000,no,mid-range,5,100-140,,,6.5
+Gigabyte AORUS NVMe Gen4 500GB,Gigabyte,M.2 NVMe,500,PCIe 4.0 x4,M.2 2280,5000,2500,yes,high-end,5,90-130,512,,10.5
+Gigabyte AORUS NVMe Gen4 2TB,Gigabyte,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,7000,5500,yes,high-end,5,320-420,1024,,12.5
+Patriot Viper VPN100 512GB,Patriot,M.2 NVMe,512,PCIe 3.0 x4,M.2 2280,3300,1200,no,mid-range,5,70-100,,,6.8
+Patriot Viper VPN100 1TB,Patriot,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,3300,2900,no,mid-range,5,120-170,,,7.5
+Patriot Viper VPN100 2TB,Patriot,M.2 NVMe,2000,PCIe 3.0 x4,M.2 2280,3300,2900,no,mid-range,5,220-310,,,8.2
+Micron 2450 512GB,Micron,M.2 NVMe,512,PCIe 4.0 x4,M.2 2280,4700,4000,no,mid-range,5,70-100,,,4.2
+Micron 2450 1TB,Micron,M.2 NVMe,1000,PCIe 4.0 x4,M.2 2280,4700,4000,no,mid-range,5,120-170,,,4.8
+Micron 3400 1TB,Micron,M.2 NVMe,1000,PCIe 4.0 x4,M.2 2280,6000,5300,no,high-end,5,150-210,1024,,7.2
+Micron 3400 2TB,Micron,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,6000,5300,no,high-end,5,300-420,1024,,8.0
+Sandisk Extreme Pro 500GB,SanDisk,SSD,500,SATA III,2.5",560,510,no,mid-range,5,80-120,,,2.5
+Sandisk Extreme Pro 1TB,SanDisk,SSD,1000,SATA III,2.5",560,510,no,mid-range,5,150-210,,,2.5
+Sandisk Extreme Pro 2TB,SanDisk,SSD,2000,SATA III,2.5",560,510,no,mid-range,5,300-420,,,2.5
+Toshiba X300 4TB,Toshiba,HDD,4000,SATA III,3.5",200,200,no,mid-range,2,100-140,128,7200,9.5
+Toshiba X300 6TB,Toshiba,HDD,6000,SATA III,3.5",200,200,no,mid-range,2,150-210,256,7200,10.2
+Toshiba X300 8TB,Toshiba,HDD,8000,SATA III,3.5",200,200,no,mid-range,2,180-260,256,7200,10.8
+Toshiba X300 10TB,Toshiba,HDD,10000,SATA III,3.5",200,200,no,high-end,2,220-320,256,7200,11.5
+Toshiba X300 12TB,Toshiba,HDD,12000,SATA III,3.5",200,200,no,high-end,2,260-380,256,7200,12.0
+Toshiba X300 14TB,Toshiba,HDD,14000,SATA III,3.5",200,200,no,high-end,2,300-430,256,7200,12.5
+Hitachi Ultrastar 2TB,Hitachi,HDD,2000,SATA III,3.5",200,200,no,high-end,5,120-170,128,7200,8.6
+Hitachi Ultrastar 4TB,Hitachi,HDD,4000,SATA III,3.5",200,200,no,high-end,5,180-250,256,7200,9.8
+Hitachi Ultrastar 6TB,Hitachi,HDD,6000,SATA III,3.5",200,200,no,high-end,5,220-320,256,7200,10.5
+Hitachi Ultrastar 8TB,Hitachi,HDD,8000,SATA III,3.5",200,200,no,high-end,5,260-380,256,7200,11.2
+Hitachi Ultrastar 10TB,Hitachi,HDD,10000,SATA III,3.5",200,200,no,high-end,5,300-430,256,7200,12.0
+HGST Deskstar NAS 4TB,HGST,HDD,4000,SATA III,3.5",180,180,no,mid-range,3,120-170,128,7200,8.8
+HGST Deskstar NAS 6TB,HGST,HDD,6000,SATA III,3.5",180,180,no,mid-range,3,170-240,128,7200,9.5
+HGST Deskstar NAS 8TB,HGST,HDD,8000,SATA III,3.5",180,180,no,mid-range,3,200-290,128,7200,10.2
+HGST Deskstar NAS 10TB,HGST,HDD,10000,SATA III,3.5",180,180,no,high-end,3,240-350,256,7200,11.0
+KIOXIA EXCERIA G2 500GB,KIOXIA,M.2 NVMe,500,PCIe 3.0 x4,M.2 2280,2100,1700,no,budget,5,50-80,,,6.0
+KIOXIA EXCERIA G2 1TB,KIOXIA,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,2100,1700,no,budget,5,90-130,,,6.5
+KIOXIA EXCERIA PRO 500GB,KIOXIA,M.2 NVMe,500,PCIe 4.0 x4,M.2 2280,7300,3200,no,high-end,5,90-130,512,,8.8
+KIOXIA EXCERIA PRO 2TB,KIOXIA,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,7300,6400,no,high-end,5,320-420,1024,,10.5
+Lexar NM620 256GB,Lexar,M.2 NVMe,256,PCIe 3.0 x4,M.2 2280,3300,1300,no,budget,3,35-55,,,4.8
+Lexar NM620 512GB,Lexar,M.2 NVMe,512,PCIe 3.0 x4,M.2 2280,3300,2400,no,budget,3,60-85,,,5.2
+Lexar NM620 1TB,Lexar,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,3300,2400,no,budget,3,100-140,,,5.8
+Lexar NM790 500GB,Lexar,M.2 NVMe,500,PCIe 4.0 x4,M.2 2280,7400,3500,yes,high-end,5,80-120,512,,8.5
+Lexar NM790 2TB,Lexar,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,7400,6500,yes,high-end,5,280-380,1024,,10.0
+PNY CS2130 500GB,PNY,M.2 NVMe,500,PCIe 3.0 x4,M.2 2280,3500,2000,no,mid-range,5,70-100,,,6.0
+PNY CS2130 1TB,PNY,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,3500,3000,no,mid-range,5,120-170,,,6.8
+PNY XLR8 CS3140 1TB,PNY,M.2 NVMe,1000,PCIe 4.0 x4,M.2 2280,7500,6500,yes,high-end,5,150-210,1024,,8.8
+PNY XLR8 CS3140 2TB,PNY,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,7500,6500,yes,high-end,5,300-420,1024,,9.5
+Sabrent Rocket Q 1TB,Sabrent,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,3200,2000,no,mid-range,5,100-140,,,6.5
+Sabrent Rocket Q 2TB,Sabrent,M.2 NVMe,2000,PCIe 3.0 x4,M.2 2280,3200,2900,no,mid-range,5,180-250,,,7.2
+Sabrent Rocket Q 4TB,Sabrent,M.2 NVMe,4000,PCIe 3.0 x4,M.2 2280,3200,2900,no,high-end,5,350-480,,,8.0
+Sabrent Rocket Q 8TB,Sabrent,M.2 NVMe,8000,PCIe 3.0 x4,M.2 2280,3200,2900,no,high-end,5,700-950,,,9.5
+Silicon Power A55 128GB,Silicon Power,SSD,128,SATA III,2.5",560,530,no,budget,3,18-30,,,2.5
+Silicon Power A55 256GB,Silicon Power,SSD,256,SATA III,2.5",560,530,no,budget,3,30-45,,,2.5
+Silicon Power A55 512GB,Silicon Power,SSD,512,SATA III,2.5",560,530,no,budget,3,50-75,,,2.5
+Silicon Power A55 1TB,Silicon Power,SSD,1000,SATA III,2.5",560,530,no,budget,3,90-130,,,2.5
+Silicon Power P34A60 256GB,Silicon Power,M.2 NVMe,256,PCIe 3.0 x4,M.2 2280,2200,1200,no,budget,3,35-55,,,4.5
+Silicon Power P34A60 512GB,Silicon Power,M.2 NVMe,512,PCIe 3.0 x4,M.2 2280,2200,1600,no,budget,3,60-85,,,4.8
+Silicon Power P34A80 512GB,Silicon Power,M.2 NVMe,512,PCIe 3.0 x4,M.2 2280,3400,2300,no,mid-range,5,70-100,256,,6.0
+Silicon Power P34A80 2TB,Silicon Power,M.2 NVMe,2000,PCIe 3.0 x4,M.2 2280,3400,3000,no,mid-range,5,180-250,1024,,7.2
+Transcend MTE245S 500GB,Transcend,M.2 NVMe,500,PCIe 4.0 x4,M.2 2280,4800,4000,no,mid-range,5,70-100,,,6.5
+Transcend MTE245S 1TB,Transcend,M.2 NVMe,1000,PCIe 4.0 x4,M.2 2280,4800,4000,no,mid-range,5,120-170,,,7.2
+Transcend MTE245S 2TB,Transcend,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,4800,4000,no,mid-range,5,220-310,,,8.0
+Transcend SSD370S 128GB,Transcend,SSD,128,SATA III,2.5",560,460,no,budget,3,25-40,,,2.5
+Transcend SSD370S 256GB,Transcend,SSD,256,SATA III,2.5",560,520,no,budget,3,40-60,,,2.5
+Transcend SSD370S 512GB,Transcend,SSD,512,SATA III,2.5",560,520,no,budget,3,70-100,,,2.5
+Transcend SSD370S 1TB,Transcend,SSD,1000,SATA III,2.5",560,520,no,budget,3,120-170,,,2.5
+Colorful CN700 512GB,Colorful,M.2 NVMe,512,PCIe 4.0 x4,M.2 2280,4800,2500,no,mid-range,3,70-100,,,7.2
+Colorful CN700 1TB,Colorful,M.2 NVMe,1000,PCIe 4.0 x4,M.2 2280,4800,4400,no,mid-range,3,120-170,,,8.0
+Colorful CN700 2TB,Colorful,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,4800,4400,no,mid-range,3,220-310,,,8.8
+Crucial MX500 250GB,Crucial,SSD,250,SATA III,2.5",560,510,no,budget,5,35-55,,,2.5
+WD Blue 3D NAND 500GB,WD,SSD,500,SATA III,2.5",560,530,no,budget,5,55-75,,,2.5
+Kingston A400 480GB,Kingston,SSD,480,SATA III,2.5",500,450,no,budget,3,40-60,,,2.5
+SanDisk SSD PLUS 1TB,SanDisk,SSD,1000,SATA III,2.5",535,445,no,budget,3,80-110,,,2.5
+PNY CS900 250GB,PNY,SSD,250,SATA III,2.5",515,490,no,budget,3,30-45,,,2.5
+Lexar NQ100 480GB,Lexar,SSD,480,SATA III,2.5",550,450,no,budget,3,40-60,,,2.5
+Team Group GX2 512GB,Team,SSD,512,SATA III,2.5",530,430,no,budget,3,45-65,,,2.5
+Gigabyte UD PRO 512GB,Gigabyte,SSD,512,SATA III,2.5",530,500,no,budget,3,50-70,,,2.5
+ADATA Ultimate SU650 256GB,ADATA,SSD,256,SATA III,2.5",520,450,no,budget,3,30-45,,,2.5
+Silicon Power Ace A55 512GB,Silicon Power,SSD,512,SATA III,2.5",560,530,no,budget,3,45-65,,,2.5
+Sabrent Rocket NVMe 4.0 1TB,Sabrent,M.2 NVMe,1000,PCIe 4.0 x4,M.2 2280,5000,4400,yes,high-end,5,130-180,1024,,8.5
+Seagate FireCuda 530 1TB,Seagate,M.2 NVMe,1000,PCIe 4.0 x4,M.2 2280,7300,6000,yes,high-end,5,150-200,1024,,8.8
+Toshiba N300 8TB,Toshiba,HDD,8000,SATA III,3.5",240,240,no,high-end,3,190-260,256,7200,8.4
+WD Gold 12TB,WD,HDD,12000,SATA III,3.5",267,267,no,high-end,5,300-400,256,7200,7.0
+Samsung 970 EVO Plus 500GB,Samsung,M.2 NVMe,500,PCIe 3.0 x4,M.2 2280,3500,3200,no,mid-range,5,60-90,512,,5.8
+Corsair Force Series MP510 480GB,Corsair,M.2 NVMe,480,PCIe 3.0 x4,M.2 2280,3480,2000,no,mid-range,5,70-100,512,,6.5
+HP EX950 1TB,HP,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,3500,2900,no,mid-range,5,110-150,1024,,7.1
+MSI Spatium M480 2TB,MSI,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,7000,6800,yes,high-end,5,250-330,2048,,9.5
+Kioxia EXCERIA PLUS G2 1TB,KIOXIA,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,3400,3200,no,mid-range,5,100-140,,,6.8
+Netac NV7000 2TB,Netac,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,7200,6850,yes,high-end,5,200-280,2048,,9.2
+V-Color VLM100 256GB,V-Color,M.2 NVMe,256,PCIe 3.0 x4,M.2 2280,1800,1100,no,budget,3,30-50,,,4.0
+Asura NVMe 512GB,Asura,M.2 NVMe,512,PCIe 3.0 x4,M.2 2280,2100,1600,no,budget,3,50-70,,,4.5
+Lexar NM800 PRO 1TB,Lexar,M.2 NVMe,1000,PCIe 4.0 x4,M.2 2280,7500,6300,yes,high-end,5,140-190,1024,,8.6
+PNY CS3040 1TB,PNY,M.2 NVMe,1000,PCIe 4.0 x4,M.2 2280,5600,4300,yes,mid-range,5,120-160,1024,,8.1
+Team Group Cardea Zero Z440 1TB,Team,M.2 NVMe,1000,PCIe 4.0 x4,M.2 2280,5000,4400,yes,mid-range,5,110-150,1024,,8.0
+Gigabyte AORUS Gen5 10000 2TB,Gigabyte,M.2 NVMe,2000,PCIe 5.0 x4,M.2 2280,10000,9500,yes,high-end,5,300-400,2048,,10.0
+Corsair MP700 2TB,Corsair,M.2 NVMe,2000,PCIe 5.0 x4,M.2 2280,10000,10000,yes,high-end,5,320-420,2048,,10.5
+Crucial T700 1TB,Crucial,M.2 NVMe,1000,PCIe 5.0 x4,M.2 2280,11700,9500,yes,high-end,5,180-250,1024,,9.8
+Seagate BarraCuda Q5 1TB,Seagate,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,2400,1800,no,budget,3,90-120,,,4.2
+WD Green SN350 1TB,WD,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,3200,3000,no,budget,3,80-110,,,4.0
+Intel Optane H10 512GB,Intel,M.2 NVMe,512,PCIe 3.0 x4,M.2 2280,2400,1800,no,mid-range,5,80-110,32768,,7.5
+SanDisk Ultra 3D 2TB,SanDisk,SSD,2000,SATA III,2.5",560,530,no,mid-range,5,180-250,,,2.5
+Toshiba P300 3TB,Toshiba,HDD,3000,SATA III,3.5",196,196,no,budget,2,70-100,64,7200,6.4
+WD Purple 4TB,WD,HDD,4000,SATA III,3.5",150,150,no,mid-range,3,90-130,64,5400,4.5
+Seagate SkyHawk 6TB,Seagate,HDD,6000,SATA III,3.5",180,180,no,mid-range,3,130-180,256,5400,5.0
+Transcend 230S 512GB,Transcend,SSD,512,SATA III,2.5",560,520,no,budget,5,55-80,,,2.5
+Mushkin Enhanced Source 2TB,Mushkin,SSD,2000,SATA III,2.5",560,520,no,budget,3,170-230,,,2.5
+Biostar S120 256GB,Biostar,SSD,256,SATA III,2.5",550,500,no,budget,3,30-45,,,2.5
+Patriot P210 1TB,Patriot,SSD,1000,SATA III,2.5",520,430,no,budget,3,75-100,,,2.5
+GeIL Zenith R3 512GB,GeIL,SSD,512,SATA III,2.5",550,510,no,budget,3,50-70,,,2.5
+Goodram CX400 Gen.2 512GB,Goodram,SSD,512,SATA III,2.5",550,490,no,budget,3,45-65,,,2.5
+Sabrent Rocket 4 Plus 4TB,Sabrent,M.2 NVMe,4000,PCIe 4.0 x4,M.2 2280,7100,6600,yes,high-end,5,550-700,4096,,9.9
+SK Hynix Gold S31 1TB,SK Hynix,SSD,1000,SATA III,2.5",560,525,no,mid-range,5,90-120,1024,,2.5
+Inland Professional 1TB,Inland,SSD,1000,SATA III,2.5",550,520,no,budget,3,80-110,,,2.5
+Team Group T-Force Cardea A440 2TB,Team,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,7400,7000,yes,high-end,5,240-320,2048,,9.1
+XPG Gammix S70 Blade 2TB,XPG,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,7400,6400,yes,high-end,5,220-290,2048,,9.0
+Colorful WarHalberd CN600 1TB,Colorful,M.2 NVMe,1000,PCIe 3.0 x4,M.2 2280,3200,2900,no,budget,3,80-110,,,5.5
+Seagate IronWolf Pro 20TB,Seagate,HDD,20000,SATA III,3.5",285,285,no,high-end,5,500-650,512,7200,9.4
+WD Ultrastar DC HC560 20TB,WD,HDD,20000,SATA III,3.5",291,291,no,high-end,5,520-680,512,7200,8.1
+Toshiba MG09 18TB,Toshiba,HDD,18000,SATA III,3.5",268,268,no,high-end,5,450-580,512,7200,8.5
+Fantom Drives VENOM8 2TB,Fantom Drives,M.2 NVMe,2000,PCIe 4.0 x4,M.2 2280,7400,6900,yes,high-end,5,230-300,2048,,9.3
